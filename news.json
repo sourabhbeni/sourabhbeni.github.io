@@ -1,53 +1,45 @@
 {
-  "updated": "2026-10-17",
+  "updated": "2026-10-18",
   "items": [
     {
-      "title": "Cisco patches actively exploited Secure Email Gateway zero-day",
-      "summary": "Cisco released fixes for CVE-2026-76519 (CVSS 9.8), an arbitrary file write flaw in Secure Email Gateway's Advanced Malware Protection that lets an unauthenticated attacker send a crafted attachment and execute commands with root privileges. Cisco says active exploitation began in October 2026; there is no workaround and the flaw has been added to CISA's Known Exploited Vulnerabilities catalog.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-patches-actively-exploited-secure-email-gateway-zero-day/",
-      "published": "2026-10-14",
+      "title": "Palo Alto Networks patches actively exploited PAN-OS zero-day",
+      "summary": "Palo Alto Networks issued fixes for CVE-2026-0322 (severity 8.6), a flaw in the PAN-OS management interface that lets an attacker with valid credentials and network access execute code as root on PA-Series and VM-Series firewalls, Panorama and M-Series appliances. The company confirmed very limited active exploitation, published three attacker IP addresses, and CISA added the flaw to its Known Exploited Vulnerabilities catalog with an October 17 mitigation deadline for federal agencies.",
+      "source": "Zubiqo",
+      "url": "https://zubiqo.com/news/palo-alto-networks-patches-actively-exploited-pan-os-zero-day-flaw-cf5g30",
+      "published": "2026-10-15",
       "tag": "ZERO-DAY"
     },
     {
-      "title": "California student data breach exposes millions of records",
-      "summary": "The California Department of Education confirmed hackers used a compromised credential to access Educational Testing Service systems from May 22 to September 18, 2026, copying records of all California public school students enrolled over the past three years plus some former students dating back to 2006. Exposed data includes names, addresses, birth dates, student IDs and assessment data; Social Security numbers and financial data were not accessed.",
-      "source": "Cybernews",
-      "url": "https://cybernews.com/news/california-student-data-breach-millions-records-ets-hack/",
-      "published": "2026-10-16",
-      "tag": "BREACH"
+      "title": "Settra ransomware group claims 950GB data exfiltration from exo.inc",
+      "summary": "The Settra ransomware group has claimed a breach of exo.inc, with the incident first tracked on October 18, 2026 and an estimated attack date of September 30. The attackers claim to have exfiltrated 950GB of data, publishing a portion that included redacted patient names, internal employee identifiers, diagnoses, device serial numbers and banking details. HudsonRock analysis identified infostealer activity behind the incident, with 11 compromised third-party employee credentials and 15 passwords found.",
+      "source": "Quasar QPulse",
+      "url": "https://qpulse.quasarcybertech.com/news/6998/settra-ransomware-group-claims-data-exfiltration-from-exo-inc",
+      "published": "2026-10-18",
+      "tag": "RANSOMWARE"
     },
     {
-      "title": "Burger King Japan data breach exposes 11 million customer records",
-      "summary": "Burger King Japan disclosed that attackers accessed a server holding 11.18 million customer records \u2014 names, dates of birth, genders, email addresses, phone numbers and order history of official app users \u2014 between October 2 and October 7, 2026, with data leaked online. The company says no credit card numbers were stored on the server and no user credentials were accessed.",
-      "source": "Cybernoz",
-      "url": "https://cybernoz.com/burger-king-japan-data-breach-exposes-11-million-customer-records/",
-      "published": "2026-10-16",
-      "tag": "BREACH"
-    },
-    {
-      "title": "Hackers use compromised ConnectWise credential to sign in to 173 Microsoft 365 tenants",
-      "summary": "Huntress found attackers abusing a compromised ConnectWise credential to access 173 Microsoft 365 tenants, inheriting the backup application's broad permissions over mailboxes, OneDrive, SharePoint, Teams and directory data \u2014 some of it readable with no audit trail. Researchers advise disabling the app until ConnectWise confirms a credential reset, enabling Graph activity logs, and auditing for new credentials added since October 13.",
-      "source": "The Hacker News",
-      "url": "http://thehackernews.com/2026/10/hackers-use-compromised-connectwise.html",
+      "title": "Zero-click spyware ads infected journalists' devices, Citizen Lab finds",
+      "summary": "Citizen Lab researchers found that Israeli spyware maker Candiru, reportedly rebranded as Integrity Labs, used targeted online ads bought through DiscoverTech's Controlium platform to profile and in some cases zero-click infect Al Jazeera journalists' devices. Ad-bid records showed reach across nearly 200,000 sites and apps with extensive profiling of sensitive networks; Google and IAB Europe have since cut off DiscoverTech.",
+      "source": "IT Security News",
+      "url": "https://www.itsecuritynews.info/spyware-infects-journalists-through-unclicked-ads-palo-alto-firewall-zero-day-exploited-openai-engineer-charged-with-bugging-exec-room/",
       "published": "2026-10-16",
       "tag": "THREAT-INTEL"
     },
     {
-      "title": "Rhysida ransomware gang lists 2.6TB of Maryland county data for sale",
-      "summary": "Anne Arundel County, Maryland confirmed an unauthorized actor copied files from a limited number of government systems during an August 28 cyberattack. The Rhysida gang claims it stole 814,500 files (2.6TB) \u2014 including medical faxes, Social Security numbers, payroll and jail records \u2014 and is advertising the data on its leak site for 25 BTC (about $2 million).",
-      "source": "Cybernews",
-      "url": "https://cybernews.com/news/rhysida-maryland-government-data-breach/",
-      "published": "2026-10-16",
-      "tag": "RANSOMWARE"
+      "title": "F5 and Juniper Networks patch dozens of critical vulnerabilities",
+      "summary": "F5 and Juniper Networks rolled out patches for dozens of flaws, including critical-severity remote code execution bugs. F5 fixed 11 defects in NGINX, two of them critical unauthenticated RCE via crafted HTTP requests. Juniper published 17 advisories covering over 150 defects in Junos OS and Junos OS Evolved, roughly two dozen of them critical issues enabling root command execution, device takeover and crashes. Neither vendor reports in-the-wild exploitation.",
+      "source": "SecurityWeek",
+      "url": "https://cybernoz.com/f5-juniper-networks-patch-critical-vulnerabilities/",
+      "published": "2026-10-17",
+      "tag": "PATCH"
     },
     {
-      "title": "GitLab patches max-severity vulnerability CVE-2026-97229",
-      "summary": "GitLab released emergency fixes for CVE-2026-97229 (CVSS 10.0), an integer overflow in the CI/CD regular expression compiler that could let an unauthenticated attacker execute arbitrary code on the server via a crafted regex in a CI/CD configuration. It affects GitLab CE/EE 19.2 before 19.2.8, 19.3 before 19.3.5 and 19.4 before 19.4.2; no exploitation has been observed yet.",
-      "source": "SecurityAffairs",
-      "url": "https://securityaffairs.com/200868/security/gitlab-patches-max-severity-vulnerability-cve-2026-97229.html",
-      "published": "2026-10-13",
-      "tag": "VULNERABILITY"
+      "title": "SAP October patch day fixes maximum-severity Cloud SDK SSRF flaw",
+      "summary": "SAP's October 2026 security update delivered 22 new and updated notes, four of them critical. The most severe, CVE-2026-89111 (CVSS 10.0), is an OAuth2 server-side request forgery in the Cloud SDK for Python that lets an unauthenticated attacker manipulate the tenant_subdomain parameter to redirect token requests and steal client credentials from multi-tenant BTP applications. The fix is in version 0.45.2; all earlier versions are vulnerable.",
+      "source": "The Cyber Express",
+      "url": "https://thecyberexpress.com/sap-security-patch-cve-2026-89111/",
+      "published": "2026-10-14",
+      "tag": "PATCH"
     }
   ]
 }
