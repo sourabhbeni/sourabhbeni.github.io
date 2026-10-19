@@ -1,45 +1,45 @@
 {
-  "updated": "2026-10-18",
+  "updated": "2026-10-19",
   "items": [
     {
-      "title": "Palo Alto Networks patches actively exploited PAN-OS zero-day",
-      "summary": "Palo Alto Networks issued fixes for CVE-2026-0322 (severity 8.6), a flaw in the PAN-OS management interface that lets an attacker with valid credentials and network access execute code as root on PA-Series and VM-Series firewalls, Panorama and M-Series appliances. The company confirmed very limited active exploitation, published three attacker IP addresses, and CISA added the flaw to its Known Exploited Vulnerabilities catalog with an October 17 mitigation deadline for federal agencies.",
-      "source": "Zubiqo",
-      "url": "https://zubiqo.com/news/palo-alto-networks-patches-actively-exploited-pan-os-zero-day-flaw-cf5g30",
-      "published": "2026-10-15",
+      "title": "China-linked hackers exploited BeyondTrust zero-day to take over Remote Support servers",
+      "summary": "Suspected China-nexus espionage actor ARMORY CASTLE (formerly UNC5221) exploited CVE-2026-102764, a critical unauthenticated flaw in BeyondTrust Remote Support, as a zero-day since late August, deploying the SAWFLY web shell and BARECLAW tunneler to escalate to root, dump the appliance's credential vault, and delete logs. CISA added the flaw to its Known Exploited Vulnerabilities catalog on October 16 with an October 19 federal patch deadline; self-hosted customers must apply patch 26.2.3 immediately.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/10/china-linked-hackers-exploited.html",
+      "published": "2026-10-16",
       "tag": "ZERO-DAY"
     },
     {
-      "title": "Settra ransomware group claims 950GB data exfiltration from exo.inc",
-      "summary": "The Settra ransomware group has claimed a breach of exo.inc, with the incident first tracked on October 18, 2026 and an estimated attack date of September 30. The attackers claim to have exfiltrated 950GB of data, publishing a portion that included redacted patient names, internal employee identifiers, diagnoses, device serial numbers and banking details. HudsonRock analysis identified infostealer activity behind the incident, with 11 compromised third-party employee credentials and 15 passwords found.",
-      "source": "Quasar QPulse",
-      "url": "https://qpulse.quasarcybertech.com/news/6998/settra-ransomware-group-claims-data-exfiltration-from-exo-inc",
-      "published": "2026-10-18",
+      "title": "Hackers used compromised ConnectWise Cloud Backup credential to sign in to 173 Microsoft 365 tenants",
+      "summary": "Attackers abused a stolen application credential belonging to ConnectWise Cloud Backup (formerly SkyKick) to obtain Microsoft Graph tokens and sign in to at least 173 Microsoft 365 customer tenants, moving between tenants in sorted GUID order via automated scripting. ConnectWise disabled seven application identities and suspended Cloud Backup and related services on October 17; Huntress first flagged the suspicious sign-ins from 144.172.64.128 on October 15.",
+      "source": "CSO Online",
+      "url": "https://www.csoonline.com/article/4237087/connectwise-backup-credentials-exposed-multiple-microsoft-365-tenants.html",
+      "published": "2026-10-17",
+      "tag": "BREACH"
+    },
+    {
+      "title": "Microsoft patches record 1,413 vulnerabilities, including exploited Windows zero-day",
+      "summary": "Microsoft's October 2026 Patch Tuesday fixed a record 1,413 CVEs \u2014 more than it patched in all of 2025 \u2014 including 1,102 in Windows and 78 rated critical. The headline item is CVE-2026-96951, a Windows Shell Mark-of-the-Web bypass already exploited in the wild; CISA added it to the KEV catalog with an October 16 federal deadline.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/microsoft-patches-record-1413-vulnerabilities-including-exploited-windows-zero-day/amp/",
+      "published": "2026-10-14",
+      "tag": "PATCH"
+    },
+    {
+      "title": "Ransomware cripples IDC Frontier's IDCF Cloud, stranding 495 organizations in Japan",
+      "summary": "A ransomware attack struck IDC Frontier's IDCF Cloud on October 7, hitting the East Japan Region 1 control plane and knocking 495 companies and local governments offline; the attackers claim to have compromised 239 hypervisors, encrypted 3.6 PB of data, and wiped over 554,000 snapshots, and IDC Frontier has warned tenants that data may be unrecoverable without their own backups. Downstream fallout continues: JR East and View Card disclosed potential exposure of millions of customer email addresses, while IDC Frontier says snapshots survived for 194 of the 495 affected customers.",
+      "source": "Japan Cyber Watch",
+      "url": "https://japancyberwatch.com/articles/idcf-cloud-unauthorized-access-outage-2026",
+      "published": "2026-10-07",
       "tag": "RANSOMWARE"
     },
     {
-      "title": "Zero-click spyware ads infected journalists' devices, Citizen Lab finds",
-      "summary": "Citizen Lab researchers found that Israeli spyware maker Candiru, reportedly rebranded as Integrity Labs, used targeted online ads bought through DiscoverTech's Controlium platform to profile and in some cases zero-click infect Al Jazeera journalists' devices. Ad-bid records showed reach across nearly 200,000 sites and apps with extensive profiling of sensitive networks; Google and IAB Europe have since cut off DiscoverTech.",
-      "source": "IT Security News",
-      "url": "https://www.itsecuritynews.info/spyware-infects-journalists-through-unclicked-ads-palo-alto-firewall-zero-day-exploited-openai-engineer-charged-with-bugging-exec-room/",
-      "published": "2026-10-16",
-      "tag": "THREAT-INTEL"
-    },
-    {
-      "title": "F5 and Juniper Networks patch dozens of critical vulnerabilities",
-      "summary": "F5 and Juniper Networks rolled out patches for dozens of flaws, including critical-severity remote code execution bugs. F5 fixed 11 defects in NGINX, two of them critical unauthenticated RCE via crafted HTTP requests. Juniper published 17 advisories covering over 150 defects in Junos OS and Junos OS Evolved, roughly two dozen of them critical issues enabling root command execution, device takeover and crashes. Neither vendor reports in-the-wild exploitation.",
-      "source": "SecurityWeek",
-      "url": "https://cybernoz.com/f5-juniper-networks-patch-critical-vulnerabilities/",
-      "published": "2026-10-17",
-      "tag": "PATCH"
-    },
-    {
-      "title": "SAP October patch day fixes maximum-severity Cloud SDK SSRF flaw",
-      "summary": "SAP's October 2026 security update delivered 22 new and updated notes, four of them critical. The most severe, CVE-2026-89111 (CVSS 10.0), is an OAuth2 server-side request forgery in the Cloud SDK for Python that lets an unauthenticated attacker manipulate the tenant_subdomain parameter to redirect token requests and steal client credentials from multi-tenant BTP applications. The fix is in version 0.45.2; all earlier versions are vulnerable.",
-      "source": "The Cyber Express",
-      "url": "https://thecyberexpress.com/sap-security-patch-cve-2026-89111/",
-      "published": "2026-10-14",
-      "tag": "PATCH"
+      "title": "F5 releases out-of-band patches for critical NGINX vulnerabilities",
+      "summary": "F5 issued out-of-band patches for multiple NGINX flaws, including three critical vulnerabilities \u2014 CVE-2026-15176 and CVE-2026-97205 in the ngx_http_v3_module and CVE-2026-93479 in the map directive \u2014 that let unauthenticated remote attackers trigger heap-based buffer overflows or use-after-free conditions, causing crashes and potentially executing code where ASLR is disabled or bypassed. The patches cover NGINX Plus, NGINX Open Source, NGINX Ingress Controller, Gateway Fabric, and Instance Manager, with mitigations available for admins who cannot patch immediately.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-releases-out-of-band-patches-for-critical-nginx-vulnerabilities/",
+      "published": "2026-10-18",
+      "tag": "VULNERABILITY"
     }
   ]
 }
