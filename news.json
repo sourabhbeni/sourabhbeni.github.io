@@ -1,45 +1,53 @@
 {
-  "updated": "2026-10-19",
+  "updated": "2026-10-20",
   "items": [
     {
-      "title": "China-linked hackers exploited BeyondTrust zero-day to take over Remote Support servers",
-      "summary": "Suspected China-nexus espionage actor ARMORY CASTLE (formerly UNC5221) exploited CVE-2026-102764, a critical unauthenticated flaw in BeyondTrust Remote Support, as a zero-day since late August, deploying the SAWFLY web shell and BARECLAW tunneler to escalate to root, dump the appliance's credential vault, and delete logs. CISA added the flaw to its Known Exploited Vulnerabilities catalog on October 16 with an October 19 federal patch deadline; self-hosted customers must apply patch 26.2.3 immediately.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/10/china-linked-hackers-exploited.html",
-      "published": "2026-10-16",
-      "tag": "ZERO-DAY"
-    },
-    {
-      "title": "Hackers used compromised ConnectWise Cloud Backup credential to sign in to 173 Microsoft 365 tenants",
-      "summary": "Attackers abused a stolen application credential belonging to ConnectWise Cloud Backup (formerly SkyKick) to obtain Microsoft Graph tokens and sign in to at least 173 Microsoft 365 customer tenants, moving between tenants in sorted GUID order via automated scripting. ConnectWise disabled seven application identities and suspended Cloud Backup and related services on October 17; Huntress first flagged the suspicious sign-ins from 144.172.64.128 on October 15.",
-      "source": "CSO Online",
-      "url": "https://www.csoonline.com/article/4237087/connectwise-backup-credentials-exposed-multiple-microsoft-365-tenants.html",
-      "published": "2026-10-17",
+      "title": "'Password1' and a forgotten test account land Welsh outfits in hot water",
+      "summary": "The UK's ICO reprimanded Ogi Networks and Data Cymru after a ransomware breach exposed personal data of 3,300 people, mostly children. The intruder got in through a leftover 'Test2' account with the password 'Password1', exfiltrated 42 GB from the domain controller, file server and SQL server, then encrypted 182.7 GB of data.",
+      "source": "The Register",
+      "url": "https://www.theregister.com/cyber-crime/2026/10/20/password1-and-a-forgotten-test-account-land-welsh-outfits-in-hot-water/5304139",
+      "published": "2026-10-20",
       "tag": "BREACH"
     },
     {
-      "title": "Microsoft patches record 1,413 vulnerabilities, including exploited Windows zero-day",
-      "summary": "Microsoft's October 2026 Patch Tuesday fixed a record 1,413 CVEs \u2014 more than it patched in all of 2025 \u2014 including 1,102 in Windows and 78 rated critical. The headline item is CVE-2026-96951, a Windows Shell Mark-of-the-Web bypass already exploited in the wild; CISA added it to the KEV catalog with an October 16 federal deadline.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/microsoft-patches-record-1413-vulnerabilities-including-exploited-windows-zero-day/amp/",
-      "published": "2026-10-14",
+      "title": "Bullhorn restores services after cyber incident and warns of social engineering",
+      "summary": "Bullhorn restored its staffing and recruitment platforms after a cyber incident on October 17 forced a system-wide shutdown to contain the activity. The company, working with CrowdStrike specialists, warned customers that attackers may impersonate Bullhorn staff to steal passwords or MFA codes; the intrusion method and any data theft remain unconfirmed.",
+      "source": "iSec News",
+      "url": "https://www.isec.news/2026/10/20/bullhorn-restores-services-after-cyber-incident/",
+      "published": "2026-10-20",
+      "tag": "BREACH"
+    },
+    {
+      "title": "GitLab patches CVSS 10.0 unauthenticated regex RCE",
+      "summary": "GitLab fixed CVE-2026-97229, a critical regex-engine flaw rated 10.0 that allows unauthenticated server compromise with no login, reported by researcher 'joaxcar' through HackerOne. It is the third regex vulnerability patched in about a month; the release addressed 24 security issues including XSS in syntax highlighting and an authorization flaw letting developers run pipelines on protected branches.",
+      "source": "Newscast",
+      "url": "https://www.newscast.tech/gitlab-cve-2026-97229-cvss-10",
+      "published": "2026-10-19",
       "tag": "PATCH"
     },
     {
-      "title": "Ransomware cripples IDC Frontier's IDCF Cloud, stranding 495 organizations in Japan",
-      "summary": "A ransomware attack struck IDC Frontier's IDCF Cloud on October 7, hitting the East Japan Region 1 control plane and knocking 495 companies and local governments offline; the attackers claim to have compromised 239 hypervisors, encrypted 3.6 PB of data, and wiped over 554,000 snapshots, and IDC Frontier has warned tenants that data may be unrecoverable without their own backups. Downstream fallout continues: JR East and View Card disclosed potential exposure of millions of customer email addresses, while IDC Frontier says snapshots survived for 194 of the 495 affected customers.",
-      "source": "Japan Cyber Watch",
-      "url": "https://japancyberwatch.com/articles/idcf-cloud-unauthorized-access-outage-2026",
-      "published": "2026-10-07",
-      "tag": "RANSOMWARE"
+      "title": "Technical details and PoC published for critical Drupal Field UI RCE",
+      "summary": "Security researchers published technical details and a proof-of-concept chain for CVE-2026-108097, a critical remote code execution flaw in Drupal's Field UI module affecting versions 8.9 through 12.0 pre-releases. No exploitation in the wild has been confirmed; fixes are in Drupal 11.4.10, 11.3.19 and 10.6.19, or uninstall the Field UI module as a workaround.",
+      "source": "SecurityOnline.info",
+      "url": "https://securityonline.info/drupal-rce-cve-2026-108097-poc/",
+      "published": "2026-10-20",
+      "tag": "VULNERABILITY"
     },
     {
-      "title": "F5 releases out-of-band patches for critical NGINX vulnerabilities",
-      "summary": "F5 issued out-of-band patches for multiple NGINX flaws, including three critical vulnerabilities \u2014 CVE-2026-15176 and CVE-2026-97205 in the ngx_http_v3_module and CVE-2026-93479 in the map directive \u2014 that let unauthenticated remote attackers trigger heap-based buffer overflows or use-after-free conditions, causing crashes and potentially executing code where ASLR is disabled or bypassed. The patches cover NGINX Plus, NGINX Open Source, NGINX Ingress Controller, Gateway Fabric, and Instance Manager, with mitigations available for admins who cannot patch immediately.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-releases-out-of-band-patches-for-critical-nginx-vulnerabilities/",
-      "published": "2026-10-18",
-      "tag": "VULNERABILITY"
+      "title": "Fake Microsoft 365 calendar invites hit 40,000+ organizations",
+      "summary": "Check Point Research disclosed a large-scale phishing campaign abusing fake Microsoft calendar invitations to steal Microsoft account credentials, with its detection layer flagging 302,386 unique phishing emails across more than 40,000 organizations. Activity began September 25, with nearly 200,000 emails observed on October 8 alone.",
+      "source": "Check Point Research",
+      "url": "https://www.linkedin.com/pulse/cybersecurity-alert-fake-microsoft-365-calendar-target-choudhary-i5ihf",
+      "published": "2026-10-20",
+      "tag": "THREAT-INTEL"
+    },
+    {
+      "title": "Education ransomware attacks surged 54% in Q3 2026",
+      "summary": "Comparitech's Q3 2026 roundup counted 77 ransomware attacks on the education sector, up 54% from Q2, with a median ransom demand of $510,000. Qilin made the most attack claims; confirmed attacks caused extensive downtime, school closures and large data breaches of student and staff data.",
+      "source": "Comparitech",
+      "url": "https://itnerd.blog/2026/10/20/comparitech-education-ransomware-roundup-q3-2026-stats-on-attacks-ransoms-and-data-breaches/",
+      "published": "2026-10-20",
+      "tag": "RANSOMWARE"
     }
   ]
 }
