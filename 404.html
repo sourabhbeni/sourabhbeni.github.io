@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — Page Not Found | beniwal.me</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="This page doesn't exist on beniwal.me. Head back to the portfolio, security tools, and projects.">
+<link rel="icon" href="https://beniwal.me/favicon.ico">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #050508; color: #f5f5f7; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    min-height: 100vh; padding: 24px;
+  }
+  /* aurora background, matching beniwal.me */
+  .aurora { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+  .aurora::before, .aurora::after {
+    content: ""; position: absolute; border-radius: 50%; filter: blur(90px); opacity: .55;
+  }
+  .aurora::before {
+    width: 55vw; height: 55vw; left: -12vw; top: -18vw;
+    background: radial-gradient(circle at 30% 30%, #0a4fd6, transparent 65%);
+    animation: drift 16s ease-in-out infinite alternate;
+  }
+  .aurora::after {
+    width: 48vw; height: 48vw; right: -10vw; bottom: -16vw;
+    background: radial-gradient(circle at 70% 70%, #6e2bd8, transparent 65%);
+    animation: drift 20s ease-in-out infinite alternate-reverse;
+  }
+  @keyframes drift { from { transform: translate(0,0) scale(1); } to { transform: translate(4vw,3vh) scale(1.08); } }
+  .card {
+    position: relative; z-index: 1; max-width: 560px; width: 100%;
+    text-align: center; padding: 56px 40px 48px;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 28px;
+    backdrop-filter: blur(22px) saturate(160%);
+    -webkit-backdrop-filter: blur(22px) saturate(160%);
+    box-shadow: 0 24px 70px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.18);
+  }
+  .code {
+    font-size: clamp(88px, 18vw, 148px); font-weight: 800; letter-spacing: -.04em; line-height: 1;
+    background: linear-gradient(120deg, #7ec3ff, #0071e3 45%, #a06bff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  h1 { font-size: 26px; font-weight: 700; letter-spacing: -.01em; margin-top: 14px; }
+  p { color: #a1a1a6; font-size: 16px; line-height: 1.55; margin: 12px auto 0; max-width: 400px; }
+  .term {
+    margin: 26px auto 0; max-width: 400px; text-align: left;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 13px;
+    color: #7ee787; background: rgba(0,0,0,.45); border: 1px solid rgba(255,255,255,.1);
+    border-radius: 12px; padding: 14px 16px; line-height: 1.7; overflow-x: auto; white-space: nowrap;
+  }
+  .term .dim { color: #6e7681; }
+  .btn {
+    display: inline-block; margin-top: 32px; padding: 13px 30px; border-radius: 980px;
+    background: #0071e3; color: #fff; text-decoration: none; font-size: 16px; font-weight: 600;
+    transition: background .2s ease, transform .2s ease;
+  }
+  .btn:hover { background: #0077f5; transform: translateY(-1px); }
+  .links { margin-top: 20px; font-size: 14px; }
+  .links a { color: #7ec3ff; text-decoration: none; margin: 0 10px; }
+  .links a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+  <main class="card">
+    <div class="code">404</div>
+    <h1>This page went off the grid.</h1>
+    <p>The URL you followed doesn't exist on beniwal.me — it may have moved, or the link has a typo.</p>
+    <div class="term"><span class="dim">$</span> curl -I this-page<br><span class="dim">HTTP/2</span> 404 <span class="dim">— nothing to exploit here</span></div>
+    <a class="btn" href="https://beniwal.me/">Back to home</a>
+    <div class="links">
+      <a href="https://beniwal.me/#work">Work</a>
+      <a href="https://beniwal.me/#hosted">Hosted tools</a>
+      <a href="https://beniwal.me/#contact">Contact</a>
+    </div>
+  </main>
+</body>
+</html>
