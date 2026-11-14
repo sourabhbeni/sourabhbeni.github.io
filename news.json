@@ -1,45 +1,53 @@
 {
-  "updated": "2026-10-21",
   "items": [
     {
-      "title": "PHP ships emergency patches for critical PHP2Shell RCE flaws",
-      "summary": "The PHP security team released emergency patches for CVE-2026-109618 and CVE-2026-109619, two critical unauthenticated remote code execution flaws (CVSS 4.0 9.2) collectively dubbed PHP2Shell. All PHP installations serving web requests are affected, and Wiz Research demonstrated RCE against current WordPress, Drupal and Joomla container images; fixed in PHP 8.5.12, 8.4.27, 8.3.36 and 8.2.35.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/php-ships-emergency-patches-for-critical-php2shell-flaws/",
-      "published": "2026-10-21",
-      "tag": "PATCH"
+      "published": "2026-11-14",
+      "source": "GBHackers",
+      "summary": "Kaspersky's emergency response team documented BlackNevas operators destroying four ESXi hosts, every virtual machine on them, both vCenter appliances and all connected backup infrastructure. The attackers used no hypervisor exploit \u2014 every action ran through legitimate VMware management interfaces with stolen admin credentials.",
+      "tag": "RANSOMWARE",
+      "title": "BlackNevas ransomware wipes entire VMware infrastructure in 10-day attack",
+      "url": "https://gbhackers.com/blacknevas-ransomware-attacks-vmware-esxi-servers/"
     },
     {
-      "title": "CISA issues joint advisory as SafePay ransomware passes 600 victims",
-      "summary": "CISA, the FBI, the Secret Service and agencies in Germany and the UK issued a joint advisory warning that SafePay ransomware has hit more than 600 critical infrastructure organizations across North America, South America, Europe and Australia since August 2024. The group gains initial access via exposed credentials, brute force and VPN/edge-device exploitation, and uses double-extortion tactics.",
-      "source": "Reuters",
-      "url": "https://947thebeast.com/2026/10/20/safepay-ransomware-group-has-targeted-hundreds-this-year-us-agencies-say/",
-      "published": "2026-10-20",
-      "tag": "RANSOMWARE"
-    },
-    {
-      "title": "SBI confirms 3,897 customer records found exposed on the dark web",
-      "summary": "State Bank of India confirmed in a stock exchange filing that alerts from its threat intelligence provider, the Defence Cyber Agency and CERT-In led to a review of roughly 375,000 dark-web records, of which 3,897 contained customer PII such as names, mobile numbers, emails, dates of birth and addresses. The bank says core operations and services are unaffected while an independent agency investigates authenticity and source.",
-      "source": "Cyber Security News",
-      "url": "https://cybersecuritynews.com/sbi-confirms-data-breach/",
-      "published": "2026-10-21",
-      "tag": "BREACH"
-    },
-    {
-      "title": "Russian APT28 breaches NATO naval shipbuilder, deploys new reflective loader",
-      "summary": "Symantec's Threat Hunter Team attributed intrusions against organizations in two NATO member states, including a naval shipbuilder, a military aircraft engine manufacturer and a law enforcement agency, to APT28 (Fancy Bear). The campaign used the HOOKEDGE backdoor delivered via macro-laced Word documents and a previously undocumented reflective loader that decrypts its payload in memory with a runtime-supplied key.",
+      "published": "2026-11-13",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/10/russian-apt28-breaches-nato-naval.html",
-      "published": "2026-10-20",
-      "tag": "THREAT-INTEL"
+      "summary": "Police in nine countries seized 235 servers and 257 domains behind the Gootloader loader, CastleRAT remote access trojan and StealC infostealer, recovering about 6.4 million stolen logins belonging to more than 40,000 victims. No arrests were announced.",
+      "tag": "THREAT-INTEL",
+      "title": "Operation Endgame takes down Gootloader, CastleRAT and StealC servers, seizes 6.4M stolen logins",
+      "url": "http://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html"
     },
     {
-      "title": "Zeabur shutting down after second security breach in two months",
-      "summary": "Development platform Zeabur disclosed that an attacker used leaked internal credentials stored in plaintext to compromise its infrastructure, stealing over 3.2 million environment variable records and data for 321,810 accounts. Following its second breach in two months, the company announced it is shutting down.",
-      "source": "Threat Intel",
-      "url": "https://threatintel.cc/2026/10/21/zeabur-shutting-down-after-second.html",
-      "published": "2026-10-21",
-      "tag": "BREACH"
+      "published": "2026-11-13",
+      "source": "CSO Online",
+      "summary": "Attackers chained the PHP2Shell flaws (CVE-2026-109618/109619) with a newly disclosed privilege-escalation zero-day, CVE-2026-123039, to gain root on unpatched Check Point Security Gateways, then pivoted to VMware ESXi hosts and ran the destroy_v6 wiper. CISA added CVE-2026-123039 to its exploited-vulnerabilities catalog on November 13.",
+      "tag": "ZERO-DAY",
+      "title": "Attackers turn Check Point gateways into a launchpad for VMware wiper via PHP2Shell and zero-day",
+      "url": "https://www.csoonline.com/article/4248693/the-firewall-becomes-the-foothold-attackers-turn-check-point-gateways-against-customers.html"
+    },
+    {
+      "published": "2026-11-14",
+      "source": "AmeriLedger",
+      "summary": "The city of Osaka said a breach of Arara, a third-party email distribution service, exposed over 1 million email addresses from its administrative services platform. Arara said the November 2 attack exposed 77 million email addresses across nearly 400 customers, including Sega and other large Japanese firms.",
+      "tag": "BREACH",
+      "title": "City of Osaka warns data breach exposed more than 1 million email addresses",
+      "url": "https://ameriledger.com/article/city-of-osaka-warns-of-data-breach-impacting-1-million-as-japan-reels"
+    },
+    {
+      "published": "2026-11-10",
+      "source": "Automox",
+      "summary": "Microsoft's November release patches 1,095 vulnerabilities, with 64 rated Critical and one already exploited in the wild: CVE-2026-124194, an Outlook spoofing flaw. The release also includes a critical Exchange Server remote code execution fix (CVE-2026-118207) and a 9.9-scored SharePoint flaw.",
+      "tag": "PATCH",
+      "title": "Microsoft November Patch Tuesday fixes 1,095 CVEs, including one exploited Outlook flaw",
+      "url": "https://www.automox.com/blog/patch-fix-tuesday-november-2026"
+    },
+    {
+      "published": "2026-11-12",
+      "source": "Rescana",
+      "summary": "Synology released fixes for CVE-2026-76954, a critical SQL injection flaw in DiskStation Manager's Auth API that lets remote attackers read or write arbitrary files and cause denial of service with no privileges or user interaction. Affected DSM trains should upgrade to the fixed builds immediately.",
+      "tag": "VULNERABILITY",
+      "title": "Synology patches critical SQL injection flaw in DSM auth API (CVSS 9.8)",
+      "url": "https://www.rescana.com/post/synology-dsm-cve-2026-76954-sql-injection-patch-now"
     }
-  ]
+  ],
+  "updated": "2026-11-14"
 }
