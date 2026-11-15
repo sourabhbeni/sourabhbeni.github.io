@@ -1,53 +1,45 @@
 {
+  "updated": "2026-11-15",
   "items": [
     {
-      "published": "2026-11-14",
-      "source": "GBHackers",
-      "summary": "Kaspersky's emergency response team documented BlackNevas operators destroying four ESXi hosts, every virtual machine on them, both vCenter appliances and all connected backup infrastructure. The attackers used no hypervisor exploit \u2014 every action ran through legitimate VMware management interfaces with stolen admin credentials.",
-      "tag": "RANSOMWARE",
-      "title": "BlackNevas ransomware wipes entire VMware infrastructure in 10-day attack",
-      "url": "https://gbhackers.com/blacknevas-ransomware-attacks-vmware-esxi-servers/"
-    },
-    {
-      "published": "2026-11-13",
-      "source": "The Hacker News",
-      "summary": "Police in nine countries seized 235 servers and 257 domains behind the Gootloader loader, CastleRAT remote access trojan and StealC infostealer, recovering about 6.4 million stolen logins belonging to more than 40,000 victims. No arrests were announced.",
-      "tag": "THREAT-INTEL",
-      "title": "Operation Endgame takes down Gootloader, CastleRAT and StealC servers, seizes 6.4M stolen logins",
-      "url": "http://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html"
-    },
-    {
-      "published": "2026-11-13",
-      "source": "CSO Online",
-      "summary": "Attackers chained the PHP2Shell flaws (CVE-2026-109618/109619) with a newly disclosed privilege-escalation zero-day, CVE-2026-123039, to gain root on unpatched Check Point Security Gateways, then pivoted to VMware ESXi hosts and ran the destroy_v6 wiper. CISA added CVE-2026-123039 to its exploited-vulnerabilities catalog on November 13.",
-      "tag": "ZERO-DAY",
-      "title": "Attackers turn Check Point gateways into a launchpad for VMware wiper via PHP2Shell and zero-day",
-      "url": "https://www.csoonline.com/article/4248693/the-firewall-becomes-the-foothold-attackers-turn-check-point-gateways-against-customers.html"
-    },
-    {
-      "published": "2026-11-14",
-      "source": "AmeriLedger",
-      "summary": "The city of Osaka said a breach of Arara, a third-party email distribution service, exposed over 1 million email addresses from its administrative services platform. Arara said the November 2 attack exposed 77 million email addresses across nearly 400 customers, including Sega and other large Japanese firms.",
-      "tag": "BREACH",
-      "title": "City of Osaka warns data breach exposed more than 1 million email addresses",
-      "url": "https://ameriledger.com/article/city-of-osaka-warns-of-data-breach-impacting-1-million-as-japan-reels"
-    },
-    {
-      "published": "2026-11-10",
-      "source": "Automox",
-      "summary": "Microsoft's November release patches 1,095 vulnerabilities, with 64 rated Critical and one already exploited in the wild: CVE-2026-124194, an Outlook spoofing flaw. The release also includes a critical Exchange Server remote code execution fix (CVE-2026-118207) and a 9.9-scored SharePoint flaw.",
-      "tag": "PATCH",
-      "title": "Microsoft November Patch Tuesday fixes 1,095 CVEs, including one exploited Outlook flaw",
-      "url": "https://www.automox.com/blog/patch-fix-tuesday-november-2026"
-    },
-    {
+      "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
+      "summary": "Attackers exploited a newly disclosed N-able N-central zero-day within hours of researcher Sean Bales publishing proof-of-concept code on November 12, compromising at least 21 servers and installing XMRig Monero miners. The chain gives unauthenticated attackers root on N-central servers with the Legacy API enabled.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
       "published": "2026-11-12",
-      "source": "Rescana",
-      "summary": "Synology released fixes for CVE-2026-76954, a critical SQL injection flaw in DiskStation Manager's Auth API that lets remote attackers read or write arbitrary files and cause denial of service with no privileges or user interaction. Affected DSM trains should upgrade to the fixed builds immediately.",
-      "tag": "VULNERABILITY",
-      "title": "Synology patches critical SQL injection flaw in DSM auth API (CVSS 9.8)",
-      "url": "https://www.rescana.com/post/synology-dsm-cve-2026-76954-sql-injection-patch-now"
+      "tag": "ZERO-DAY"
+    },
+    {
+      "title": "Cursor reveals how a leaked Fireworks AI key led to a backdoored Claude Code extension",
+      "summary": "Cursor traced its October breach to an access key it issued to Fireworks AI that was exposed by the vendor. The attacker used the key to steal coding-agent records and credentials, then planted backdoored Claude Code extension builds (2.1.312 and 2.1.313) in Cursor's marketplace cache, potentially reaching up to 5,000 users.",
+      "source": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/cursor-data-breach/",
+      "published": "2026-11-14",
+      "tag": "BREACH"
+    },
+    {
+      "title": "Apache HTTP Server 2.4.71 fixes critical mod_http2 remote code execution flaw (CVE-2026-119618)",
+      "summary": "Apache shipped httpd 2.4.71 fixing CVE-2026-119618, a critical heap-corruption flaw in mod_http2 rated CVSS 9.8 that lets unauthenticated attackers execute code remotely. Every httpd release from 2.4.55 through 2.4.70 is affected, and Red Hat notes reliable exploitation has been demonstrated.",
+      "source": "ZeroDayFeed",
+      "url": "https://zerodayfeed.com/article/apache-httpd-2-4-71-mod-http2-rce-cve-2026-119618-november-2026",
+      "published": "2026-11-13",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "Ransomware group N0n leaks data from Pollstar, exposing 135,000+ industry contacts",
+      "summary": "The N0n ransomware group published data stolen from Pollstar, the live-entertainment data company, after the victim did not pay. The leak includes 135,621 named contacts with phone numbers, email addresses, and physical addresses for booking managers, venues, promoters, and talent buyers.",
+      "source": "QPulse",
+      "url": "https://qpulse.quasarcybertech.com/news/8460/ransomware-group-n0n-leaks-data-from-pollstar",
+      "published": "2026-11-14",
+      "tag": "RANSOMWARE"
+    },
+    {
+      "title": "Checkmk patches three critical RCE flaws in one release (CVE-2026-121374)",
+      "summary": "Checkmk 2.5.0p19 and 2.4.0p40 fix three critical flaws, each rated CVSS 9.4, that end in code execution as the site user. No public proof of concept or exploitation in the wild is known, and version 2.3.0 is end-of-life with no fix.",
+      "source": "Ostorlab",
+      "url": "https://blog.ostorlab.co/checkmk-rce-cve-2026-121374.html",
+      "published": "2026-11-11",
+      "tag": "VULNERABILITY"
     }
-  ],
-  "updated": "2026-11-14"
+  ]
 }
