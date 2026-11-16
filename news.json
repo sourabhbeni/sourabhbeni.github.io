@@ -1,45 +1,53 @@
 {
-  "updated": "2026-11-15",
+  "updated": "2026-11-16",
   "items": [
     {
-      "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
-      "summary": "Attackers exploited a newly disclosed N-able N-central zero-day within hours of researcher Sean Bales publishing proof-of-concept code on November 12, compromising at least 21 servers and installing XMRig Monero miners. The chain gives unauthenticated attackers root on N-central servers with the Legacy API enabled.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
-      "published": "2026-11-12",
-      "tag": "ZERO-DAY"
-    },
-    {
-      "title": "Cursor reveals how a leaked Fireworks AI key led to a backdoored Claude Code extension",
-      "summary": "Cursor traced its October breach to an access key it issued to Fireworks AI that was exposed by the vendor. The attacker used the key to steal coding-agent records and credentials, then planted backdoored Claude Code extension builds (2.1.312 and 2.1.313) in Cursor's marketplace cache, potentially reaching up to 5,000 users.",
-      "source": "Cyber Security News",
-      "url": "https://cybersecuritynews.com/cursor-data-breach/",
-      "published": "2026-11-14",
-      "tag": "BREACH"
-    },
-    {
-      "title": "Apache HTTP Server 2.4.71 fixes critical mod_http2 remote code execution flaw (CVE-2026-119618)",
-      "summary": "Apache shipped httpd 2.4.71 fixing CVE-2026-119618, a critical heap-corruption flaw in mod_http2 rated CVSS 9.8 that lets unauthenticated attackers execute code remotely. Every httpd release from 2.4.55 through 2.4.70 is affected, and Red Hat notes reliable exploitation has been demonstrated.",
-      "source": "ZeroDayFeed",
-      "url": "https://zerodayfeed.com/article/apache-httpd-2-4-71-mod-http2-rce-cve-2026-119618-november-2026",
-      "published": "2026-11-13",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "Ransomware group N0n leaks data from Pollstar, exposing 135,000+ industry contacts",
-      "summary": "The N0n ransomware group published data stolen from Pollstar, the live-entertainment data company, after the victim did not pay. The leak includes 135,621 named contacts with phone numbers, email addresses, and physical addresses for booking managers, venues, promoters, and talent buyers.",
-      "source": "QPulse",
-      "url": "https://qpulse.quasarcybertech.com/news/8460/ransomware-group-n0n-leaks-data-from-pollstar",
-      "published": "2026-11-14",
+      "title": "BlackNevas ransomware wipes VMware ESXi infrastructure and backups without exploiting any flaws",
+      "summary": "BlackNevas ransomware destroyed an organization's VMware environment during a 10-day intrusion, wiping four ESXi hosts, every hosted virtual machine, two vCenter appliances and connected backups. The attackers used stolen administrative credentials and legitimate management interfaces rather than any hypervisor vulnerability.",
+      "source": "Cryptika",
+      "url": "https://www.cryptika.com/blacknevas-ransomware-wipes-vmware-esxi-infrastructure-and-backups-without-exploiting-any-flaws/",
+      "published": "2026-11-16",
       "tag": "RANSOMWARE"
     },
     {
-      "title": "Checkmk patches three critical RCE flaws in one release (CVE-2026-121374)",
-      "summary": "Checkmk 2.5.0p19 and 2.4.0p40 fix three critical flaws, each rated CVSS 9.4, that end in code execution as the site user. No public proof of concept or exploitation in the wild is known, and version 2.3.0 is end-of-life with no fix.",
-      "source": "Ostorlab",
-      "url": "https://blog.ostorlab.co/checkmk-rce-cve-2026-121374.html",
-      "published": "2026-11-11",
+      "title": "Google issues emergency Chrome patch for actively exploited XSLT sandbox escape (CVE-2026-125350)",
+      "summary": "Google pushed an emergency Chrome update fixing CVE-2026-125350, a high-severity use-after-free flaw in the XSLT component with an exploit in the wild. CISA added it to the Known Exploited Vulnerabilities catalog; users should update to Chrome 131.0.6778.85 or later.",
+      "source": "TechWhoKnows",
+      "url": "https://techwhoknows.com/security/google-issues-emergency-chrome-patch-exploited-xslt-sandbox-escape-cve-2026-125350",
+      "published": "2026-11-14",
+      "tag": "ZERO-DAY"
+    },
+    {
+      "title": "Patch Tuesday November 2026: one zero-day, 64 critical fixes among 1,097 CVEs",
+      "summary": "Microsoft's November 2026 Patch Tuesday fixes 1,097 vulnerabilities, 64 rated Critical, including an actively exploited Outlook spoofing flaw (CVE-2026-124194) now in CISA's KEV catalog. Critical Exchange, Active Directory and Windows LDAP remote code execution flaws are also patched.",
+      "source": "DEV Community",
+      "url": "https://dev.to/ian_bishop_98bf15c6a498d4/patch-tuesday-november-2026-one-zero-day-64-critical-fixes-among-1097-cves-1f0e",
+      "published": "2026-11-15",
+      "tag": "PATCH"
+    },
+    {
+      "title": "Byod ransomware group claims theft of 1.03 million records from Michigan State University",
+      "summary": "The Byod ransomware group claims to have exfiltrated personal information for 1.03 million current and former Michigan State University students and staff, after the university stopped communicating during ransom negotiations. The claim was indexed by the Ransomware.live tracker; the university has not publicly confirmed the breach.",
+      "source": "QPulse",
+      "url": "https://qpulse.quasarcybertech.com/news/8495/byod-ransomware-group-claims-theft-of-1-03-million-records-from-michigan-state-university",
+      "published": "2026-11-15",
+      "tag": "BREACH"
+    },
+    {
+      "title": "NLTK sandbox bypass (CVE-2026-128138, CVSS 9.8) fixed in 3.10.4",
+      "summary": "The Natural Language Toolkit disclosed CVE-2026-128138, a critical sandbox bypass scoring 9.8 that lets attackers controlling Java command inputs run rogue Java code. The flaw stems from an incomplete fix in NLTK 3.10.3; users should upgrade to 3.10.4.",
+      "source": "Meterpreter",
+      "url": "https://meterpreter.org/cve-2026-128138-nltk-sandbox-bypass/",
+      "published": "2026-11-16",
       "tag": "VULNERABILITY"
+    },
+    {
+      "title": "Check Point: record 1,063 ransomware attacks in October as weekly attacks hit 2,550 per organization",
+      "summary": "Check Point reports organizations faced an average of 2,550 cyberattacks per week in October 2026, up 32% year over year, with a record 1,063 publicly reported ransomware attacks. A new ransomware group, n0n, entered the top three most active groups.",
+      "source": "WiseVoter",
+      "url": "https://wisevoter.com/world/2026/11/16/global-cyberattacks-2550-per-organisation-weekly",
+      "published": "2026-11-16",
+      "tag": "THREAT-INTEL"
     }
   ]
 }
