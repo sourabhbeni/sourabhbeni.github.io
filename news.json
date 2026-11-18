@@ -1,1 +1,53 @@
-{"items":[{"published":"2026-11-17","source":"BleepingComputer","summary":"Attackers exploited a vulnerability in Optimizely's Experimentation platform to inject malicious JavaScript into customer projects. Security firm Report URI found 188 infected scripts across 178 organizations, including CNN, BBC, Zoom and Salesforce, serving card skimmers and iOS exploit kits; nearly all were cleaned by late Nov 16.","tag":"BREACH","title":"Optimizely supply-chain attack injected skimmers and exploit kits into CNN, BBC and Zoom sites","url":"https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/"},{"published":"2026-11-16","source":"The Hacker News","summary":"Google reports threat actors are now using autonomous, multi-agent offensive frameworks — including ARTEX and CAIRN — to find and exploit software flaws at machine speed, turning patches into working exploits. The FBI separately warned that the open-source Artex AI hacking tool was used to breach networks in under three hours.","tag":"THREAT-INTEL","title":"Google: hackers now use autonomous AI agents to turn patches into exploits","url":"https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html"},{"published":"2026-11-17","source":"Corgea","summary":"Apache disclosed CVE-2026-129448, a CVSS 9.8 unauthenticated deserialization flaw in Roller's XML-RPC endpoint affecting versions 4.0.0–6.1.4, and confirmed it is actively exploited. Users should upgrade to Roller 6.1.6 or later; disabling XML-RPC in the admin UI does not protect older versions.","tag":"ZERO-DAY","title":"Apache Roller RCE (CVE-2026-129448, CVSS 9.8) actively exploited — patch now","url":"https://corgea.com/research/cve-2026-129448-82384-apache-roller-xml-rpc-deserialization-exploited-november-2026"},{"published":"2026-11-17","source":"QPulse","summary":"The N0n ransomware group listed marketing-technology firm Zeta Global as a victim and exposed 5 million identity matchkey records, including mobile advertising IDs paired with hashed consumer emails. The data is marked 'NOT PAID — EXPOSED,' raising risks of phishing and identity fraud.","tag":"RANSOMWARE","title":"N0n ransomware group exposes 5 million identity records from Zeta Global","url":"https://qpulse.quasarcybertech.com/news/8576/n0n-ransomware-group-exposes-5-million-identity-records-from-zeta-global"},{"published":"2026-11-16","source":"Undercode News","summary":"N-able released N-central 2026.4 Hotfix 3, a critical update patching 17 vulnerabilities amid reported exploitation of earlier flaws in the 4EverAble2Shell and Agent2Shell chains. The update also permanently removes legacy API access, and customers must upgrade all Agents and Probes — not just the server — to be fully protected.","tag":"PATCH","title":"N-able patches 17 N-central flaws as attackers exploit earlier bugs","url":"https://undercodenews.com/n-able-releases-critical-n-central-security-hotfix-3-patching-17-vulnerabilities-and-blocking-legacy-apis-after-active-exploitation-video/"},{"published":"2026-11-16","source":"Cybernoz","summary":"Dragos recorded 1,266 ransomware incidents against industrial organizations in Q3 2026, up 11% from Q2, with manufacturing accounting for 69% of victims. Qilin was the most active group with 195 industrial victims, and attackers increasingly stole data before or instead of encrypting systems.","tag":"THREAT-INTEL","title":"Industrial ransomware rose 11% in Q3 2026, with manufacturing hit hardest","url":"https://cybernoz.com/dragos-finds-industrial-ransomware-attacks-rose-11-in-q3-2026-with-manufacturing-accounting-for-69-of-victims/"}],"updated":"2026-11-17"}
+{
+  "updated": "2026-11-18",
+  "items": [
+    {
+      "title": "Java4Shell: Oracle patches critical pre-auth RCE in OpenJDK (CVE-2026-114938)",
+      "summary": "Oracle released emergency Java updates on November 17 for CVE-2026-114938, a heap buffer overflow in OpenJDK's hardware-accelerated Base64 decoder that researchers dubbed Java4Shell. An unauthenticated attacker can crash or execute code in affected Java apps; CISA has urged immediate patching.",
+      "source": "Rapid7",
+      "url": "https://www.rapid7.com/blog/post/etr-cve-2026-114938-reported-critical-pre-authentication-remote-code-execution-java-17/",
+      "published": "2026-11-17",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "Microsoft's agent-framework PyPI package hijacked to steal cloud credentials",
+      "summary": "Malicious versions 1.26.1 and 1.26.2 of Microsoft's agent-framework package were published to PyPI on November 17, dropping a .pth startup hook that runs a credential stealer on every Python launch. The stealer harvests Azure, GitHub and CI secrets; both versions were removed and 1.26.0 is the last safe release.",
+      "source": "Wiz",
+      "url": "https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi",
+      "published": "2026-11-17",
+      "tag": "BREACH"
+    },
+    {
+      "title": "Ransomware group lists Nvidia on extortion site amid unverified breach claim",
+      "summary": "The Gentlemen ransomware group added Nvidia to its dark-web leak site on November 18 with a roughly 10-day countdown to an alleged data release, but shared no proof. Nvidia has not confirmed any compromise and trackers classify the claim as pending.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/gentlemen-ransomware-lists-nvidia-unverified-breach/",
+      "published": "2026-11-18",
+      "tag": "RANSOMWARE"
+    },
+    {
+      "title": "Uber notifies nearly 150,000 drivers after Fireworks AI breach exposed license data",
+      "summary": "Uber is notifying 149,346 drivers that names, addresses, dates of birth and driver's license images were stolen in an October breach at AI provider Fireworks AI. Attackers used stolen vendor credentials to reach Uber data; Fireworks also confirmed impacts to Cursor and Notion.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/16/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/",
+      "published": "2026-11-16",
+      "tag": "BREACH"
+    },
+    {
+      "title": "Apache warns of critical HTTP/2 RCE (CVE-2026-119618) \u2014 update to 2.4.71",
+      "summary": "Apache fixed CVE-2026-119618, a critical unauthenticated remote code execution flaw in the HTTP/2 implementation affecting httpd 2.4.55 through 2.4.70, in version 2.4.71 on November 11. Red Hat scores it 9.8; admins who cannot patch immediately should disable HTTP/2.",
+      "source": "Digital Matters",
+      "url": "https://digitalmatters.me/security/apache-http2-rce-cve-2026-119618/",
+      "published": "2026-11-16",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "Aoqin ransomware group claims 50GB theft from Christine London Ltd",
+      "summary": "The Aoqin ransomware group claims to have exfiltrated 50GB of corporate and personal data from landscape architecture firm Christine London Ltd, scheduling publication for November 24. The claim, reported via the Ransomware.live tracker, is unverified and the ransom is listed as not paid.",
+      "source": "QPulse",
+      "url": "https://qpulse.quasarcybertech.com/news/8677/aoqin-ransomware-group-claims-exfiltration-of-50gb-from-christine-london-ltd",
+      "published": "2026-11-18",
+      "tag": "RANSOMWARE"
+    }
+  ]
+}
