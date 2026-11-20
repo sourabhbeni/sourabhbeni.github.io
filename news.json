@@ -1,53 +1,53 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-20",
   "items": [
     {
-      "title": "F5 patches five critical NGINX2Root flaws enabling unauthenticated RCE",
-      "summary": "F5 patched five critical NGINX vulnerabilities, dubbed NGINX2Root, that allow unauthenticated remote code execution with CVSS scores up to 9.2. Fixes are in NGINX Open Source 1.30.7 and 1.31.9, and proof-of-concept exploits for some of the flaws are already public.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/f5-patches-critical-nginx2root-flaws-as-poc-exploits-go-public/",
-      "published": "2026-11-19",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "CISA adds four actively exploited flaws to KEV catalog",
-      "summary": "CISA added four actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting Synology DiskStation Manager, BerriAI LiteLLM, Apache Axis and Vanderbilt REDCap. Federal agencies must patch three of them by November 21 and LiteLLM by December 2.",
-      "source": "The Hacker News",
-      "url": "http://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html",
-      "published": "2026-11-18",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "Hackers breach N-able cloud server, disrupting email security management in three regions",
-      "summary": "N-able confirmed attackers gained unauthorized access to a server in its Mail Assure and SpamExperts Hosted Cloud, forcing it to disable management portals and APIs across the Americas, Europe and Asia-Pacific. Mail flow and filtering continue, and N-able says it has no evidence customer data was compromised.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html",
-      "published": "2026-11-19",
-      "tag": "BREACH"
-    },
-    {
-      "title": "Ukraine and FBI arrest ransomware gang members tied to $40M in ransoms",
-      "summary": "Ukrainian police, working with the FBI, arrested four suspected members of a ransomware network linked to more than $40.5 million in ransoms from at least 28 companies. The group, tied to former Conti members, targeted oil and gas, pharmaceutical, manufacturing and critical infrastructure victims.",
-      "source": "Cybernoz",
-      "url": "https://cybernoz.com/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
+      "title": "JPMorgan, Visa and Mastercard customer data leaked by \"n0n\" ransomware group",
+      "summary": "JPMorgan, Visa and Mastercard confirmed a third-party vendor compromise exposed customer names and email addresses, including more than 16,000 JPMorgan Reserve cardholders. The \"n0n\" ransomware group claims to have leaked the data after a 48-hour extortion deadline passed; no payment card data was exposed.",
+      "source": "TechSpot",
+      "url": "https://www.techspot.com/news/114637-jpmorgan-visa-mastercard-customer-data-leaked-dark-web.html",
       "published": "2026-11-19",
       "tag": "RANSOMWARE"
     },
     {
-      "title": "Publicly disclosed ransomware attacks hit record Q3 high",
-      "summary": "Publicly disclosed ransomware attacks reached a record third-quarter high of 353 incidents, up 20% year over year, according to BlackFog's latest report. Healthcare was the most targeted sector, and undisclosed leak-site claims reached 2,668 in the quarter.",
-      "source": "BusinessWire",
-      "url": "https://www.businesswire.com/news/home/20261119121951/en/BlackFog-Report-Publicly-Disclosed-Ransomware-Attacks-Reach-Highest-Q3-Total-on-Record",
-      "published": "2026-11-19",
-      "tag": "THREAT-INTEL"
-    },
-    {
-      "title": "Conduent data breach now affects tens of millions across multiple states",
-      "summary": "The January 2025 ransomware attack on government services provider Conduent now appears to affect tens of millions of people, with at least 15.4 million in Texas and 10.5 million in Oregon. Stolen data includes names, Social Security numbers and medical information.",
-      "source": "Tourism Adelaide News",
-      "url": "https://www.tourismadelaide.com.au/news/conduent-data-breach-hits-millions-across-multiple-states/50462",
+      "title": "INC Ransomware claims breach of Boeing, alleges theft of 3.6 million files",
+      "summary": "INC Ransomware claims it breached Boeing and stole over 3.6 million files from seven production servers, spanning 33 years of operational data. Samples appear linked to Boeing Sikorsky Aircraft Support, which services military helicopters; the scope is unconfirmed and Boeing has been asked to comment.",
+      "source": "Cybernews",
+      "url": "https://cybernews.com/security/boeing-data-breach-military-helicopters/",
       "published": "2026-11-19",
       "tag": "BREACH"
+    },
+    {
+      "title": "Chinese APT exploited VMware vCenter zero-day CVE-2026-123890 since September",
+      "summary": "Broadcom patched CVE-2026-123890, a critical CVSS 9.8 authentication bypass in vCenter Server's directory service that lets an unauthenticated attacker log in as administrator. Google Mandiant tied exploitation to the China-linked Armory Castle group, active since early September; there is no workaround and no public fix for end-of-life vCenter 7.0.",
+      "source": "SOCRadar",
+      "url": "https://socradar.io/blog/cve-2026-123890-vcenter-0day-armory-castle/",
+      "published": "2026-11-19",
+      "tag": "ZERO-DAY"
+    },
+    {
+      "title": "Java4Shell: critical OpenJDK flaw allows unauthenticated remote code execution",
+      "summary": "CVE-2026-114938, dubbed Java4Shell, is a critical heap overflow in OpenJDK's Base64 decoder on x86-64 that allows unauthenticated remote code execution. Oracle and OpenJDK released fixes on November 17, and CISA urged immediate patching; no in-the-wild exploitation had been seen as of November 18.",
+      "source": "security.com",
+      "url": "https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now",
+      "published": "2026-11-18",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "Optimizely CDN compromise injected card skimmers into 178 organizations' sites",
+      "summary": "Attackers abused a customer-editable Optimizely CDN snippet to inject card-skimming and crypto-clipping code into websites of 178 organizations, including CNN, BBC, Fox News and Zoom. The injection ran roughly 04:21-21:52 UTC on November 16 across 1,611 snippets; Optimizely has not yet published a post-mortem.",
+      "source": "BlueSec Intel",
+      "url": "https://news.bluesec.io/briefings/2026/11/20/2026-11-20/",
+      "published": "2026-11-20",
+      "tag": "BREACH"
+    },
+    {
+      "title": "NVIDIA investigating Gentlemen ransomware breach claims after third-party incident",
+      "summary": "NVIDIA said it found no evidence its own systems were compromised after the Gentlemen ransomware group listed it on its leak site with a nine-day countdown. The group claims a breach at a third-party service provider; it operates a double-extortion model and claims over 1,100 victims in under two years.",
+      "source": "Aviatrix",
+      "url": "https://aviatrix.ai/threat-research-center/nvidia-investigating-gentlemen-ransomware-breach-claims/",
+      "published": "2026-11-20",
+      "tag": "RANSOMWARE"
     }
   ]
 }
