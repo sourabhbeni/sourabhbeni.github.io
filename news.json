@@ -1,53 +1,45 @@
 {
-  "updated": "2026-11-20",
+  "updated": "2026-11-21",
   "items": [
     {
-      "title": "JPMorgan, Visa and Mastercard customer data leaked by \"n0n\" ransomware group",
-      "summary": "JPMorgan, Visa and Mastercard confirmed a third-party vendor compromise exposed customer names and email addresses, including more than 16,000 JPMorgan Reserve cardholders. The \"n0n\" ransomware group claims to have leaked the data after a 48-hour extortion deadline passed; no payment card data was exposed.",
-      "source": "TechSpot",
-      "url": "https://www.techspot.com/news/114637-jpmorgan-visa-mastercard-customer-data-leaked-dark-web.html",
-      "published": "2026-11-19",
-      "tag": "RANSOMWARE"
-    },
-    {
-      "title": "INC Ransomware claims breach of Boeing, alleges theft of 3.6 million files",
-      "summary": "INC Ransomware claims it breached Boeing and stole over 3.6 million files from seven production servers, spanning 33 years of operational data. Samples appear linked to Boeing Sikorsky Aircraft Support, which services military helicopters; the scope is unconfirmed and Boeing has been asked to comment.",
-      "source": "Cybernews",
-      "url": "https://cybernews.com/security/boeing-data-breach-military-helicopters/",
-      "published": "2026-11-19",
+      "title": "FBI investigating suspected breach of national police database",
+      "summary": "The FBI is investigating a suspected breach of its National Crime Information Center database, used by federal, state and local law enforcement to share criminal justice information. CNN reported the intrusion, which would be the second involving an FBI system in two months.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/fbis-criminal-information-database-hacked-cnn-reports-2026-11-21/",
+      "published": "2026-11-21",
       "tag": "BREACH"
     },
     {
-      "title": "Chinese APT exploited VMware vCenter zero-day CVE-2026-123890 since September",
-      "summary": "Broadcom patched CVE-2026-123890, a critical CVSS 9.8 authentication bypass in vCenter Server's directory service that lets an unauthenticated attacker log in as administrator. Google Mandiant tied exploitation to the China-linked Armory Castle group, active since early September; there is no workaround and no public fix for end-of-life vCenter 7.0.",
-      "source": "SOCRadar",
-      "url": "https://socradar.io/blog/cve-2026-123890-vcenter-0day-armory-castle/",
-      "published": "2026-11-19",
-      "tag": "ZERO-DAY"
+      "title": "BADBOX 3.0 botnet returns with record-breaking 40 billion daily ad requests",
+      "summary": "HUMAN Security's Satori team disrupted BADBOX 3.0, an ad-fraud operation running on compromised off-brand Android TV boxes that generated about 40 billion fraudulent bid requests a day, the largest publicly disclosed ad-fraud operation by volume. Infected devices also played hidden video ads and were enrolled in 11 residential proxy networks without owners' knowledge.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
+      "published": "2026-11-20",
+      "tag": "THREAT-INTEL"
     },
     {
-      "title": "Java4Shell: critical OpenJDK flaw allows unauthenticated remote code execution",
-      "summary": "CVE-2026-114938, dubbed Java4Shell, is a critical heap overflow in OpenJDK's Base64 decoder on x86-64 that allows unauthenticated remote code execution. Oracle and OpenJDK released fixes on November 17, and CISA urged immediate patching; no in-the-wild exploitation had been seen as of November 18.",
-      "source": "security.com",
-      "url": "https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now",
+      "title": "CISA adds four actively exploited flaws to KEV catalog, patch deadline Nov 23",
+      "summary": "CISA added four vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation: Apache Roller (CVE-2026-129448), Cisco Expressway (CVE-2026-76466), SAP NetWeaver (CVE-2025-42884) and VMware vCenter (CVE-2026-123890). Federal agencies must patch all four by November 23, 2026.",
+      "source": "CISA",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "published": "2026-11-20",
+      "tag": "PATCH"
+    },
+    {
+      "title": "F5 releases emergency patches for six critical BIG-IP flaws",
+      "summary": "F5 released emergency engineering hotfixes for six critical stack-based buffer overflow flaws in BIG-IP's Traffic Management Microkernel, all scored CVSS 9.8. An unauthenticated remote attacker could crash the traffic-handling process or potentially execute code; no exploitation had been reported at disclosure.",
+      "source": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/critical-f5-big-ip-vulnerabilities/",
       "published": "2026-11-18",
       "tag": "VULNERABILITY"
     },
     {
-      "title": "Optimizely CDN compromise injected card skimmers into 178 organizations' sites",
-      "summary": "Attackers abused a customer-editable Optimizely CDN snippet to inject card-skimming and crypto-clipping code into websites of 178 organizations, including CNN, BBC, Fox News and Zoom. The injection ran roughly 04:21-21:52 UTC on November 16 across 1,611 snippets; Optimizely has not yet published a post-mortem.",
-      "source": "BlueSec Intel",
-      "url": "https://news.bluesec.io/briefings/2026/11/20/2026-11-20/",
-      "published": "2026-11-20",
-      "tag": "BREACH"
-    },
-    {
-      "title": "NVIDIA investigating Gentlemen ransomware breach claims after third-party incident",
-      "summary": "NVIDIA said it found no evidence its own systems were compromised after the Gentlemen ransomware group listed it on its leak site with a nine-day countdown. The group claims a breach at a third-party service provider; it operates a double-extortion model and claims over 1,100 victims in under two years.",
-      "source": "Aviatrix",
-      "url": "https://aviatrix.ai/threat-research-center/nvidia-investigating-gentlemen-ransomware-breach-claims/",
-      "published": "2026-11-20",
-      "tag": "RANSOMWARE"
+      "title": "SonicWall SSL VPN flaw lets attackers skip SAML multi-factor authentication",
+      "summary": "CVE-2026-19868 lets an attacker with valid credentials for a non-SAML login method bypass SAML multi-factor authentication on SonicWall SSL VPN, and CISA lists it as exploited. SonicWall says there is no workaround; admins should upgrade to the latest SonicOS release and review SSL VPN logins for sessions that skipped the SAML step.",
+      "source": "FireCompass",
+      "url": "https://firecompass.com/weekly-report-new-hacking-techniques-and-critical-cves-02-nov-to-08-nov-2026/",
+      "published": "2026-11-19",
+      "tag": "VULNERABILITY"
     }
   ]
 }
