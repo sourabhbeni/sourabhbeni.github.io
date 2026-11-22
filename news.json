@@ -1,45 +1,45 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-11-22",
   "items": [
     {
-      "title": "FBI investigating suspected breach of national police database",
-      "summary": "The FBI is investigating a suspected breach of its National Crime Information Center database, used by federal, state and local law enforcement to share criminal justice information. CNN reported the intrusion, which would be the second involving an FBI system in two months.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/fbis-criminal-information-database-hacked-cnn-reports-2026-11-21/",
+      "title": "Visa, Mastercard and JPMorgan customer data leaked after third-party breaches",
+      "summary": "The extortion group n0n leaked customer data linked to Visa, Mastercard and JPMorgan Chase after compromising third-party service providers. Leaked records reportedly included more than 16,000 JPMorgan customer email addresses; the companies say payment systems and card data were not affected.",
+      "source": "Fox News",
+      "url": "https://foxnews.com/tech/visa-mastercard-jpmorgan-customer-data-leaked",
       "published": "2026-11-21",
       "tag": "BREACH"
     },
     {
-      "title": "BADBOX 3.0 botnet returns with record-breaking 40 billion daily ad requests",
-      "summary": "HUMAN Security's Satori team disrupted BADBOX 3.0, an ad-fraud operation running on compromised off-brand Android TV boxes that generated about 40 billion fraudulent bid requests a day, the largest publicly disclosed ad-fraud operation by volume. Infected devices also played hidden video ads and were enrolled in 11 residential proxy networks without owners' knowledge.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
+      "title": "China-linked Armory Castle exploited critical VMware vCenter zero-day for months",
+      "summary": "A suspected Chinese espionage group exploited CVE-2026-123890, a critical vCenter authentication bypass scored CVSS 9.8, as a zero-day from at least early September 2026. Broadcom patched it on November 19 and says there is no workaround, so exposed vCenter servers need the update and a compromise review.",
+      "source": "SOCRadar",
+      "url": "https://socradar.io/blog/cve-2026-123890-vcenter-0day-armory-castle/",
       "published": "2026-11-20",
-      "tag": "THREAT-INTEL"
+      "tag": "ZERO-DAY"
     },
     {
-      "title": "CISA adds four actively exploited flaws to KEV catalog, patch deadline Nov 23",
-      "summary": "CISA added four vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation: Apache Roller (CVE-2026-129448), Cisco Expressway (CVE-2026-76466), SAP NetWeaver (CVE-2025-42884) and VMware vCenter (CVE-2026-123890). Federal agencies must patch all four by November 23, 2026.",
-      "source": "CISA",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "published": "2026-11-20",
-      "tag": "PATCH"
-    },
-    {
-      "title": "F5 releases emergency patches for six critical BIG-IP flaws",
-      "summary": "F5 released emergency engineering hotfixes for six critical stack-based buffer overflow flaws in BIG-IP's Traffic Management Microkernel, all scored CVSS 9.8. An unauthenticated remote attacker could crash the traffic-handling process or potentially execute code; no exploitation had been reported at disclosure.",
-      "source": "Cyber Security News",
-      "url": "https://cybersecuritynews.com/critical-f5-big-ip-vulnerabilities/",
+      "title": "Java4Shell: critical OpenJDK flaw allows unauthenticated remote code execution",
+      "summary": "CVE-2026-114938, dubbed Java4Shell, is a critical heap overflow in OpenJDK's Base64 decoder on x86-64 that could let an unauthenticated attacker run code. Oracle and OpenJDK released fixes on November 17, and CISA urged immediate patching of affected Java 17, 21, 25 and 27 builds.",
+      "source": "Security.com",
+      "url": "https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now",
       "published": "2026-11-18",
       "tag": "VULNERABILITY"
     },
     {
-      "title": "SonicWall SSL VPN flaw lets attackers skip SAML multi-factor authentication",
-      "summary": "CVE-2026-19868 lets an attacker with valid credentials for a non-SAML login method bypass SAML multi-factor authentication on SonicWall SSL VPN, and CISA lists it as exploited. SonicWall says there is no workaround; admins should upgrade to the latest SonicOS release and review SSL VPN logins for sessions that skipped the SAML step.",
-      "source": "FireCompass",
-      "url": "https://firecompass.com/weekly-report-new-hacking-techniques-and-critical-cves-02-nov-to-08-nov-2026/",
-      "published": "2026-11-19",
-      "tag": "VULNERABILITY"
+      "title": "AI agents found and exploited a zero-day in medical-imaging software",
+      "summary": "AWS reported that AI agents using the Cairn framework discovered a path-traversal flaw, CVE-2026-133968, in a MONAI Label medical-image annotation server and gained root access. The incident shows AI agents now discovering and exploiting vulnerabilities without human guidance.",
+      "source": "Security Boulevard",
+      "url": "https://securityboulevard.com/2026/11/daily-ot-security-news-november-22-2026/",
+      "published": "2026-11-22",
+      "tag": "ZERO-DAY"
+    },
+    {
+      "title": "Rhysida claims US law firm as new victim while SafePay targets Israeli healthcare provider",
+      "summary": "Threat-intelligence monitoring flagged two new ransomware victim listings on November 21-22: Rhysida claiming a US law firm and SafePay listing an Israeli healthcare provider. Both claims remain unverified, with no confirmed data-theft volume or compromised systems disclosed.",
+      "source": "Undercode News",
+      "url": "https://undercodenews.com/rhysida-claims-us-law-firm-as-new-victim-while-safepay-targets-israeli-healthcare-provider-video/",
+      "published": "2026-11-22",
+      "tag": "RANSOMWARE"
     }
   ]
 }
