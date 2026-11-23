@@ -1,45 +1,53 @@
 {
-  "updated": "2026-11-22",
   "items": [
     {
-      "title": "Visa, Mastercard and JPMorgan customer data leaked after third-party breaches",
-      "summary": "The extortion group n0n leaked customer data linked to Visa, Mastercard and JPMorgan Chase after compromising third-party service providers. Leaked records reportedly included more than 16,000 JPMorgan customer email addresses; the companies say payment systems and card data were not affected.",
-      "source": "Fox News",
-      "url": "https://foxnews.com/tech/visa-mastercard-jpmorgan-customer-data-leaked",
-      "published": "2026-11-21",
-      "tag": "BREACH"
+      "published": "2026-11-23",
+      "source": "BleepingComputer",
+      "summary": "CISA added CVE-2026-76466 to its Known Exploited Vulnerabilities catalog on November 20 after researchers reported active exploitation of the critical hard-coded-credentials flaw in clustered Cisco Expressway devices. The flaw lets an unauthenticated attacker run commands as root; federal agencies must patch by November 23, and the fix is Expressway X15.5.20.",
+      "tag": "ZERO-DAY",
+      "title": "CISA: critical Cisco Expressway flaw (CVE-2026-76466) now actively exploited",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/"
     },
     {
-      "title": "China-linked Armory Castle exploited critical VMware vCenter zero-day for months",
-      "summary": "A suspected Chinese espionage group exploited CVE-2026-123890, a critical vCenter authentication bypass scored CVSS 9.8, as a zero-day from at least early September 2026. Broadcom patched it on November 19 and says there is no workaround, so exposed vCenter servers need the update and a compromise review.",
-      "source": "SOCRadar",
-      "url": "https://socradar.io/blog/cve-2026-123890-vcenter-0day-armory-castle/",
-      "published": "2026-11-20",
-      "tag": "ZERO-DAY"
-    },
-    {
-      "title": "Java4Shell: critical OpenJDK flaw allows unauthenticated remote code execution",
-      "summary": "CVE-2026-114938, dubbed Java4Shell, is a critical heap overflow in OpenJDK's Base64 decoder on x86-64 that could let an unauthenticated attacker run code. Oracle and OpenJDK released fixes on November 17, and CISA urged immediate patching of affected Java 17, 21, 25 and 27 builds.",
-      "source": "Security.com",
-      "url": "https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now",
-      "published": "2026-11-18",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "AI agents found and exploited a zero-day in medical-imaging software",
-      "summary": "AWS reported that AI agents using the Cairn framework discovered a path-traversal flaw, CVE-2026-133968, in a MONAI Label medical-image annotation server and gained root access. The incident shows AI agents now discovering and exploiting vulnerabilities without human guidance.",
-      "source": "Security Boulevard",
-      "url": "https://securityboulevard.com/2026/11/daily-ot-security-news-november-22-2026/",
       "published": "2026-11-22",
-      "tag": "ZERO-DAY"
+      "source": "CSRAID",
+      "summary": "The newly emerged ransomware group n0n claims it breached third-party vendors serving JPMorgan Chase, Visa and Mastercard, leaking marketing and contact data for thousands of customers. The banks say no payment systems were compromised, and the FBI and Secret Service are investigating.",
+      "tag": "BREACH",
+      "title": "New n0n ransomware group leaks data tied to JPMorgan, Visa and Mastercard",
+      "url": "https://news.csraid.com/en/hub/n0n-ransomware-leak-jpmorgan-visa-mastercard-data-breach"
     },
     {
-      "title": "Rhysida claims US law firm as new victim while SafePay targets Israeli healthcare provider",
-      "summary": "Threat-intelligence monitoring flagged two new ransomware victim listings on November 21-22: Rhysida claiming a US law firm and SafePay listing an Israeli healthcare provider. Both claims remain unverified, with no confirmed data-theft volume or compromised systems disclosed.",
-      "source": "Undercode News",
-      "url": "https://undercodenews.com/rhysida-claims-us-law-firm-as-new-victim-while-safepay-targets-israeli-healthcare-provider-video/",
       "published": "2026-11-22",
-      "tag": "RANSOMWARE"
+      "source": "BleepingComputer",
+      "summary": "E-commerce platform Cleverbridge confirmed hackers copied customers' payment card numbers, expiry dates and CVV codes after detecting unauthorized activity on November 4. The company began notifying affected customers on November 20 and says the incident was not ransomware; it has not disclosed how many people were affected.",
+      "tag": "BREACH",
+      "title": "Cleverbridge breach exposed customers' card numbers and CVV codes",
+      "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/"
+    },
+    {
+      "published": "2026-11-22",
+      "source": "Jscrambler",
+      "summary": "An attacker exploited a flaw in Optimizely Web Experimentation's account sign-up flow to inject malicious JavaScript into projects belonging to 178 organizations, including the BBC, CNN, Zoom and HSBC, on November 16. The code swapped cryptocurrency wallet addresses and skimmed card details from visitors before Optimizely removed it the same day.",
+      "tag": "VULNERABILITY",
+      "title": "Optimizely supply-chain attack planted skimmers on 178 major websites",
+      "url": "https://jscrambler.com/blog/optimizely-supply-chain-attack-facts-timeline-and-lessons/"
+    },
+    {
+      "published": "2026-11-22",
+      "source": "Live Threat",
+      "summary": "CISA, the FBI and international partners warned that the SafePay ransomware gang has breached more than 600 critical-infrastructure organizations worldwide since August 2024. The group gains entry through exposed credentials and VPN endpoints, then uses double extortion, stealing data before encrypting systems.",
+      "tag": "RANSOMWARE",
+      "title": "SafePay ransomware has hit over 600 critical-infrastructure organizations, CISA warns",
+      "url": "https://www.livethreat.ai/intelligence/cisa-safepay-ransomware-hit-over-600-critical-infrastructure-orgs-71136"
+    },
+    {
+      "published": "2026-11-22",
+      "source": "Ransom-DB",
+      "summary": "Ransomware leak-site claims jumped 39.6% last week to 317 victims, driven by a 119-victim dump on November 16, according to Ransom-DB's weekly tracking. New group n0n led with 67 claims, Qilin and The_Gentlemen tied at 24 each, and the United States accounted for over half of all targets.",
+      "tag": "THREAT-INTEL",
+      "title": "Ransomware claims surged 40% last week to 317 victims, led by new group n0n",
+      "url": "https://www.ransom-db.com/blog/weekly-ransomware-trends-317-attacks-n0n-qilin-safepay"
     }
-  ]
+  ],
+  "updated": "2026-11-23"
 }
