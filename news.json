@@ -1,53 +1,45 @@
 {
+  "updated": "2026-11-24",
   "items": [
     {
-      "published": "2026-11-23",
+      "title": "NVIDIA investigating ransomware claim after The Gentlemen lists it on leak site",
+      "summary": "The Gentlemen ransomware gang added NVIDIA to its leak site on November 18 with a countdown to publish data on November 28, but has shared no evidence of a breach. NVIDIA says it has found no sign its own systems were compromised and is investigating whether a third-party partner was hit.",
+      "source": "The Cyber Express",
+      "url": "https://thecyberexpress.com/nvidia-cyberattack-data-breach-the-gentlemen/",
+      "published": "2026-11-24",
+      "tag": "RANSOMWARE"
+    },
+    {
+      "title": "VMware patches another critical 9.8 vCenter auth bypass in batch of 23 flaws",
+      "summary": "Broadcom shipped patches for 23 VMware vulnerabilities, including CVE-2026-123903, a critical 9.8-rated authentication bypass in the vCenter Directory Service. The flaw is distinct from the CVE-2026-123890 zero-day exploited since September by a suspected China-nexus group.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+      "published": "2026-11-24",
+      "tag": "ZERO-DAY"
+    },
+    {
+      "title": "McDonald's Japan discloses breach exposing customer purchase and location data",
+      "summary": "Attackers accessed a database behind McDonald's Japan's official app, exposing customers' purchase histories, IP addresses, mobile device location data and internal customer IDs. Names, email addresses, phone numbers and payment card data were not affected, and the number of people impacted was not disclosed.",
       "source": "BleepingComputer",
-      "summary": "CISA added CVE-2026-76466 to its Known Exploited Vulnerabilities catalog on November 20 after researchers reported active exploitation of the critical hard-coded-credentials flaw in clustered Cisco Expressway devices. The flaw lets an unauthenticated attacker run commands as root; federal agencies must patch by November 23, and the fix is Expressway X15.5.20.",
-      "tag": "ZERO-DAY",
-      "title": "CISA: critical Cisco Expressway flaw (CVE-2026-76466) now actively exploited",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/"
+      "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
+      "published": "2026-11-24",
+      "tag": "BREACH"
     },
     {
-      "published": "2026-11-22",
-      "source": "CSRAID",
-      "summary": "The newly emerged ransomware group n0n claims it breached third-party vendors serving JPMorgan Chase, Visa and Mastercard, leaking marketing and contact data for thousands of customers. The banks say no payment systems were compromised, and the FBI and Secret Service are investigating.",
-      "tag": "BREACH",
-      "title": "New n0n ransomware group leaks data tied to JPMorgan, Visa and Mastercard",
-      "url": "https://news.csraid.com/en/hub/n0n-ransomware-leak-jpmorgan-visa-mastercard-data-breach"
+      "title": "Ransomware leak-site victims hit record 2,830 in Q3 2026",
+      "summary": "Ransomware groups listed 2,830 victims on data leak sites in Q3 2026, the highest quarterly total on record, according to Check Point Research. A total of 117 ransomware brands claimed at least one victim, up from 91 in Q2, while fewer victims are paying ransoms.",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/11/24/check-point-ransomware-attacks-q3-2026-report/",
+      "published": "2026-11-24",
+      "tag": "THREAT-INTEL"
     },
     {
-      "published": "2026-11-22",
-      "source": "BleepingComputer",
-      "summary": "E-commerce platform Cleverbridge confirmed hackers copied customers' payment card numbers, expiry dates and CVV codes after detecting unauthorized activity on November 4. The company began notifying affected customers on November 20 and says the incident was not ransomware; it has not disclosed how many people were affected.",
-      "tag": "BREACH",
-      "title": "Cleverbridge breach exposed customers' card numbers and CVV codes",
-      "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/"
-    },
-    {
-      "published": "2026-11-22",
-      "source": "Jscrambler",
-      "summary": "An attacker exploited a flaw in Optimizely Web Experimentation's account sign-up flow to inject malicious JavaScript into projects belonging to 178 organizations, including the BBC, CNN, Zoom and HSBC, on November 16. The code swapped cryptocurrency wallet addresses and skimmed card details from visitors before Optimizely removed it the same day.",
-      "tag": "VULNERABILITY",
-      "title": "Optimizely supply-chain attack planted skimmers on 178 major websites",
-      "url": "https://jscrambler.com/blog/optimizely-supply-chain-attack-facts-timeline-and-lessons/"
-    },
-    {
-      "published": "2026-11-22",
-      "source": "Live Threat",
-      "summary": "CISA, the FBI and international partners warned that the SafePay ransomware gang has breached more than 600 critical-infrastructure organizations worldwide since August 2024. The group gains entry through exposed credentials and VPN endpoints, then uses double extortion, stealing data before encrypting systems.",
-      "tag": "RANSOMWARE",
-      "title": "SafePay ransomware has hit over 600 critical-infrastructure organizations, CISA warns",
-      "url": "https://www.livethreat.ai/intelligence/cisa-safepay-ransomware-hit-over-600-critical-infrastructure-orgs-71136"
-    },
-    {
-      "published": "2026-11-22",
-      "source": "Ransom-DB",
-      "summary": "Ransomware leak-site claims jumped 39.6% last week to 317 victims, driven by a 119-victim dump on November 16, according to Ransom-DB's weekly tracking. New group n0n led with 67 claims, Qilin and The_Gentlemen tied at 24 each, and the United States accounted for over half of all targets.",
-      "tag": "THREAT-INTEL",
-      "title": "Ransomware claims surged 40% last week to 317 victims, led by new group n0n",
-      "url": "https://www.ransom-db.com/blog/weekly-ransomware-trends-317-attacks-n0n-qilin-safepay"
+      "title": "Java4Shell: critical OpenJDK flaw allows unauthenticated remote code execution",
+      "summary": "CVE-2026-114938, dubbed Java4Shell, is a critical heap overflow in the Base64 decoder of the OpenJDK HotSpot JVM on x86-64. Oracle and OpenJDK released fixes on November 17, and CISA urged immediate patching; no in-the-wild exploitation had been seen at disclosure.",
+      "source": "SECURITY.COM",
+      "url": "https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now",
+      "published": "2026-11-18",
+      "tag": "VULNERABILITY"
     }
-  ],
-  "updated": "2026-11-23"
+  ]
 }
