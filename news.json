@@ -1,45 +1,45 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-25",
   "items": [
     {
-      "title": "NVIDIA investigating ransomware claim after The Gentlemen lists it on leak site",
-      "summary": "The Gentlemen ransomware gang added NVIDIA to its leak site on November 18 with a countdown to publish data on November 28, but has shared no evidence of a breach. NVIDIA says it has found no sign its own systems were compromised and is investigating whether a third-party partner was hit.",
-      "source": "The Cyber Express",
-      "url": "https://thecyberexpress.com/nvidia-cyberattack-data-breach-the-gentlemen/",
-      "published": "2026-11-24",
-      "tag": "RANSOMWARE"
-    },
-    {
-      "title": "VMware patches another critical 9.8 vCenter auth bypass in batch of 23 flaws",
-      "summary": "Broadcom shipped patches for 23 VMware vulnerabilities, including CVE-2026-123903, a critical 9.8-rated authentication bypass in the vCenter Directory Service. The flaw is distinct from the CVE-2026-123890 zero-day exploited since September by a suspected China-nexus group.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-      "published": "2026-11-24",
-      "tag": "ZERO-DAY"
-    },
-    {
-      "title": "McDonald's Japan discloses breach exposing customer purchase and location data",
-      "summary": "Attackers accessed a database behind McDonald's Japan's official app, exposing customers' purchase histories, IP addresses, mobile device location data and internal customer IDs. Names, email addresses, phone numbers and payment card data were not affected, and the number of people impacted was not disclosed.",
+      "title": "Hackers reportedly breach unclassified CIA and ODNI intelligence analysis system",
+      "summary": "Attackers breached an unclassified open-source intelligence analysis system used by the CIA and the Office of the Director of National Intelligence, reportedly using the ARTEX AI-driven penetration-testing framework. No classified networks or data were affected and officials say the incident is resolved, though what was taken remains unclear.",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-      "published": "2026-11-24",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
+      "published": "2026-11-25",
       "tag": "BREACH"
     },
     {
-      "title": "Ransomware leak-site victims hit record 2,830 in Q3 2026",
-      "summary": "Ransomware groups listed 2,830 victims on data leak sites in Q3 2026, the highest quarterly total on record, according to Check Point Research. A total of 117 ransomware brands claimed at least one victim, up from 91 in Q2, while fewer victims are paying ransoms.",
-      "source": "Help Net Security",
-      "url": "https://www.helpnetsecurity.com/2026/11/24/check-point-ransomware-attacks-q3-2026-report/",
+      "title": "AI-assisted campaign compromises 24 Check Point management servers across 22 organizations",
+      "summary": "GreyNoise tracked an unattributed, likely AI-assisted campaign dubbed GT13 that compromised 24 Check Point Security Management servers at 22 organizations in 17 countries, operating from 99 IP addresses and exploiting known flaws including the CVE-2026-16232 SmartConsole auth bypass.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
       "published": "2026-11-24",
       "tag": "THREAT-INTEL"
     },
     {
-      "title": "Java4Shell: critical OpenJDK flaw allows unauthenticated remote code execution",
-      "summary": "CVE-2026-114938, dubbed Java4Shell, is a critical heap overflow in the Base64 decoder of the OpenJDK HotSpot JVM on x86-64. Oracle and OpenJDK released fixes on November 17, and CISA urged immediate patching; no in-the-wild exploitation had been seen at disclosure.",
-      "source": "SECURITY.COM",
-      "url": "https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now",
-      "published": "2026-11-18",
-      "tag": "VULNERABILITY"
+      "title": "Critical Drupal RCE flaw actively exploited; CISA orders patching by November 27",
+      "summary": "CVE-2026-132165, a critical 9.8-rated remote code execution flaw in Drupal core's installer found by Anthropic's OSS Scanner, has been exploited on live sites since November 19. CISA added it to its Known Exploited Vulnerabilities catalog on November 24, ordering federal agencies to patch by November 27.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+      "published": "2026-11-25",
+      "tag": "ZERO-DAY"
+    },
+    {
+      "title": "El Cajon ransomware leak exposes 7.8TB including undercover police identities",
+      "summary": "Nearly 8 terabytes of City of El Cajon data, including undercover police rosters, 911 call recordings, W-2 forms and EMS patient records, surfaced on a ransomware leak site after a network security incident on September 27. The city says it remains fully operational while the investigation continues.",
+      "source": "NY Post",
+      "url": "https://nypost.com/2026/11/24/us-news/el-cajon-cyberattack-exposes-7-8-terabytes-of-data-including-undercover-police-records/",
+      "published": "2026-11-24",
+      "tag": "RANSOMWARE"
+    },
+    {
+      "title": "Attackers exploit CVSS 10.0 Hex.pm flaw to run commands on six registry servers",
+      "summary": "Attackers exploited CVE-2026-129514, a maximum-severity deserialization flaw in Hex.pm's request parser, to execute operating system commands on six production servers of the Elixir and Erlang package registry. The flaw dated back to February 2016; no packages were tampered with, but account data may have been read.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+      "published": "2026-11-25",
+      "tag": "ZERO-DAY"
     }
   ]
 }
