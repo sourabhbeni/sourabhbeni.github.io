@@ -1,45 +1,45 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "items": [
     {
-      "title": "Hackers reportedly breach unclassified CIA and ODNI intelligence analysis system",
-      "summary": "Attackers breached an unclassified open-source intelligence analysis system used by the CIA and the Office of the Director of National Intelligence, reportedly using the ARTEX AI-driven penetration-testing framework. No classified networks or data were affected and officials say the incident is resolved, though what was taken remains unclear.",
+      "title": "1Password customer data stolen after employee GitHub account breach",
+      "summary": "1Password disclosed a breach after an attacker compromised an employee's corporate GitHub account and injected malicious code into backend services, stealing customer names, email addresses, account metadata and source code. Customer password vaults and their encryption keys were not accessed.",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
       "published": "2026-11-25",
       "tag": "BREACH"
     },
     {
-      "title": "AI-assisted campaign compromises 24 Check Point management servers across 22 organizations",
-      "summary": "GreyNoise tracked an unattributed, likely AI-assisted campaign dubbed GT13 that compromised 24 Check Point Security Management servers at 22 organizations in 17 countries, operating from 99 IP addresses and exploiting known flaws including the CVE-2026-16232 SmartConsole auth bypass.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
-      "published": "2026-11-24",
-      "tag": "THREAT-INTEL"
-    },
-    {
-      "title": "Critical Drupal RCE flaw actively exploited; CISA orders patching by November 27",
-      "summary": "CVE-2026-132165, a critical 9.8-rated remote code execution flaw in Drupal core's installer found by Anthropic's OSS Scanner, has been exploited on live sites since November 19. CISA added it to its Known Exploited Vulnerabilities catalog on November 24, ordering federal agencies to patch by November 27.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-      "published": "2026-11-25",
-      "tag": "ZERO-DAY"
-    },
-    {
-      "title": "El Cajon ransomware leak exposes 7.8TB including undercover police identities",
-      "summary": "Nearly 8 terabytes of City of El Cajon data, including undercover police rosters, 911 call recordings, W-2 forms and EMS patient records, surfaced on a ransomware leak site after a network security incident on September 27. The city says it remains fully operational while the investigation continues.",
-      "source": "NY Post",
-      "url": "https://nypost.com/2026/11/24/us-news/el-cajon-cyberattack-exposes-7-8-terabytes-of-data-including-undercover-police-records/",
-      "published": "2026-11-24",
+      "title": "Hackers claim USA Today breach exposed 166 million customer records",
+      "summary": "The n0n ransomware cartel claims to have stolen 166 million USA Today subscriber records, including plaintext email addresses, subscription and billing data, and device details, posting the publisher on its leak site with a six-day countdown. The claim is unverified and USA Today has not confirmed a breach.",
+      "source": "Cybernews",
+      "url": "https://cybernews.com/security/usa-today-hacker-data-breach/",
+      "published": "2026-11-26",
       "tag": "RANSOMWARE"
     },
     {
-      "title": "Attackers exploit CVSS 10.0 Hex.pm flaw to run commands on six registry servers",
-      "summary": "Attackers exploited CVE-2026-129514, a maximum-severity deserialization flaw in Hex.pm's request parser, to execute operating system commands on six production servers of the Elixir and Erlang package registry. The flaw dated back to February 2016; no packages were tampered with, but account data may have been read.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "published": "2026-11-25",
-      "tag": "ZERO-DAY"
+      "title": "NFS2ROOT: critical Linux kernel flaw grants unauthenticated remote root",
+      "summary": "CVE-2026-99362, dubbed NFS2ROOT, is a CVSS 9.8 heap overflow in the Linux kernel's NFS server that lets an unauthenticated attacker gain root on exposed file servers, NAS devices and Kubernetes storage nodes via TCP port 2049. The flaw sat undetected for 12 years; patched kernels are available.",
+      "source": "Cybernews",
+      "url": "https://cybernews.com/security/nfs2root-linux-kernel-vulnerability-exposes-nas-kubernetes/",
+      "published": "2026-11-26",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "Ransomware gang claims 800,000 files stolen from Burger King parent",
+      "summary": "The Inception ransomware group claims to have stolen about 800,000 files from Restaurant Brands International, parent of Burger King, Tim Hortons, Popeyes and Firehouse Subs, including 126,000 Burger King customer records and corporate Slack and OneDrive exports. RBI has not confirmed the breach and no data samples were provided.",
+      "source": "Cybernews",
+      "url": "https://cybernews.com/security/burger-king-owner-ransomware-claims/",
+      "published": "2026-11-26",
+      "tag": "RANSOMWARE"
+    },
+    {
+      "title": "Nine flaws to patch now as CISA adds exploited Drupal, Xen Orchestra and NGINX bugs to KEV",
+      "summary": "CISA added actively exploited flaws in Xen Orchestra, Drupal Core and NGINX HTTP/2 to its Known Exploited Vulnerabilities catalog, with fixes available and a November 28 federal patching deadline. The roundup also covers exploited Azure API Management, Optimizely, PHP and Brotli flaws.",
+      "source": "InviDe Labs",
+      "url": "https://blog.invidelabs.com/vulnerability-triage-november-2026/",
+      "published": "2026-11-26",
+      "tag": "PATCH"
     }
   ]
 }
