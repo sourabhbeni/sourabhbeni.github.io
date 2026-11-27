@@ -1,45 +1,53 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-27",
   "items": [
     {
-      "title": "1Password customer data stolen after employee GitHub account breach",
-      "summary": "1Password disclosed a breach after an attacker compromised an employee's corporate GitHub account and injected malicious code into backend services, stealing customer names, email addresses, account metadata and source code. Customer password vaults and their encryption keys were not accessed.",
+      "title": "SAP confirms security incident after suspicious GitHub activity",
+      "summary": "SAP confirmed a security incident after detecting suspicious activity in its GitHub environment, where reports say attackers stole employee authentication tokens and copied and altered source code. SAP says it has found no evidence of unauthorized access to customer business data so far.",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-      "published": "2026-11-25",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+      "published": "2026-11-27",
       "tag": "BREACH"
     },
     {
-      "title": "Hackers claim USA Today breach exposed 166 million customer records",
-      "summary": "The n0n ransomware cartel claims to have stolen 166 million USA Today subscriber records, including plaintext email addresses, subscription and billing data, and device details, posting the publisher on its leak site with a six-day countdown. The claim is unverified and USA Today has not confirmed a breach.",
-      "source": "Cybernews",
-      "url": "https://cybernews.com/security/usa-today-hacker-data-breach/",
+      "title": "Treasury's FinCEN unit shuts down systems due to cybersecurity incident",
+      "summary": "The U.S. Treasury's Financial Crimes Enforcement Network took some systems offline after unauthorized access to a limited subset of its systems, extending Bank Secrecy Act filing deadlines to December 30 while the FBI, CISA and forensic examiners investigate.",
+      "source": "Security Boulevard",
+      "url": "https://securityboulevard.com/2026/11/treasurys-fincen-unit-shuts-down-systems-due-to-cybersecurity-incident/",
       "published": "2026-11-26",
-      "tag": "RANSOMWARE"
+      "tag": "BREACH"
     },
     {
-      "title": "NFS2ROOT: critical Linux kernel flaw grants unauthenticated remote root",
-      "summary": "CVE-2026-99362, dubbed NFS2ROOT, is a CVSS 9.8 heap overflow in the Linux kernel's NFS server that lets an unauthenticated attacker gain root on exposed file servers, NAS devices and Kubernetes storage nodes via TCP port 2049. The flaw sat undetected for 12 years; patched kernels are available.",
-      "source": "Cybernews",
-      "url": "https://cybernews.com/security/nfs2root-linux-kernel-vulnerability-exposes-nas-kubernetes/",
-      "published": "2026-11-26",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "Ransomware gang claims 800,000 files stolen from Burger King parent",
-      "summary": "The Inception ransomware group claims to have stolen about 800,000 files from Restaurant Brands International, parent of Burger King, Tim Hortons, Popeyes and Firehouse Subs, including 126,000 Burger King customer records and corporate Slack and OneDrive exports. RBI has not confirmed the breach and no data samples were provided.",
-      "source": "Cybernews",
-      "url": "https://cybernews.com/security/burger-king-owner-ransomware-claims/",
-      "published": "2026-11-26",
-      "tag": "RANSOMWARE"
-    },
-    {
-      "title": "Nine flaws to patch now as CISA adds exploited Drupal, Xen Orchestra and NGINX bugs to KEV",
-      "summary": "CISA added actively exploited flaws in Xen Orchestra, Drupal Core and NGINX HTTP/2 to its Known Exploited Vulnerabilities catalog, with fixes available and a November 28 federal patching deadline. The roundup also covers exploited Azure API Management, Optimizely, PHP and Brotli flaws.",
-      "source": "InviDe Labs",
-      "url": "https://blog.invidelabs.com/vulnerability-triage-november-2026/",
-      "published": "2026-11-26",
+      "title": "Broadcom patches 23 VMware flaws, including four critical bugs",
+      "summary": "VMSA-2026-0011 fixes 23 vulnerabilities across VMware's management plane and hypervisors, including a 9.8-rated vCenter authentication bypass (CVE-2026-123903) and two 9.8-rated ESX flaws, just days after a separate vCenter zero-day was patched.",
+      "source": "PKGuild",
+      "url": "https://www.pkguild.com/2026/11/24/vmsa-2026-0011-vmware-security-patch-remediation/",
+      "published": "2026-11-24",
       "tag": "PATCH"
+    },
+    {
+      "title": "November's ransomware record: 317 victims in one week as a new gang tops the charts",
+      "summary": "Ransomware gangs claimed 317 victims in the week of November 15-22, the worst week on record, with newcomer group n0n claiming 67 victims alone. November is already the worst month ever recorded, though researchers warn n0n inflates its victim count.",
+      "source": "QUE.com",
+      "url": "https://que.com/novembers-ransomware-record-317-victims-in-one-week-as-a-new-gang-tops-the-charts/",
+      "published": "2026-11-27",
+      "tag": "RANSOMWARE"
+    },
+    {
+      "title": "Booba ransomware crosses from a water plant into local-government IT",
+      "summary": "Booba ransomware hit an unnamed U.S. East Coast water treatment plant and spread to the local government network overseeing it, forcing responders to isolate 48 machines. Booba made up 44% of ransomware cases handled by ThreatDown's analysts over the past 90 days.",
+      "source": "Security Boulevard",
+      "url": "https://securityboulevard.com/2026/11/daily-ot-security-news-november-27-2026/",
+      "published": "2026-11-27",
+      "tag": "RANSOMWARE"
+    },
+    {
+      "title": "Hackers test malware against Microsoft Defender until it runs without triggering an alert",
+      "summary": "A Russian-speaking ransomware crew iteratively tested its Rust-based Streamer implant against Microsoft Defender for Endpoint until a revised build reached its command-and-control server with no alerts, showing that an empty alert queue does not mean an endpoint is clean.",
+      "source": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/malware-against-microsoft-defender/",
+      "published": "2026-11-26",
+      "tag": "THREAT-INTEL"
     }
   ]
 }
