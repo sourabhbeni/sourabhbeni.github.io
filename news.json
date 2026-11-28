@@ -1,53 +1,53 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "items": [
     {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "summary": "SAP confirmed a security incident after detecting suspicious activity in its GitHub environment, where reports say attackers stole employee authentication tokens and copied and altered source code. SAP says it has found no evidence of unauthorized access to customer business data so far.",
+      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "summary": "A zero-day in the Cacti network monitoring platform, dubbed 4HTTP2SHELL, lets an unauthenticated attacker reach remote code execution in four HTTP requests when the guest account is enabled. The proof-of-concept was published publicly on November 26 and no patch or CVE exists yet.",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "published": "2026-11-27",
+      "tag": "ZERO-DAY"
+    },
+    {
+      "title": "Hackers breach US Air Force flagship Cloud One computing platform",
+      "summary": "Hackers breached Cloud One, the US Air Force's flagship cloud platform, exploiting a software flaw to reach its control plane, according to Reuters. The intrusion was discovered during a system upgrade, and migrations and updates on the platform have been paused while Cyber Command assesses the damage.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/11/27/us-news/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
       "published": "2026-11-27",
       "tag": "BREACH"
     },
     {
-      "title": "Treasury's FinCEN unit shuts down systems due to cybersecurity incident",
-      "summary": "The U.S. Treasury's Financial Crimes Enforcement Network took some systems offline after unauthorized access to a limited subset of its systems, extending Bank Secrecy Act filing deadlines to December 30 while the FBI, CISA and forensic examiners investigate.",
-      "source": "Security Boulevard",
-      "url": "https://securityboulevard.com/2026/11/treasurys-fincen-unit-shuts-down-systems-due-to-cybersecurity-incident/",
+      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+      "summary": "A 12-year-old heap overflow in the Linux kernel's NFS server, tracked as CVE-2026-99362 and rated 9.8, lets unauthenticated remote attackers gain root on servers with TCP port 2049 reachable. Fixed kernels are available; no exploitation in the wild has been reported.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+      "published": "2026-11-27",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "1Password hacked, customer data and source code stolen in GitHub account breach",
+      "summary": "1Password disclosed that an attacker compromised an employee's corporate GitHub account, pushed malicious code into backend services, and stole customer names, email addresses and account data plus private source code. Customer vault contents were not accessed, the company says.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
       "published": "2026-11-26",
       "tag": "BREACH"
     },
     {
-      "title": "Broadcom patches 23 VMware flaws, including four critical bugs",
-      "summary": "VMSA-2026-0011 fixes 23 vulnerabilities across VMware's management plane and hypervisors, including a 9.8-rated vCenter authentication bypass (CVE-2026-123903) and two 9.8-rated ESX flaws, just days after a separate vCenter zero-day was patched.",
-      "source": "PKGuild",
-      "url": "https://www.pkguild.com/2026/11/24/vmsa-2026-0011-vmware-security-patch-remediation/",
-      "published": "2026-11-24",
-      "tag": "PATCH"
+      "title": "Critical Java4Shell flaw (CVE-2026-114938) hits OpenJDK Base64 decoding",
+      "summary": "A critical memory-corruption flaw in OpenJDK's hardware-accelerated Base64 decoder, dubbed Java4Shell, can let a remote attacker corrupt JVM memory and potentially execute code on affected x86 systems. Oracle and OpenJDK released fixes on November 17; patch affected Java deployments now.",
+      "source": "NetSPI",
+      "url": "https://www.netspi.com/blog/executive-blog/critical-vulnerability/openjdk-base64-decoder-critical-memory-corruption-cve-2026-114938/",
+      "published": "2026-11-18",
+      "tag": "VULNERABILITY"
     },
     {
-      "title": "November's ransomware record: 317 victims in one week as a new gang tops the charts",
-      "summary": "Ransomware gangs claimed 317 victims in the week of November 15-22, the worst week on record, with newcomer group n0n claiming 67 victims alone. November is already the worst month ever recorded, though researchers warn n0n inflates its victim count.",
-      "source": "QUE.com",
-      "url": "https://que.com/novembers-ransomware-record-317-victims-in-one-week-as-a-new-gang-tops-the-charts/",
-      "published": "2026-11-27",
-      "tag": "RANSOMWARE"
-    },
-    {
-      "title": "Booba ransomware crosses from a water plant into local-government IT",
-      "summary": "Booba ransomware hit an unnamed U.S. East Coast water treatment plant and spread to the local government network overseeing it, forcing responders to isolate 48 machines. Booba made up 44% of ransomware cases handled by ThreatDown's analysts over the past 90 days.",
-      "source": "Security Boulevard",
-      "url": "https://securityboulevard.com/2026/11/daily-ot-security-news-november-27-2026/",
-      "published": "2026-11-27",
-      "tag": "RANSOMWARE"
-    },
-    {
-      "title": "Hackers test malware against Microsoft Defender until it runs without triggering an alert",
-      "summary": "A Russian-speaking ransomware crew iteratively tested its Rust-based Streamer implant against Microsoft Defender for Endpoint until a revised build reached its command-and-control server with no alerts, showing that an empty alert queue does not mean an endpoint is clean.",
-      "source": "Cyber Security News",
-      "url": "https://cybersecuritynews.com/malware-against-microsoft-defender/",
-      "published": "2026-11-26",
-      "tag": "THREAT-INTEL"
+      "title": "VMware vCenter zero-day CVE-2026-123890 exploited by China-nexus group since September",
+      "summary": "Broadcom patched CVE-2026-123890, a 9.8-rated authentication bypass in vCenter Server that lets a remote unauthenticated attacker obtain an admin session. Google Threat Intelligence Group says suspected China-nexus group Armory Castle exploited it as a zero-day since at least early September 2026.",
+      "source": "Mango Developer",
+      "url": "https://mangodeveloper.com/articles/vmware-vcenter-zero-day-cve-2026-123890-vmsa-2026-0009-patch-hunt-guide",
+      "published": "2026-11-20",
+      "tag": "ZERO-DAY"
     }
   ]
 }
