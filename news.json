@@ -1,53 +1,53 @@
 {
-  "updated": "2026-11-28",
   "items": [
     {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "summary": "A zero-day in the Cacti network monitoring platform, dubbed 4HTTP2SHELL, lets an unauthenticated attacker reach remote code execution in four HTTP requests when the guest account is enabled. The proof-of-concept was published publicly on November 26 and no patch or CVE exists yet.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "published": "2026-11-28",
+      "source": "Reuters",
+      "summary": "The College Board, which runs the SAT and the CSS Profile financial aid application, disclosed a cyberattack on the systems used to create accounts and submit aid forms. Attackers accessed basic account information for a subset of users and initiated password resets; new account creation and CSS Profile are suspended while the investigation continues.",
+      "tag": "BREACH",
+      "title": "College Board hacked: SAT administrator exposes user data, triggers password resets",
+      "url": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/"
+    },
+    {
+      "published": "2026-11-28",
+      "source": "Korea JoongAng Daily",
+      "summary": "Korea Post confirmed hackers accessed its mobile internet post office's delivery-location change service and viewed names, addresses and phone numbers of registered-mail recipients. Analysis of a single day's data found 113,855 customers affected, with the full scope still under investigation.",
+      "tag": "BREACH",
+      "title": "Korea Post breach exposes data of at least 113,855 customers",
+      "url": "https://www.koreajoongangdaily.com/business/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/12995327"
+    },
+    {
+      "published": "2026-11-29",
+      "source": "Reef Sentinel",
+      "summary": "A critical path-traversal flaw in the WP Rocket WordPress plugin (CVE-2026-125812, CVSS 9.8) lets unauthenticated attackers write and run PHP files on sites with CSS background lazy loading or local font hosting enabled. Automated exploitation began about three hours after the CVE went public; update to 3.24.2 or later.",
+      "tag": "VULNERABILITY",
+      "title": "WP Rocket flaw exploited three hours after disclosure",
+      "url": "https://www.reef-sentinel.net/n/316"
+    },
+    {
+      "published": "2026-11-29",
+      "source": "QUE.com",
+      "summary": "Ransomware leak sites listed 543 victims between November 3 and 16, with the week of November 10 alone setting a 2026 record at 353 posts. A worm-like ScreenConnect campaign dubbed SCKit reached at least 288 computers in 48 organizations, while fake help-desk callers talked users into launching Quick Assist.",
+      "tag": "RANSOMWARE",
+      "title": "November was ransomware's busiest month of 2026, and attackers came in through remote-support tools",
+      "url": "https://que.com/november-2026-ransomware-hit-a-2026-high-and-attackers-walked-in-through-remote-support-tools/"
+    },
+    {
       "published": "2026-11-27",
-      "tag": "ZERO-DAY"
+      "source": "CISA",
+      "summary": "CISA added three vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation: two GeoServer flaws (CVE-2026-120705 and CVE-2026-129243) that chain toward unauthenticated remote code execution, and the Drupal core flaw CVE-2026-136716. Federal agencies must remediate by November 30.",
+      "tag": "PATCH",
+      "title": "CISA adds GeoServer and Drupal flaws to its exploited-vulnerabilities catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     },
     {
-      "title": "Hackers breach US Air Force flagship Cloud One computing platform",
-      "summary": "Hackers breached Cloud One, the US Air Force's flagship cloud platform, exploiting a software flaw to reach its control plane, according to Reuters. The intrusion was discovered during a system upgrade, and migrations and updates on the platform have been paused while Cyber Command assesses the damage.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/11/27/us-news/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-      "published": "2026-11-27",
-      "tag": "BREACH"
-    },
-    {
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "summary": "A 12-year-old heap overflow in the Linux kernel's NFS server, tracked as CVE-2026-99362 and rated 9.8, lets unauthenticated remote attackers gain root on servers with TCP port 2049 reachable. Fixed kernels are available; no exploitation in the wild has been reported.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "published": "2026-11-27",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "1Password hacked, customer data and source code stolen in GitHub account breach",
-      "summary": "1Password disclosed that an attacker compromised an employee's corporate GitHub account, pushed malicious code into backend services, and stole customer names, email addresses and account data plus private source code. Customer vault contents were not accessed, the company says.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "published": "2026-11-26",
-      "tag": "BREACH"
-    },
-    {
-      "title": "Critical Java4Shell flaw (CVE-2026-114938) hits OpenJDK Base64 decoding",
-      "summary": "A critical memory-corruption flaw in OpenJDK's hardware-accelerated Base64 decoder, dubbed Java4Shell, can let a remote attacker corrupt JVM memory and potentially execute code on affected x86 systems. Oracle and OpenJDK released fixes on November 17; patch affected Java deployments now.",
-      "source": "NetSPI",
-      "url": "https://www.netspi.com/blog/executive-blog/critical-vulnerability/openjdk-base64-decoder-critical-memory-corruption-cve-2026-114938/",
-      "published": "2026-11-18",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "VMware vCenter zero-day CVE-2026-123890 exploited by China-nexus group since September",
-      "summary": "Broadcom patched CVE-2026-123890, a 9.8-rated authentication bypass in vCenter Server that lets a remote unauthenticated attacker obtain an admin session. Google Threat Intelligence Group says suspected China-nexus group Armory Castle exploited it as a zero-day since at least early September 2026.",
-      "source": "Mango Developer",
-      "url": "https://mangodeveloper.com/articles/vmware-vcenter-zero-day-cve-2026-123890-vmsa-2026-0009-patch-hunt-guide",
-      "published": "2026-11-20",
-      "tag": "ZERO-DAY"
+      "published": "2026-11-29",
+      "source": "u51.org",
+      "summary": "Three incidents in one week began with a developer or build-system identity rather than a customer login: 1Password's compromised GitHub account, a stolen version-control credential at Todoist, and a rogue GitHub App at Defang. The same week saw malicious code pushed into open-source pull requests in the PolinRider and wfx-loot campaigns.",
+      "tag": "THREAT-INTEL",
+      "title": "The pipeline is the perimeter: 1Password, Todoist and Defang all breached via developer identities",
+      "url": "https://u51.org/episodes/2026-11-29-0653.html"
     }
-  ]
+  ],
+  "updated": "2026-11-29"
 }
