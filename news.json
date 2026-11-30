@@ -1,53 +1,53 @@
 {
+  "updated": "2026-11-30",
   "items": [
     {
-      "published": "2026-11-28",
-      "source": "Reuters",
-      "summary": "The College Board, which runs the SAT and the CSS Profile financial aid application, disclosed a cyberattack on the systems used to create accounts and submit aid forms. Attackers accessed basic account information for a subset of users and initiated password resets; new account creation and CSS Profile are suspended while the investigation continues.",
-      "tag": "BREACH",
-      "title": "College Board hacked: SAT administrator exposes user data, triggers password resets",
-      "url": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/"
-    },
-    {
-      "published": "2026-11-28",
-      "source": "Korea JoongAng Daily",
-      "summary": "Korea Post confirmed hackers accessed its mobile internet post office's delivery-location change service and viewed names, addresses and phone numbers of registered-mail recipients. Analysis of a single day's data found 113,855 customers affected, with the full scope still under investigation.",
-      "tag": "BREACH",
-      "title": "Korea Post breach exposes data of at least 113,855 customers",
-      "url": "https://www.koreajoongangdaily.com/business/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/12995327"
-    },
-    {
+      "title": "Rhysida ransomware affiliate used an AI coding assistant to run hospital and school attacks",
+      "summary": "CloudSEK found a Rhysida affiliate's exposed staging server showing the operator used the open-source AI assistant OpenCode for reconnaissance, tooling and session continuity across intrusions. At a school network the ransomware encrypted backup and file servers, and at a healthcare org a script deleted Veeam backups before encryption; entry points included leaked VPN credentials and an unpatched Metabase flaw (CVE-2026-72898).",
+      "source": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/",
       "published": "2026-11-29",
-      "source": "Reef Sentinel",
-      "summary": "A critical path-traversal flaw in the WP Rocket WordPress plugin (CVE-2026-125812, CVSS 9.8) lets unauthenticated attackers write and run PHP files on sites with CSS background lazy loading or local font hosting enabled. Automated exploitation began about three hours after the CVE went public; update to 3.24.2 or later.",
-      "tag": "VULNERABILITY",
-      "title": "WP Rocket flaw exploited three hours after disclosure",
-      "url": "https://www.reef-sentinel.net/n/316"
+      "tag": "RANSOMWARE"
     },
     {
+      "title": "Booba ransomware spreads from US water treatment plant to local government network",
+      "summary": "Booba ransomware compromised an East Coast water treatment plant and then moved into the network of the local government overseeing the facility, exploiting a monitoring gap between two separate security providers. Three machines were encrypted before analysts contained the threat; water operations were not disrupted. Booba, which emerged this summer, now accounts for 44% of ransomware cases ThreatDown handled in the past 90 days.",
+      "source": "SC Media",
+      "url": "https://www.scworld.com/brief/booba-ransomware-spreads-from-water-plant-to-local-government-network",
+      "published": "2026-11-30",
+      "tag": "RANSOMWARE"
+    },
+    {
+      "title": "New Balance Japan breach exposes up to 3.74 million customer records via analytics provider",
+      "summary": "Unauthorized access to KARTE, a customer analytics platform run by Japanese firm PLAID, exposed up to 3.74 million New Balance Japan online-store records, including customer numbers, birth dates and recent purchase details. The wider KARTE incident affected 570 companies in Japan; names, phone numbers, payment card data and passwords were not included.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "published": "2026-11-29",
-      "source": "QUE.com",
-      "summary": "Ransomware leak sites listed 543 victims between November 3 and 16, with the week of November 10 alone setting a 2026 record at 353 posts. A worm-like ScreenConnect campaign dubbed SCKit reached at least 288 computers in 48 organizations, while fake help-desk callers talked users into launching Quick Assist.",
-      "tag": "RANSOMWARE",
-      "title": "November was ransomware's busiest month of 2026, and attackers came in through remote-support tools",
-      "url": "https://que.com/november-2026-ransomware-hit-a-2026-high-and-attackers-walked-in-through-remote-support-tools/"
+      "tag": "BREACH"
     },
     {
+      "title": "UK Department for Work and Pensions confirms cyberattack, takes benefits services offline",
+      "summary": "The DWP confirmed it was targeted by a deliberate cyberattack and took online services for state pensions, universal credit and personal independence payments offline as a precaution. Officials said there was no evidence personal details were compromised and that benefit and pension payments continued as normal while the NCSC investigates.",
+      "source": "Computer Weekly",
+      "url": "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline",
       "published": "2026-11-27",
-      "source": "CISA",
-      "summary": "CISA added three vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation: two GeoServer flaws (CVE-2026-120705 and CVE-2026-129243) that chain toward unauthenticated remote code execution, and the Drupal core flaw CVE-2026-136716. Federal agencies must remediate by November 30.",
-      "tag": "PATCH",
-      "title": "CISA adds GeoServer and Drupal flaws to its exploited-vulnerabilities catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      "tag": "BREACH"
     },
     {
-      "published": "2026-11-29",
-      "source": "u51.org",
-      "summary": "Three incidents in one week began with a developer or build-system identity rather than a customer login: 1Password's compromised GitHub account, a stolen version-control credential at Todoist, and a rogue GitHub App at Defang. The same week saw malicious code pushed into open-source pull requests in the PolinRider and wfx-loot campaigns.",
-      "tag": "THREAT-INTEL",
-      "title": "The pipeline is the perimeter: 1Password, Todoist and Defang all breached via developer identities",
-      "url": "https://u51.org/episodes/2026-11-29-0653.html"
+      "title": "Patch now: Xen Orchestra, Drupal and NGINX flaws under active exploitation",
+      "summary": "CISA added actively exploited Xen Orchestra and Drupal flaws to its Known Exploited Vulnerabilities catalog, and Singapore's CSA reported active exploitation of an NGINX HTTP/2 flaw (CVE-2026-123007). Fixes are available for Xen Orchestra 6.9.2/6.10.1, Drupal 11.4.14/11.3.23/10.6.23 and NGINX 1.30.7/1.31.9.",
+      "source": "InviDeLabs",
+      "url": "https://blog.invidelabs.com/vulnerability-triage-november-2026/",
+      "published": "2026-11-26",
+      "tag": "PATCH"
+    },
+    {
+      "title": "Linux kernel TCP flaw (CVE-2026-98432) could give remote attackers root",
+      "summary": "A flaw in how the Linux kernel sets up IPv4 TCP connections, rated 9.8 by the kernel CVE team, affects kernels 4.4 and later on systems with a multipath TCP listener. An AI-written exploit reportedly achieved remote root with no credentials; patched kernels are shipping from major distributions and the fix is in upstream releases 5.10.272 and later.",
+      "source": "Aikido",
+      "url": "https://www.aikido.dev/blog/linux-kernel-tcp-rce-vulnerability-cve-2026-98432",
+      "published": "2026-11-24",
+      "tag": "VULNERABILITY"
     }
-  ],
-  "updated": "2026-11-29"
+  ]
 }
