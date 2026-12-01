@@ -1,53 +1,53 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
-      "title": "Rhysida ransomware affiliate used an AI coding assistant to run hospital and school attacks",
-      "summary": "CloudSEK found a Rhysida affiliate's exposed staging server showing the operator used the open-source AI assistant OpenCode for reconnaissance, tooling and session continuity across intrusions. At a school network the ransomware encrypted backup and file servers, and at a healthcare org a script deleted Veeam backups before encryption; entry points included leaked VPN credentials and an unpatched Metabase flaw (CVE-2026-72898).",
-      "source": "Cyber Security News",
-      "url": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/",
-      "published": "2026-11-29",
-      "tag": "RANSOMWARE"
+      "title": "React2Keys campaign steals 50,000 credentials via React2Shell exploitation",
+      "summary": "CloudSEK reports an AI-automated campaign that exploited the critical React2Shell flaw (CVE-2025-55182, CVSS 10) in unpatched React Server Components and Next.js servers from November 9-19, stealing over 50,000 credentials from more than 19,000 hosts tied to 400+ organizations, including cloud keys, AI provider tokens and database logins.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "published": "2026-12-01",
+      "tag": "THREAT-INTEL"
     },
     {
-      "title": "Booba ransomware spreads from US water treatment plant to local government network",
-      "summary": "Booba ransomware compromised an East Coast water treatment plant and then moved into the network of the local government overseeing the facility, exploiting a monitoring gap between two separate security providers. Three machines were encrypted before analysts contained the threat; water operations were not disrupted. Booba, which emerged this summer, now accounts for 44% of ransomware cases ThreatDown handled in the past 90 days.",
-      "source": "SC Media",
-      "url": "https://www.scworld.com/brief/booba-ransomware-spreads-from-water-plant-to-local-government-network",
-      "published": "2026-11-30",
-      "tag": "RANSOMWARE"
-    },
-    {
-      "title": "New Balance Japan breach exposes up to 3.74 million customer records via analytics provider",
-      "summary": "Unauthorized access to KARTE, a customer analytics platform run by Japanese firm PLAID, exposed up to 3.74 million New Balance Japan online-store records, including customer numbers, birth dates and recent purchase details. The wider KARTE incident affected 570 companies in Japan; names, phone numbers, payment card data and passwords were not included.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "published": "2026-11-29",
+      "title": "Optimizely supply-chain attack delivered malware through websites of 178 major brands",
+      "summary": "Attackers exploited a flaw in Optimizely Web Experimentation's signup flow (CVE-2026-132224) on November 16 to inject malicious JavaScript into customer projects, reaching sites including the BBC, CNN, Zoom, Salesforce and Equifax. The code skimmed payment cards, swapped crypto wallet addresses, stole cookies and screenshots, and targeted older iPhones with exploit kits; Optimizely removed the code the same day and CISA added the flaw to KEV.",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/",
+      "published": "2026-12-01",
       "tag": "BREACH"
     },
     {
-      "title": "UK Department for Work and Pensions confirms cyberattack, takes benefits services offline",
-      "summary": "The DWP confirmed it was targeted by a deliberate cyberattack and took online services for state pensions, universal credit and personal independence payments offline as a precaution. Officials said there was no evidence personal details were compromised and that benefit and pension payments continued as normal while the NCSC investigates.",
-      "source": "Computer Weekly",
-      "url": "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline",
-      "published": "2026-11-27",
-      "tag": "BREACH"
+      "title": "Movable Type RCE (CVE-2026-125615) actively exploited, patch now",
+      "summary": "Six Apart shipped urgent fixes on December 1 for a CVSS 9.8 unauthenticated OS command injection in Movable Type's mt-wizard.cgi installer, with attacks already observed in the wild. All versions from 3.3 onward are affected; admins should upgrade to 9.3.2, 9.0.12 or 8.8.8, or delete mt-wizard.cgi if they cannot patch immediately.",
+      "source": "Security Online",
+      "url": "https://securityonline.info/cve-2026-125615-movable-type-rce-vulnerability/",
+      "published": "2026-12-01",
+      "tag": "ZERO-DAY"
     },
     {
-      "title": "Patch now: Xen Orchestra, Drupal and NGINX flaws under active exploitation",
-      "summary": "CISA added actively exploited Xen Orchestra and Drupal flaws to its Known Exploited Vulnerabilities catalog, and Singapore's CSA reported active exploitation of an NGINX HTTP/2 flaw (CVE-2026-123007). Fixes are available for Xen Orchestra 6.9.2/6.10.1, Drupal 11.4.14/11.3.23/10.6.23 and NGINX 1.30.7/1.31.9.",
-      "source": "InviDeLabs",
-      "url": "https://blog.invidelabs.com/vulnerability-triage-november-2026/",
-      "published": "2026-11-26",
-      "tag": "PATCH"
-    },
-    {
-      "title": "Linux kernel TCP flaw (CVE-2026-98432) could give remote attackers root",
-      "summary": "A flaw in how the Linux kernel sets up IPv4 TCP connections, rated 9.8 by the kernel CVE team, affects kernels 4.4 and later on systems with a multipath TCP listener. An AI-written exploit reportedly achieved remote root with no credentials; patched kernels are shipping from major distributions and the fix is in upstream releases 5.10.272 and later.",
-      "source": "Aikido",
-      "url": "https://www.aikido.dev/blog/linux-kernel-tcp-rce-vulnerability-cve-2026-98432",
-      "published": "2026-11-24",
+      "title": "VMware vCenter auth bypass (CVE-2026-123890) exploited by China-linked group since September",
+      "summary": "Mandiant reports a suspected China-linked espionage group, ARMORY CASTLE, exploited a critical vCenter authentication bypass (CVSS 9.8) that lets an attacker log in as the top administrator without a password. Broadcom released fixes on November 19 and CISA added the flaw to its Known Exploited Vulnerabilities catalog with a November 23 patch deadline for federal agencies.",
+      "source": "Ciphers Security",
+      "url": "http://cipherssecurity.com/vcenter-cve-2026-123890-auth-bypass/",
+      "published": "2026-12-01",
       "tag": "VULNERABILITY"
+    },
+    {
+      "title": "Critical WP Rocket flaw (CVE-2026-125812) under mass automated exploitation",
+      "summary": "A CVSS 9.8 unauthenticated remote code execution flaw in the WP Rocket WordPress plugin (before 3.24.2) is being exploited at scale, with tens of thousands of attempts recorded within a day of disclosure. Attackers can make a site download attacker-controlled content and save it as executable PHP; site owners should upgrade to 3.24.2 and hunt for planted webshells, since patching alone does not remove them.",
+      "source": "Carolina Clear Tech",
+      "url": "https://carolinacleartech.com/brief/2026-12-01/",
+      "published": "2026-12-01",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "summary": "Turnitin confirmed attackers had unauthorized access to systems supporting Similarity, SimCheck, iThenticate and Feedback Studio between October 1 and November 23, exposing names and email addresses for a subset of users across its 16,000 institutions in 185 countries. The company says no student submissions were accessed and that the exploited vulnerabilities have been addressed.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "published": "2026-11-30",
+      "tag": "BREACH"
     }
   ]
 }
