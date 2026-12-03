@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
-      "title": "Netkit telnetd flaw (CVE-2026-141380) allows pre-auth root RCE on Linux",
-      "summary": "Researcher Liad Levy disclosed a CVSS 9.8 flaw in netkit telnetd that lets an unauthenticated remote client inject environment variables during Telnet option negotiation, yielding root shells on Debian, Ubuntu, Kali and Gentoo. No distro fix is out yet, so admins should disable telnetd or block port 23.",
-      "source": "Security Online",
-      "url": "https://securityonline.info/cve-2026-141380-netkit-telnetd-rce/",
-      "published": "2026-12-02",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "Django4Shell RCE fixed in Django security release",
-      "summary": "Django shipped versions 6.1.4, 6.0.11 and 5.2.20 fixing seven flaws, led by Django4Shell (CVE-2026-124827), an RCE in GeoDjango's RasterField that lets a staff user write files to the server through crafted form input. The release also fixes a high-severity SQL injection (CVE-2026-132092).",
-      "source": "Security Online",
-      "url": "https://securityonline.info/django4shell-cve-2026-124827-django-rce-explained/",
-      "published": "2026-12-02",
-      "tag": "PATCH"
-    },
-    {
-      "title": "Chrome 158 fixes 229 flaws, including 21 critical bugs",
-      "summary": "Google's Chrome 158 update patches 229 vulnerabilities across Windows, macOS and Linux, including 21 critical memory-safety flaws led by a use-after-free in Writing Assistance (CVE-2026-141751). Users should update to 158.0.8127.107 or .108 and relaunch.",
-      "source": "Security Online",
-      "url": "https://securityonline.info/chrome-158-security-update-cve-2026-141751/",
-      "published": "2026-12-02",
-      "tag": "PATCH"
-    },
-    {
-      "title": "GreedyRat botnet hijacked 450,000 Android TV boxes for proxyjacking",
-      "summary": "QiAnXin XLab uncovered the GreedyRat botnet, which infects cheap Android TV boxes through pre-loaded malware and tainted firmware updates, then rents out their bandwidth and runs fake cloud phones for fraud. One operator account alone showed over 450,000 live nodes; a core domain was seized on November 9 but the crew can still push updates.",
-      "source": "Security Online",
-      "url": "https://securityonline.info/greedyrat-botnet-android-tv-boxes/",
-      "published": "2026-12-02",
-      "tag": "THREAT-INTEL"
-    },
-    {
-      "title": "Ransomware hit a record high in November 2026",
-      "summary": "Comparitech recorded 1,122 ransomware attacks in November 2026, the highest monthly total yet, averaging more than 37 attacks a day. Newcomer group N0n led with 124 claimed victims, and healthcare attacks hit a yearly high of 94.",
-      "source": "Comparitech",
-      "url": "https://www.comparitech.com/news/ransomware-roundup-november-2026/",
-      "published": "2026-12-01",
+      "title": "INC Ransom claims Accenture breach, says it stole 35 GB of data",
+      "summary": "Ransomware group INC Ransom listed Accenture on its leak site, claiming it stole over 35 GB of files including client-related documents and AWS S3 credentials, and gave the firm about 21 days to negotiate. Accenture says it is investigating and that the incident is limited to a single environment.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/ransomware-group-claims-accenture-data-breach-including-files-tied-to-client-engagements/",
+      "published": "2026-12-03",
       "tag": "RANSOMWARE"
     },
     {
-      "title": "Ransomware groups hit three US medical practices",
-      "summary": "Valley Health Team in California notified 178,202 people after Rhysida claimed to have stolen 3.28 TB of data, while INC Ransom claimed an attack on New Century Ophthalmology in North Carolina affecting 6,771 patients. A third practice in Alabama was also hit.",
-      "source": "HIPAA Journal",
-      "url": "https://www.hipaajournal.com/ransomware-valley-health-team-new-century-opthalmology-internal-medicine-cullman/",
-      "published": "2026-12-01",
+      "title": "Foxconn confirms breach as hackers demand $15 million and threaten leak",
+      "summary": "Foxconn confirmed data related to the company appeared on the dark web after the WhiteArmor group claimed it stole 30,120 files and demanded $15 million in Bitcoin, threatening to publish them on December 19. The group claims the haul includes employee, supplier and factory records.",
+      "source": "Cybersecurity News",
+      "url": "https://cybersecuritynews.com/foxconn-confirms-data-breach/",
+      "published": "2026-12-03",
       "tag": "BREACH"
+    },
+    {
+      "title": "New ransom gang Redwire says it stole records on 2.1 million LifeStance Health patients",
+      "summary": "A new ransomware gang calling itself Redwire claims it took records on about 2.1 million patients of therapy chain LifeStance Health and began emailing patients links to the files. LifeStance says the data came through a third-party marketing vendor and that electronic health records were not accessed.",
+      "source": "UNGA News",
+      "url": "https://www.unga.news/reports/hackers-stole-data-on-a-big-therapy-chains-patients",
+      "published": "2026-12-03",
+      "tag": "BREACH"
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw lets attackers hijack build agents without authentication",
+      "summary": "JetBrains disclosed CVE-2026-136858 (CVSS 9.1), an authentication-bypass flaw in on-premises TeamCity that could let an attacker take over authorized build agents. All on-premises versions are affected; patched in 2026.1.7, 2026.2.3 and 2026.3, with a security patch plugin for older installs.",
+      "source": "The Hacker News",
+      "url": "http://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "published": "2026-12-03",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "Public exploit released for critical vBulletin RCE flaw (CVE-2026-137330)",
+      "summary": "A proof-of-concept exploit is now public for vBulletin2Shell, a critical PHP object injection flaw (CVSS 9.8) that lets anyone without an account run operating system commands on a self-hosted forum server. The fix shipped November 19 as Patch Level 1 for versions 6.2.2, 6.2.3 and 6.2.4.",
+      "source": "The Hacker News",
+      "url": "http://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "published": "2026-12-03",
+      "tag": "ZERO-DAY"
+    },
+    {
+      "title": "Iran-linked hackers escalate campaign targeting U.S. and U.K. water and energy systems",
+      "summary": "A pro-Iranian threat cluster tracked as TGR-STA-1128 (also known as Cyber Av3ngers and Bauxite) has escalated a sustained campaign against internet-exposed industrial control systems in water, wastewater and energy organizations in the U.S. and U.K., moving from single-vendor defacements to multi-vendor PLC attacks.",
+      "source": "The Hacker News",
+      "url": "http://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "published": "2026-12-03",
+      "tag": "THREAT-INTEL"
     }
   ]
 }
