@@ -1,51 +1,43 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
-      "title": "INC Ransom claims Accenture breach, says it stole 35 GB of data",
-      "summary": "Ransomware group INC Ransom listed Accenture on its leak site, claiming it stole over 35 GB of files including client-related documents and AWS S3 credentials, and gave the firm about 21 days to negotiate. Accenture says it is investigating and that the incident is limited to a single environment.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/ransomware-group-claims-accenture-data-breach-including-files-tied-to-client-engagements/",
-      "published": "2026-12-03",
+      "title": "DoorDash says customer data exposed in AI-enabled cyberattack",
+      "summary": "DoorDash said hackers used artificial-intelligence tools to access customer contact information including names, email addresses, phone numbers and delivery addresses. No full payment-card or bank-account data or passwords were accessed, and the company says it shut down the unauthorized access after identifying the hack in November.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/tech/cybersecurity/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack-61839607",
+      "published": "2026-12-04",
+      "tag": "BREACH"
+    },
+    {
+      "title": "INC Ransom claims it stole 650 GB of Nvidia chip designs and project data",
+      "summary": "The INC Ransom group claims it stole about 650 GB of confidential Nvidia data, including proprietary chip blueprints, engineering documents and details of the Vera Rubin platform, and gave the company 21 days to respond to its ransom demands. Nvidia has not confirmed the alleged breach.",
+      "source": "The420",
+      "url": "https://the420.in/nvidia-inc-ransom-data-theft-claim/",
+      "published": "2026-12-04",
       "tag": "RANSOMWARE"
     },
     {
-      "title": "Foxconn confirms breach as hackers demand $15 million and threaten leak",
-      "summary": "Foxconn confirmed data related to the company appeared on the dark web after the WhiteArmor group claimed it stole 30,120 files and demanded $15 million in Bitcoin, threatening to publish them on December 19. The group claims the haul includes employee, supplier and factory records.",
+      "title": "21-year-old Linux kernel flaw lets attackers bypass firewalls without login",
+      "summary": "A critical flaw in the Linux kernel's Netfilter conntrack handling of fragmented IPv6 traffic, tracked as CVE-2026-139281 and rated 9.1 by Red Hat, can let remote attackers bypass some stateful firewall rules and reach services that should be unreachable. Red Hat issued RHSA-2026:107608 on December 3 and says a reboot is required for the fix to take effect.",
       "source": "Cybersecurity News",
-      "url": "https://cybersecuritynews.com/foxconn-confirms-data-breach/",
-      "published": "2026-12-03",
-      "tag": "BREACH"
-    },
-    {
-      "title": "New ransom gang Redwire says it stole records on 2.1 million LifeStance Health patients",
-      "summary": "A new ransomware gang calling itself Redwire claims it took records on about 2.1 million patients of therapy chain LifeStance Health and began emailing patients links to the files. LifeStance says the data came through a third-party marketing vendor and that electronic health records were not accessed.",
-      "source": "UNGA News",
-      "url": "https://www.unga.news/reports/hackers-stole-data-on-a-big-therapy-chains-patients",
-      "published": "2026-12-03",
-      "tag": "BREACH"
-    },
-    {
-      "title": "Critical JetBrains TeamCity flaw lets attackers hijack build agents without authentication",
-      "summary": "JetBrains disclosed CVE-2026-136858 (CVSS 9.1), an authentication-bypass flaw in on-premises TeamCity that could let an attacker take over authorized build agents. All on-premises versions are affected; patched in 2026.1.7, 2026.2.3 and 2026.3, with a security patch plugin for older installs.",
-      "source": "The Hacker News",
-      "url": "http://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "url": "https://cybersecuritynews.com/21-year-old-linux-kernel-flaw/",
       "published": "2026-12-03",
       "tag": "VULNERABILITY"
     },
     {
-      "title": "Public exploit released for critical vBulletin RCE flaw (CVE-2026-137330)",
-      "summary": "A proof-of-concept exploit is now public for vBulletin2Shell, a critical PHP object injection flaw (CVSS 9.8) that lets anyone without an account run operating system commands on a self-hosted forum server. The fix shipped November 19 as Patch Level 1 for versions 6.2.2, 6.2.3 and 6.2.4.",
-      "source": "The Hacker News",
-      "url": "http://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "published": "2026-12-03",
-      "tag": "ZERO-DAY"
+      "title": "UK to ban public sector ransom payments under new National Cyber Action Plan",
+      "summary": "The UK plans to prohibit critical-infrastructure operators, including hospitals, schools and local governments, from paying ransoms to hackers, as part of a National Cyber Action Plan to be introduced this month, Security Minister Dan Jarvis said.",
+      "source": "Cyber Brief",
+      "url": "https://blog.dansec.red/posts/2026-12-04-cybersecurity-news/",
+      "published": "2026-12-04",
+      "tag": "THREAT-INTEL"
     },
     {
-      "title": "Iran-linked hackers escalate campaign targeting U.S. and U.K. water and energy systems",
-      "summary": "A pro-Iranian threat cluster tracked as TGR-STA-1128 (also known as Cyber Av3ngers and Bauxite) has escalated a sustained campaign against internet-exposed industrial control systems in water, wastewater and energy organizations in the U.S. and U.K., moving from single-vendor defacements to multi-vendor PLC attacks.",
-      "source": "The Hacker News",
-      "url": "http://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "title": "NSA urges immediate shift to post-quantum encryption as AI advances",
+      "summary": "The NSA, the Office of the National Cyber Director and CISA urged organizations to immediately accelerate migration to NIST post-quantum cryptography standards, warning that recent AI advances could affect current encryption. Tech giants including Amazon, Microsoft, Apple, Cloudflare, Google and Oracle backed the call.",
+      "source": "Investor's Business Daily",
+      "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/",
       "published": "2026-12-03",
       "tag": "THREAT-INTEL"
     }
