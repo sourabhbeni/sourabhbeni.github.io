@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
     {
-      "title": "Woolworths suspends loyalty program as 14 million members' PII compromised",
-      "summary": "Australia's largest supermarket restricted its Everyday Rewards program after attackers accessed a customer database holding personal information of up to 14 million members, including names, addresses, dates of birth and loyalty card numbers. No passwords, payment cards or bank details were accessed.",
-      "source": "The Register",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
-      "published": "2026-12-04",
-      "tag": "BREACH"
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "summary": "Attackers used automated AI tools to exploit a vulnerability and steal customer contact information, including names, emails, phone numbers and delivery addresses, between October 22 and November 25. Passwords and payment card data were not exposed.",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "published": "2026-12-03",
-      "tag": "BREACH"
-    },
-    {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "summary": "CVE-2026-136858 (CVSS 9.1) lets an unauthenticated attacker impersonate a build agent to intercept builds and steal secrets; WatchTowr observed exploitation attempts within a day of disclosure. Patch to TeamCity 2026.1.7, 2026.2.3 or 2026.3.",
+      "title": "FBI warns hackers are using autonomous AI to attack government and critical infrastructure",
+      "summary": "The FBI warned that threat actors are using autonomous AI frameworks such as ARTEX to automate intrusions from reconnaissance to data theft, with some attacks reaching privileged access in under three hours. CISA says it has responded to incidents involving these agentic offensive frameworks at federal agencies and critical infrastructure.",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "published": "2026-12-03",
+      "url": "http://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published": "2026-12-05",
+      "tag": "THREAT-INTEL"
+    },
+    {
+      "title": "CISA warns critical Microsoft Azure API flaw is being exploited in attacks",
+      "summary": "CISA added CVE-2026-139934, a critical (CVSS 9.8) authorization flaw in Azure API Management Classic, to its Known Exploited Vulnerabilities catalog with a December 7 remediation deadline. Microsoft fixed the platform issue, but customers must rotate exposed credentials and investigate for compromise.",
+      "source": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/amp/",
+      "published": "2026-12-05",
       "tag": "VULNERABILITY"
     },
     {
-      "title": "Hackers target Acronis Backup plugin for cPanel and WHM in active exploitation campaign",
-      "summary": "CISA added CVE-2026-87887, an incorrect-authorization flaw in the Acronis Backup plugin for cPanel/WHM and the Plesk extension, to its Known Exploited Vulnerabilities catalog after limited targeted attacks. Federal agencies must patch by December 17.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "published": "2026-12-04",
+      "title": "21-year-old Linux kernel flaw lets attackers bypass firewalls via IPv6",
+      "summary": "CVE-2026-139281 (CVSS 9.1) in the kernel's Netfilter IPv6 fragment reassembly lets crafted packets bypass stateful firewall rules, affecting every kernel since 2.6.15. Fixed stable kernels are out and Red Hat has shipped errata, but Debian and Ubuntu builds were still vulnerable as of December 6.",
+      "source": "SysOpsTechnix",
+      "url": "https://sysopstechnix.com/linux-kernel-vulnerability-ipv6/",
+      "published": "2026-12-06",
       "tag": "VULNERABILITY"
     },
     {
-      "title": "U.K. to ban hospitals, schools, and critical infrastructure from paying ransomware gangs",
-      "summary": "The U.K. government will bar public-sector bodies and critical national infrastructure operators from paying ransoms, and require medium and large businesses to report attacks within 72 hours. The move follows a record 1,122 claimed ransomware attacks in November.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "published": "2026-12-04",
+      "title": "Critical pnpm flaw (CVSS 10.0) allows path traversal, PoC exploit released",
+      "summary": "CVE-2026-145650 is a path traversal flaw in pnpm 12 that lets a crafted package manifest write files outside the global virtual store during installs, potentially leading to code execution. A proof-of-concept exploit is now public; users should update to pnpm 12.10.0.",
+      "source": "SecurityOnline",
+      "url": "https://securityonline.info/cve-2026-145650-pnpm-path-traversal-vulnerability/",
+      "published": "2026-12-06",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "November sets record with 1,122 claimed ransomware attacks",
+      "summary": "Comparitech recorded 1,122 claimed ransomware attacks in November, the highest monthly total ever and up 7.4% from October, with newcomer group N0n the most active operator. Only 74 incidents were confirmed by victims, while the rest remain unverified claims.",
+      "source": "1arabia",
+      "url": "https://www.1arabia.com/2026/12/november-registers-unprecedented-volume.html",
+      "published": "2026-12-05",
       "tag": "RANSOMWARE"
     },
     {
-      "title": "Foxconn confirms security breach as ransomware group demands $15 million",
-      "summary": "Foxconn confirmed a breach after the WhiteArmor group claimed to have stolen 55 GB of data, including employee identities and supplier records, and demanded a $15 million ransom. The company says its host systems were not encrypted and operations remain normal.",
-      "source": "TechToday",
-      "url": "https://techtoday.techotd.in/news/6139/Cybersecurity/Hacking-and-Threats/December-04-2026/Foxconn-Confirms-Security-Breach-as-Ransomware-Group-Demands-15-Million",
-      "published": "2026-12-04",
-      "tag": "RANSOMWARE"
+      "title": "Chrome zero-day CVE-2026-125350 exploited in the wild; early Chrome 158 builds shipped without the fix",
+      "summary": "Google patched a use-after-free flaw in Chrome's XML component (CVE-2026-125350, CVSS 8.8) on November 9, but the first Chrome 158 Early Stable builds shipped before the fix existed. Users should ensure they are on 157.0.8103.50 or later, or 158.0.8127.30 or later.",
+      "source": "DEV Community",
+      "url": "https://dev.to/mango7777/chrome-zero-day-cve-2026-125350-patch-to-1570810350-and-avoid-the-158-trap-600",
+      "published": "2026-12-05",
+      "tag": "ZERO-DAY"
     }
   ]
 }
