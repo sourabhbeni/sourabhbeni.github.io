@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
-      "title": "FBI warns hackers are using autonomous AI to attack government and critical infrastructure",
-      "summary": "The FBI warned that threat actors are using autonomous AI frameworks such as ARTEX to automate intrusions from reconnaissance to data theft, with some attacks reaching privileged access in under three hours. CISA says it has responded to incidents involving these agentic offensive frameworks at federal agencies and critical infrastructure.",
-      "source": "The Hacker News",
-      "url": "http://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "published": "2026-12-05",
-      "tag": "THREAT-INTEL"
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "summary": "Microsoft disclosed CVE-2026-145693 (CVSS 9.3), an Outlook Web Access cross-site scripting flaw in Exchange Server Subscription Edition that attackers are already exploiting via crafted emails. No patch exists yet; admins should confirm the emergency mitigation is applied via the Exchange Emergency Mitigation Service or the EOMT tool.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "published": "2026-12-07",
+      "tag": "ZERO-DAY"
     },
     {
-      "title": "CISA warns critical Microsoft Azure API flaw is being exploited in attacks",
-      "summary": "CISA added CVE-2026-139934, a critical (CVSS 9.8) authorization flaw in Azure API Management Classic, to its Known Exploited Vulnerabilities catalog with a December 7 remediation deadline. Microsoft fixed the platform issue, but customers must rotate exposed credentials and investigate for compromise.",
-      "source": "Cyber Security News",
-      "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/amp/",
-      "published": "2026-12-05",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "21-year-old Linux kernel flaw lets attackers bypass firewalls via IPv6",
-      "summary": "CVE-2026-139281 (CVSS 9.1) in the kernel's Netfilter IPv6 fragment reassembly lets crafted packets bypass stateful firewall rules, affecting every kernel since 2.6.15. Fixed stable kernels are out and Red Hat has shipped errata, but Debian and Ubuntu builds were still vulnerable as of December 6.",
-      "source": "SysOpsTechnix",
-      "url": "https://sysopstechnix.com/linux-kernel-vulnerability-ipv6/",
-      "published": "2026-12-06",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "Critical pnpm flaw (CVSS 10.0) allows path traversal, PoC exploit released",
-      "summary": "CVE-2026-145650 is a path traversal flaw in pnpm 12 that lets a crafted package manifest write files outside the global virtual store during installs, potentially leading to code execution. A proof-of-concept exploit is now public; users should update to pnpm 12.10.0.",
-      "source": "SecurityOnline",
-      "url": "https://securityonline.info/cve-2026-145650-pnpm-path-traversal-vulnerability/",
-      "published": "2026-12-06",
-      "tag": "VULNERABILITY"
-    },
-    {
-      "title": "November sets record with 1,122 claimed ransomware attacks",
-      "summary": "Comparitech recorded 1,122 claimed ransomware attacks in November, the highest monthly total ever and up 7.4% from October, with newcomer group N0n the most active operator. Only 74 incidents were confirmed by victims, while the rest remain unverified claims.",
-      "source": "1arabia",
-      "url": "https://www.1arabia.com/2026/12/november-registers-unprecedented-volume.html",
-      "published": "2026-12-05",
+      "title": "Cyberattack forces LG Energy Solution to halt battery production at 15 plants worldwide",
+      "summary": "South Korean battery maker LG Energy Solution shut down its IT systems globally and suspended production at all its facilities after detecting a cyberattack early Sunday. The company reported the incident to authorities and is investigating the cause and extent of the damage.",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/lg-energy-solution-shuts-down-global-it-systems-following-suspected-cyberattack/article71786511.ece/amp/",
+      "published": "2026-12-07",
       "tag": "RANSOMWARE"
     },
     {
-      "title": "Chrome zero-day CVE-2026-125350 exploited in the wild; early Chrome 158 builds shipped without the fix",
-      "summary": "Google patched a use-after-free flaw in Chrome's XML component (CVE-2026-125350, CVSS 8.8) on November 9, but the first Chrome 158 Early Stable builds shipped before the fix existed. Users should ensure they are on 157.0.8103.50 or later, or 158.0.8127.30 or later.",
-      "source": "DEV Community",
-      "url": "https://dev.to/mango7777/chrome-zero-day-cve-2026-125350-patch-to-1570810350-and-avoid-the-158-trap-600",
-      "published": "2026-12-05",
-      "tag": "ZERO-DAY"
+      "title": "Hackers steal HashiCorp release keys that could turn trusted Terraform and Vault updates malicious",
+      "summary": "Attackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, exposing production and staging release-signing keys. Researchers found no malicious official release yet, but Aikido advised pinning Terraform providers and HashiCorp tools to known-good versions until credentials are rotated.",
+      "source": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/steal-hashicorp-release-keys/amp/",
+      "published": "2026-12-07",
+      "tag": "BREACH"
+    },
+    {
+      "title": "Critical TeamViewer vulnerability lets an attacker execute code over a network",
+      "summary": "TeamViewer released security updates on December 7 fixing a critical vulnerability chain (CVE-2026-125690, CVSS 10.0) that lets an unauthenticated attacker run code on an affected device over a network with no user interaction. Users should update to 15.84.7 or later immediately.",
+      "source": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/teamviewer-remote-code-execution/amp/",
+      "published": "2026-12-07",
+      "tag": "VULNERABILITY"
+    },
+    {
+      "title": "SnowSoul ransomware can destroy original files and leave victims unable to recover data",
+      "summary": "Check Point researchers found that SnowSoul ransomware can delete original files before confirming their encrypted replacements are usable, making recovery impossible even with a decryptor. The operation, linked to QingLong and United Legion, has been active since September 2025 with no proven keyless decryptor.",
+      "source": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/snowsoul-ransomwareyou/",
+      "published": "2026-12-07",
+      "tag": "RANSOMWARE"
+    },
+    {
+      "title": "OpenVPN 2.7.10 fixes three CVEs, including a one-packet crash and a root escalation",
+      "summary": "OpenVPN 2.7.10 fixes three flaws: a pre-authentication crash triggered by a single malformed UDP packet (CVE-2026-142094), a CPU stall in Mbed TLS builds (CVE-2026-135412), and a privilege escalation in the DNS script hook that can end with code running as root (CVE-2026-142125). Users on 2.7.x should upgrade and restart every instance.",
+      "source": "SysOpsTechnix",
+      "url": "https://sysopstechnix.com/openvpn-vulnerability-2-7-10/",
+      "published": "2026-12-02",
+      "tag": "PATCH"
     }
   ]
 }
