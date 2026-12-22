@@ -1,741 +1,457 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="dark light" />
-<meta name="description" content="Saurabh — master's student in cybersecurity at Westcliff University, Irvine. Security tools, lab notes, and open-source contributions. Learn. Test. Defend." />
-<meta name="robots" content="index, follow" />
-<meta name="theme-color" content="#000000" />
-<link rel="canonical" href="https://beniwal.me/" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Saurabh" />
-<meta property="og:title" content="Saurabh — Learn. Test. Defend." />
-<meta property="og:description" content="Master's student in cybersecurity at Westcliff University, Irvine. Security tools, lab notes, and open-source contributions." />
-<meta property="og:url" content="https://beniwal.me/" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Saurabh — Learn. Test. Defend." />
-<meta name="twitter:description" content="Master's student in cybersecurity at Westcliff University, Irvine. Security tools, lab notes, and open-source contributions." />
-<meta property="og:image" content="https://beniwal.me/og-image.png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Saurabh — Cybersecurity, Westcliff University" />
-<meta name="twitter:image" content="https://beniwal.me/og-image.png" />
-<title>Saurabh — Learn. Test. Defend.</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Saurabh Saurabh — Cybersecurity Student in Irvine | Westcliff MS, Bug Bounty &amp; Security Tools</title>
+<meta name="description" content="Saurabh Saurabh is a cybersecurity master's student at Westcliff University in Irvine, California. He builds security tools like Aegis Lens, does bug bounty recon, contributes to open source, and is open to security and IT internships.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://beniwal.me/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Saurabh Saurabh — Cybersecurity Student in Irvine">
+<meta property="og:description" content="Westcliff MS IT (Cybersecurity) student who probes web apps, builds security tools, and writes a daily cyber brief. Open to internships and junior security / IT roles.">
+<meta property="og:url" content="https://beniwal.me/">
+<meta property="og:site_name" content="beniwal.me">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Saurabh Saurabh — Cybersecurity Student in Irvine">
+<meta name="twitter:description" content="Westcliff MS IT (Cybersecurity) student. Aegis Lens, Python security tools, bug bounty recon, open-source fixes. Open to internships.">
+<!--
+  Production deploy notes (when this preview replaces beniwal.me):
+  - robots.txt:  User-agent: * / Allow: / / Sitemap: https://beniwal.me/sitemap.xml
+  - sitemap.xml: list https://beniwal.me/ (and study.beniwal.me if kept as its own host entry)
+  - Add a real og:image (1200x630) and reference it in og:image / twitter:image.
+-->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Saurabh","jobTitle":"Master's student in cybersecurity","affiliation":{"@type":"CollegeOrUniversity","name":"Westcliff University"},"address":{"@type":"PostalAddress","addressLocality":"Irvine","addressRegion":"CA","addressCountry":"US"},"url":"https://beniwal.me/","sameAs":["https://github.com/sourabhbeni"]}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://beniwal.me/#saurabh","name":"Saurabh Saurabh","url":"https://beniwal.me/","email":"mailto:saurabhs52031@gmail.com","jobTitle":"Cybersecurity Master's Student","description":"MS Information Technology (Cybersecurity track) student at Westcliff University, Irvine. Builds security tools, does bug bounty recon, and contributes to open source.","address":{"@type":"PostalAddress","addressLocality":"Irvine","addressRegion":"CA","addressCountry":"US"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Westcliff University"},{"@type":"CollegeOrUniversity","name":"CRM JAT College, Hisar"}],"sameAs":["https://github.com/sourabhbeni","https://www.linkedin.com/in/saurabhbeniwal1"],"knowsAbout":["Web application security","Bug bounty reconnaissance","Python security tooling","Burp Suite","Linux","Networking","Cloudflare","Docker","IT support"]},
+{"@type":"WebSite","@id":"https://beniwal.me/#website","url":"https://beniwal.me/","name":"beniwal.me","author":{"@id":"https://beniwal.me/#saurabh"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is Saurabh open to internships or junior roles?","acceptedAnswer":{"@type":"Answer","text":"Yes — cybersecurity, IT support / help desk, and related internships or junior roles. He is an F-1 student on CPT: up to 20 hours per week during term, full-time during breaks, with OPT from June 2027."}},
+{"@type":"Question","name":"Where is Saurabh based?","acceptedAnswer":{"@type":"Answer","text":"Irvine, California, and willing to relocate for the right role. Remote roles in the US work too."}},
+{"@type":"Question","name":"What is Saurabh studying?","acceptedAnswer":{"@type":"Answer","text":"An MS in Information Technology, Cybersecurity track, at Westcliff University in Irvine (October 2024 to June 2027), GPA 3.76. He is also studying for CompTIA A+ Core 1 (220-1201), then Core 2, Network+, and Security+ — not certified yet."}},
+{"@type":"Question","name":"How can I contact Saurabh?","acceptedAnswer":{"@type":"Answer","text":"Email saurabhs52031@gmail.com, or find him on GitHub as sourabhbeni and LinkedIn as saurabhbeniwal1."}}
+]}
+]}
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Patrick+Hand&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --blue: #0071e3;
-    --blue-hover: #0077ed;
-    --ink: #1d1d1f;
-    --gray: #6e6e73;
-    --gray-2: #86868b;
-    --bg-light: #f5f5f7;
-    --bg-dark: #000000;
-    --card-light: rgba(255, 255, 255, 0.72);
-    --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: var(--font);
-    background: var(--bg-dark);
-    color: #f5f5f7;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-    overflow-x: hidden;
-  }
-  ::selection { background: var(--blue); color: #fff; }
-  a { color: inherit; }
-
-  /* ============ AURORA — liquid glass atmosphere ============ */
-  .aurora {
-    position: fixed; inset: 0; z-index: 0; overflow: hidden;
-    background: #000; pointer-events: none;
-  }
-  .aurora i {
-    position: absolute; border-radius: 50%;
-    filter: blur(90px); opacity: 0.55;
-    will-change: transform;
-  }
-  .aurora i:nth-child(1) { width: 55vmax; height: 55vmax; left: -12vmax; top: -14vmax;
-    background: radial-gradient(circle, #0a84ff 0%, transparent 65%);
-    animation: drift1 22s ease-in-out infinite alternate; }
-  .aurora i:nth-child(2) { width: 48vmax; height: 48vmax; right: -10vmax; top: 22vh;
-    background: radial-gradient(circle, #a259ff 0%, transparent 65%);
-    animation: drift2 26s ease-in-out infinite alternate; }
-  .aurora i:nth-child(3) { width: 42vmax; height: 42vmax; left: 22vw; bottom: -16vmax;
-    background: radial-gradient(circle, #00d4aa 0%, transparent 65%); opacity: 0.38;
-    animation: drift3 30s ease-in-out infinite alternate; }
-  .aurora i:nth-child(4) { width: 30vmax; height: 30vmax; left: 55vw; top: -8vmax;
-    background: radial-gradient(circle, #ff5e8a 0%, transparent 65%); opacity: 0.28;
-    animation: drift1 34s ease-in-out infinite alternate-reverse; }
-  @keyframes drift1 { to { transform: translate(9vmax, 7vmax) scale(1.15); } }
-  @keyframes drift2 { to { transform: translate(-8vmax, -6vmax) scale(1.1); } }
-  @keyframes drift3 { to { transform: translate(-6vmax, 8vmax) scale(1.2); } }
-
-  /* ============ LIQUID GLASS PRIMITIVES ============ */
-  .glass {
-    position: relative;
-    background: linear-gradient(135deg, rgba(255,255,255,0.14), rgba(255,255,255,0.04) 55%, rgba(255,255,255,0.09));
-    -webkit-backdrop-filter: blur(24px) saturate(180%);
-    backdrop-filter: blur(24px) saturate(180%);
-    border: 1px solid rgba(255,255,255,0.22);
-    border-radius: 28px;
-    box-shadow:
-      0 12px 40px rgba(0,0,0,0.35),
-      inset 0 1px 0 rgba(255,255,255,0.35),
-      inset 0 -1px 0 rgba(255,255,255,0.08);
-    overflow: hidden;
-  }
-  /* specular highlight that follows the pointer — light bending on glass */
-  .glass::before {
-    content: ""; position: absolute; inset: 0; border-radius: inherit;
-    background: radial-gradient(560px circle at var(--mx, 50%) var(--my, -20%),
-      rgba(255,255,255,0.22), rgba(255,255,255,0.05) 42%, transparent 65%);
-    opacity: 0; transition: opacity 0.45s ease; pointer-events: none;
-  }
-  .glass:hover::before { opacity: 1; }
-  .glass-light {
-    background: linear-gradient(135deg, rgba(255,255,255,0.85), rgba(255,255,255,0.6));
-    -webkit-backdrop-filter: blur(20px) saturate(180%);
-    backdrop-filter: blur(20px) saturate(180%);
-    border: 1px solid rgba(255,255,255,0.9);
-    box-shadow:
-      0 10px 34px rgba(0,0,0,0.08),
-      inset 0 1px 0 rgba(255,255,255,1);
-    color: var(--ink);
-  }
-  .glass-light::before {
-    background: radial-gradient(560px circle at var(--mx, 50%) var(--my, -20%),
-      rgba(255,255,255,0.9), rgba(255,255,255,0.15) 45%, transparent 65%);
-  }
-
-  /* ============ NAV — floating glass pill ============ */
-  .nav {
-    position: fixed; top: 14px; left: 50%; transform: translateX(-50%);
-    z-index: 100; display: flex; align-items: center; gap: 4px;
-    padding: 8px 10px 8px 20px; border-radius: 980px;
-    background: linear-gradient(135deg, rgba(28,28,32,0.55), rgba(28,28,32,0.32));
-    -webkit-backdrop-filter: blur(24px) saturate(180%);
-    backdrop-filter: blur(24px) saturate(180%);
-    border: 1px solid rgba(255,255,255,0.16);
-    box-shadow: 0 8px 30px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.22);
-    font-size: 13px; white-space: nowrap;
-    max-width: calc(100vw - 28px);
-  }
-  .nav .brand { font-weight: 700; letter-spacing: -0.01em; margin-right: 10px; font-size: 14px; }
-  .nav .brand span { color: var(--gray-2); font-weight: 500; }
-  .nav a.nl { text-decoration: none; color: rgba(245,245,247,0.82); padding: 8px 13px; border-radius: 980px; transition: background 0.25s, color 0.25s; }
-  .nav a.nl:hover { background: rgba(255,255,255,0.12); color: #fff; }
-  .nav .clock {
-    font-family: var(--mono); font-size: 11px; color: var(--gray-2);
-    border-left: 1px solid rgba(255,255,255,0.14); padding-left: 12px; margin-left: 6px;
-    display: flex; align-items: center; gap: 7px;
-  }
-  .nav .clock b { width: 7px; height: 7px; border-radius: 50%; background: #30d158; box-shadow: 0 0 8px #30d158; animation: pulse 2s infinite; }
-  @keyframes pulse { 50% { opacity: 0.35; } }
-
-  /* ============ HERO ============ */
-  .hero {
-    position: relative; z-index: 1;
-    min-height: 100svh; display: flex; flex-direction: column;
-    align-items: center; justify-content: center; text-align: center;
-    padding: 130px 22px 70px;
-  }
-  .eyebrow {
-    font-size: 15px; font-weight: 600; color: rgba(245,245,247,0.72);
-    letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 22px;
-    display: flex; align-items: center; gap: 10px;
-  }
-  .eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: #30d158; box-shadow: 0 0 12px #30d158; animation: pulse 2s infinite; }
-  h1.hero-title {
-    font-size: clamp(52px, 9vw, 108px); font-weight: 700;
-    letter-spacing: -0.028em; line-height: 1.04; max-width: 900px;
-  }
-  h1 .grad {
-    background: linear-gradient(100deg, #7dc4ff 0%, #a259ff 38%, #ff8ab8 68%, #7dc4ff 100%);
-    background-size: 220% auto;
-    -webkit-background-clip: text; background-clip: text; color: transparent;
-    animation: sheen 9s linear infinite;
-  }
-  @keyframes sheen { to { background-position: 220% center; } }
-  .hero-sub {
-    margin-top: 26px; font-size: 21px; line-height: 1.45; color: rgba(245,245,247,0.72);
-    max-width: 640px; font-weight: 400; letter-spacing: -0.01em;
-  }
-  .hero-ctas { display: flex; gap: 14px; margin-top: 42px; flex-wrap: wrap; justify-content: center; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    font-size: 17px; font-weight: 500; text-decoration: none;
-    padding: 14px 32px; border-radius: 980px; cursor: pointer; border: 0;
-    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
-  }
-  .btn:active { transform: scale(0.97); }
-  .btn-blue { background: var(--blue); color: #fff; box-shadow: 0 8px 28px rgba(0,113,227,0.45); }
-  .btn-blue:hover { background: var(--blue-hover); box-shadow: 0 10px 34px rgba(0,113,227,0.6); transform: translateY(-1px); }
-  .btn-glass {
-    color: #fff;
-    background: linear-gradient(135deg, rgba(255,255,255,0.16), rgba(255,255,255,0.05));
-    -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%);
-    border: 1px solid rgba(255,255,255,0.28);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), 0 8px 24px rgba(0,0,0,0.3);
-  }
-  .btn-glass:hover { background: linear-gradient(135deg, rgba(255,255,255,0.24), rgba(255,255,255,0.1)); transform: translateY(-1px); }
-  .scroll-hint { position: absolute; bottom: 26px; color: rgba(245,245,247,0.4); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; animation: bob 2.4s ease-in-out infinite; }
-  @keyframes bob { 50% { transform: translateY(7px); } }
-
-  /* ============ SECTION RHYTHM (Apple binary: dark / light) ============ */
-  section.block { position: relative; z-index: 1; padding: 130px 22px; }
-  .wrap { max-width: 980px; margin: 0 auto; }
-  .wrap-wide { max-width: 1120px; margin: 0 auto; }
-  .kicker { font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); margin-bottom: 16px; }
-  .on-dark .kicker { color: #7dc4ff; }
-  h2.stitle {
-    font-size: clamp(38px, 5.4vw, 60px); font-weight: 700;
-    letter-spacing: -0.022em; line-height: 1.08; max-width: 800px;
-  }
-  .lede { margin-top: 20px; font-size: 19px; line-height: 1.5; max-width: 640px; color: var(--gray); letter-spacing: -0.005em; }
-  .on-dark .lede { color: rgba(245,245,247,0.66); }
-  .light { background: var(--bg-light); color: var(--ink); border-radius: 36px 36px 0 0; }
-  .light + .light { border-radius: 0; }
-
-  /* stats */
-  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 64px; }
-  .stat { padding: 30px 28px; border-radius: 24px; text-align: left; }
-  .stat b { display: block; font-size: 44px; font-weight: 700; letter-spacing: -0.02em; }
-  .stat span { font-size: 14px; color: var(--gray-2); }
-  .on-dark .stat span { color: rgba(245,245,247,0.55); }
-  .stat .live-dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#30d158; margin-right:7px; box-shadow:0 0 8px #30d158; animation: pulse 2s infinite; }
-
-  /* focus cards */
-  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 60px; }
-  .card { padding: 38px 34px; border-radius: 26px; min-height: 250px; display: flex; flex-direction: column; gap: 14px; transition: transform 0.35s cubic-bezier(0.2,0.8,0.2,1), box-shadow 0.35s; }
-  .card:hover { transform: translateY(-6px) scale(1.01); }
-  .card .icon { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; font-size: 22px;
-    background: linear-gradient(135deg, var(--blue), #6e56cf); color: #fff; box-shadow: 0 6px 18px rgba(0,113,227,0.4); }
-  .card h3 { font-size: 24px; font-weight: 700; letter-spacing: -0.015em; }
-  .card p { font-size: 16px; line-height: 1.55; color: var(--gray); }
-  .card .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
-  .card .tags i { font-style: normal; font-size: 12.5px; font-weight: 500; padding: 7px 14px; border-radius: 980px;
-    background: rgba(0,113,227,0.1); color: var(--blue); border: 1px solid rgba(0,113,227,0.16); }
-
-  /* terminal */
-  .term-shell { margin-top: 60px; border-radius: 26px; }
-  .term-bar { display: flex; align-items: center; gap: 8px; padding: 16px 22px; border-bottom: 1px solid rgba(255,255,255,0.1); }
-  .term-bar i { width: 12px; height: 12px; border-radius: 50%; }
-  .term-bar i:nth-child(1){ background:#ff5f57; } .term-bar i:nth-child(2){ background:#febc2e; } .term-bar i:nth-child(3){ background:#28c840; }
-  .term-bar span { margin-left: 8px; font-size: 13px; color: rgba(245,245,247,0.5); font-family: var(--mono); }
-  .term-body { padding: 28px; font-family: var(--mono); font-size: 14.5px; line-height: 1.75; min-height: 340px; }
-  .term-body .p { color: #7dc4ff; } .term-body .c { color: #f5f5f7; } .term-body .o { color: rgba(245,245,247,0.72); }
-  .term-body .o b { color: #fff; }
-  .term-input-row { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
-  .term-input { flex: 1; background: transparent; border: 0; outline: 0; color: #fff; font: inherit; caret-color: var(--blue); }
-  .term-input::placeholder { color: rgba(245,245,247,0.3); }
-  .cursor { display: inline-block; width: 9px; height: 18px; background: #7dc4ff; vertical-align: -3px; animation: blink 1.1s steps(1) infinite; border-radius: 2px; }
-  @keyframes blink { 50% { opacity: 0; } }
-  .term-hint { margin-top: 14px; font-size: 12px; color: rgba(245,245,247,0.38); }
-  .term-hint b { color: rgba(245,245,247,0.6); font-weight: 600; }
-
-  /* work cards */
-  .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 60px; }
-  .work { padding: 32px 28px; border-radius: 26px; display: flex; flex-direction: column; gap: 12px; min-height: 300px; transition: transform 0.35s cubic-bezier(0.2,0.8,0.2,1); text-decoration: none; }
-  .work:hover { transform: translateY(-6px) scale(1.015); }
-  .work .lang { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: var(--blue); }
-  .work h3 { font-size: 23px; font-weight: 700; letter-spacing: -0.015em; }
-  .work p { font-size: 15px; line-height: 1.55; color: var(--gray); flex: 1; }
-  .work .meta { display: flex; gap: 14px; font-size: 13px; color: var(--gray-2); font-family: var(--mono); }
-  .work .go { font-size: 15px; font-weight: 500; color: var(--blue); }
-  .work .go::after { content: " ›"; transition: margin 0.2s; }
-  .work:hover .go::after { margin-left: 4px; }
-  .work-status { margin-top: 22px; font-family: var(--mono); font-size: 12.5px; color: var(--gray-2); }
-
-  /* method */
-  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 60px; }
-  .step { padding: 30px 26px; border-radius: 24px; }
-  .step .n { font-size: 13px; font-weight: 700; color: var(--blue); letter-spacing: 0.08em; margin-bottom: 14px; }
-  .on-dark .step .n { color: #7dc4ff; }
-  .step h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 10px; }
-  .step p { font-size: 14.5px; line-height: 1.55; color: var(--gray-2); }
-  .on-dark .step p { color: rgba(245,245,247,0.6); }
-
-  /* CTA */
-  .cta { text-align: center; padding: 150px 22px; position: relative; z-index: 1; overflow: hidden; }
-  .cta h2 { font-size: clamp(40px, 6vw, 72px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.06; max-width: 820px; margin: 0 auto; }
-  .cta h2 .grad { background: linear-gradient(100deg, #7dc4ff, #a259ff 45%, #ff8ab8 75%, #7dc4ff); background-size: 220% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 9s linear infinite; }
-  .cta p { margin: 24px auto 0; font-size: 19px; color: rgba(245,245,247,0.66); max-width: 560px; line-height: 1.5; }
-  .cta .hero-ctas { margin-top: 40px; }
-  .orb { position: absolute; border-radius: 50%; filter: blur(70px); opacity: 0.5; pointer-events: none; }
-  .orb.o1 { width: 380px; height: 380px; left: 8%; top: 10%; background: radial-gradient(circle, #0a84ff, transparent 65%); animation: drift2 18s ease-in-out infinite alternate; }
-  .orb.o2 { width: 320px; height: 320px; right: 10%; bottom: 5%; background: radial-gradient(circle, #a259ff, transparent 65%); animation: drift1 22s ease-in-out infinite alternate; }
-
-  /* footer */
-  footer { position: relative; z-index: 1; border-top: 1px solid rgba(255,255,255,0.1); padding: 34px 22px 46px; font-size: 12.5px; color: rgba(245,245,247,0.42); }
-  footer .wrap-wide { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-  footer .visits { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 980px;
-    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
-    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
-  footer .visits img { height: 18px; display: block; }
-
-  /* scroll narrative */
-  .reveal { opacity: 0; transform: translateY(34px) scale(0.985); transition: opacity 0.9s cubic-bezier(0.2,0.7,0.2,1), transform 0.9s cubic-bezier(0.2,0.7,0.2,1); }
-  .reveal.visible { opacity: 1; transform: none; }
-  .reveal[data-d="1"] { transition-delay: 0.1s; } .reveal[data-d="2"] { transition-delay: 0.2s; }
-  .reveal[data-d="3"] { transition-delay: 0.3s; } .reveal[data-d="4"] { transition-delay: 0.4s; }
-
-  @media (max-width: 860px) {
-    .nav { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-    .nav::-webkit-scrollbar { display: none; }
-    .nav a.nl { display: block; flex-shrink: 0; }
-    .stats, .cards, .work-grid { grid-template-columns: 1fr; }
-    .steps { grid-template-columns: 1fr 1fr; }
-    section.block { padding: 90px 20px; }
-    .term-body { font-size: 12.5px; padding: 20px; }
-  }
-  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } .nav .clock { display: none; } }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .aurora i, .orb, .scroll-hint, .cursor, h1 .grad, .cta h2 .grad { animation: none !important; }
-    .reveal { opacity: 1; transform: none; transition: none; }
-    .glass::before, .glass-light::before { display: none; }
-  }
-
-  /* ============ DAILY FIELD NOTE ============ */
-  .fnote { border-radius: 24px; padding: clamp(28px, 4vw, 48px); margin-top: 44px; }
-  .fnote-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.08em; color: var(--gray-2); margin-bottom: 22px; }
-  .fnote-meta strong { color: var(--blue); font-weight: 700; }
-  .news-item { display: block; padding: 18px 0; border-top: 1px solid rgba(0,0,0,.08); text-decoration: none; color: inherit; }
-  .news-item:first-child { border-top: none; padding-top: 0; }
-  .news-item:hover .news-title { color: var(--blue); }
-  .news-title { font-size: clamp(18px, 2.2vw, 22px); font-weight: 650; letter-spacing: -0.01em; line-height: 1.35; margin: 0 0 8px; transition: color .2s; }
-  .news-summary { font-size: 15px; line-height: 1.6; color: var(--gray); margin: 0 0 10px; }
-  .news-row { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; color: var(--gray-2); }
-  .news-tag { background: rgba(0,113,227,.12); color: var(--blue); font-weight: 700; padding: 3px 10px; border-radius: 999px; }
-  .fnote-loading, .fnote-error { font-family: var(--mono); font-size: 13px; color: var(--gray-2); padding: 12px 0; }
-
-  /* ---- Contributions: live upstream PRs ---- */
-  .pr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 60px; }
-  .pr { padding: 30px 28px; border-radius: 26px; display: flex; flex-direction: column; gap: 12px; min-height: 250px; text-decoration: none; color: inherit; transition: transform 0.35s cubic-bezier(0.2,0.8,0.2,1); }
-  .pr:hover { transform: translateY(-6px) scale(1.015); }
-  .pr-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-  .pr-repo { font-family: var(--mono); font-size: 12px; letter-spacing: 0.05em; color: #7dc4ff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .pr-badge { font-size: 10px; font-weight: 800; letter-spacing: 0.12em; padding: 4px 12px; border-radius: 999px; white-space: nowrap; }
-  .pr-badge.merged { background: rgba(48,209,88,0.16); color: #30d158; }
-  .pr-badge.open { background: rgba(0,113,227,0.22); color: #7dc4ff; }
-  .pr h3 { font-size: 19px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.4; color: #f5f5f7; }
-  .pr .meta { display: flex; gap: 14px; font-size: 13px; color: rgba(245,245,247,0.45); font-family: var(--mono); margin-top: auto; }
-  .pr .go { font-size: 15px; font-weight: 500; color: #7dc4ff; }
-  .pr .go::after { content: " \203a"; transition: margin 0.2s; }
-  .pr:hover .go::after { margin-left: 4px; }
-
-  /* ---- Write-ups ---- */
-  .wu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 60px; }
-  .wu-card { padding: 34px 32px; border-radius: 26px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; text-align: left; font: inherit; color: inherit; border: none; transition: transform 0.35s cubic-bezier(0.2,0.8,0.2,1); }
-  .wu-card:hover { transform: translateY(-6px); }
-  .wu-date { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--gray-2); }
-  .wu-card h3 { font-size: 23px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.3; }
-  .wu-card p { font-size: 15px; line-height: 1.6; color: var(--gray); flex: 1; }
-  .wu-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-  .wu-tags i { font-style: normal; font-size: 12px; font-weight: 600; background: rgba(0,113,227,0.1); color: var(--blue); padding: 4px 12px; border-radius: 999px; }
-  .wu-read { font-size: 15px; font-weight: 600; color: var(--blue); }
-
-  /* ---- Write-up reader modal ---- */
-  .wu-modal { position: fixed; inset: 0; z-index: 300; background: rgba(0,0,0,0.55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; padding: 20px; }
-  .wu-modal[hidden] { display: none; }
-  .wu-sheet { position: relative; max-width: 700px; width: 100%; max-height: 84vh; overflow-y: auto; border-radius: 28px; padding: 46px 46px 38px; background: rgba(24,24,28,0.94); color: #f5f5f7; }
-  .wu-close { position: absolute; top: 18px; right: 20px; width: 36px; height: 36px; border-radius: 50%; border: none; background: rgba(255,255,255,0.12); color: #f5f5f7; font-size: 16px; cursor: pointer; }
-  .wu-close:hover { background: rgba(255,255,255,0.22); }
-  .wu-sheet .wu-date { color: rgba(245,245,247,0.5); }
-  .wu-sheet h2 { font-size: clamp(24px, 3.4vw, 32px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; margin: 10px 0 12px; }
-  .wu-sheet .wu-tags { margin-bottom: 8px; }
-  .wu-sheet .wu-body p { font-size: 16px; line-height: 1.75; color: rgba(245,245,247,0.84); margin: 14px 0; }
-  .wu-pr { display: inline-block; margin-top: 18px; font-size: 15px; font-weight: 600; color: #7dc4ff; text-decoration: none; }
-  .wu-pr:hover { text-decoration: underline; }
-
-  @media (max-width: 900px) {
-    .pr-grid, .wu-grid { grid-template-columns: 1fr; }
-    .wu-sheet { padding: 38px 26px 30px; }
-  }
-
-  .on-dark .card h3 { color: #f5f5f7; }
-  .on-dark .card p { color: rgba(245,245,247,0.62); }
-  .cards a.card { text-decoration: none; color: inherit; }
-  .x-go { font-size: 16px; font-weight: 600; color: #7dc4ff; margin-top: auto; padding-top: 10px; }
-  #hosted .x-go { color: var(--blue); }
-  .brand-link { text-decoration: none; color: inherit; }
-  .page-back { margin-top: 56px; }
+*{box-sizing:border-box}
+:root{--paper:#fbfaf5;--card:#fffef9;--ink:#26241f;--muted:#5c584e;--red:#f04438;--yellow:#ffe93c;--sticky:#fdf3a7;--grey:#e9e4d8;--blue:#2f5fb3;--tape:rgba(240,214,150,.85)}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:"Patrick Hand",cursive;font-size:19px;line-height:1.5;
+ background:var(--paper);background-image:radial-gradient(#ddd8c8 1.1px,transparent 1.2px);background-size:22px 22px;
+ padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3{font-family:"Kalam",cursive;line-height:1.12;margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.wob{border:2.5px solid var(--ink);border-radius:255px 14px 225px 14px/14px 225px 14px 255px;box-shadow:6px 7px 0 rgba(38,36,31,.9)}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,245,.94);backdrop-filter:blur(4px);border-bottom:2.5px solid var(--ink)}
+nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 0}
+.logo{text-decoration:none;font-family:"Kalam";font-weight:700;font-size:22px;line-height:1;margin-right:auto}
+.logo small{display:block;font-family:"JetBrains Mono",monospace;font-size:13px}
+nav .links{display:flex;gap:6px;flex-wrap:wrap}
+nav .links a{padding:10px 10px;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;font-size:19px}
+.ghbtn{padding:8px 14px;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px;border:2.5px solid var(--ink);border-radius:4px 14px 4px 14px/14px 4px 14px 4px;box-shadow:3px 3px 0 var(--ink);background:var(--card)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center;padding:64px 0 30px}
+.hi{font-size:22px}.dot{color:var(--red)}
+h1{font-size:clamp(56px,9vw,92px);margin:4px 0 10px}
+h1 .bang{color:var(--red)}
+.lede{font-family:"Kalam";font-size:clamp(24px,3.4vw,33px);line-height:1.3;max-width:620px}
+.lede .r{color:var(--red);text-decoration:underline wavy var(--red) 2px;text-underline-offset:5px}
+.lede .b{color:var(--blue)}
+.sub{color:var(--muted);max-width:560px;font-size:20px}
+.cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:12px 24px;font-family:"Kalam";font-weight:700;font-size:20px;text-decoration:underline;text-underline-offset:4px;border:2.5px solid var(--ink);border-radius:14px 4px 14px 4px/4px 14px 4px 14px;box-shadow:5px 5px 0 var(--ink);background:var(--card);transition:transform .15s,box-shadow .15s}
+.btn.red{background:var(--red);color:#fff}
+.btn:hover{transform:translate(-2px,-2px) rotate(-.5deg);box-shadow:8px 8px 0 var(--ink)}
+.scrollhint{margin-top:34px;color:var(--muted)}
+.doodle{position:relative;background:var(--card);padding:26px;transform:rotate(1.2deg)}
+.doodle:before{content:"";position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:28px;background:var(--tape);border:1px solid rgba(0,0,0,.08)}
+.pin{position:absolute;top:10px;right:14px;width:16px;height:16px;border-radius:50%;background:var(--red);border:2px solid var(--ink)}
+.caption{text-align:center;color:var(--muted);margin-top:14px;transform:rotate(-1deg)}
+.stats{display:flex;gap:12px;flex-wrap:wrap;padding:26px 0 8px}
+.stat{background:var(--sticky);padding:10px 16px;transform:rotate(-1deg);font-size:18px}
+.stat:nth-child(2){transform:rotate(1deg);background:var(--card)}
+.stat:nth-child(3){transform:rotate(-.6deg)}
+.stat b{font-family:"Kalam"}
+/* sections */
+section{padding:64px 0 10px}
+h2{font-size:clamp(38px,6vw,54px)}
+.squig{display:block;width:180px;height:12px;margin:6px 0 10px}
+.kicker{color:var(--muted);margin:0 0 30px;font-size:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{position:relative;background:var(--card);padding:26px 24px 20px}
+.card:nth-child(3n+1){transform:rotate(-.7deg)}.card:nth-child(3n+2){transform:rotate(.5deg)}.card:nth-child(3n){transform:rotate(-.4deg)}
+.card .pin{top:-9px;left:22px;right:auto}
+.card h3{font-size:29px;padding-right:52px}
+.year{position:absolute;top:24px;right:22px;color:var(--muted);font-size:16px}
+.card p{color:#3d3a33}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.tag{background:var(--yellow);padding:2px 10px;font-size:16px;transform:rotate(-1deg)}
+.cardfoot{border-top:2px dashed #b9b3a2;padding-top:12px;display:flex;gap:18px;flex-wrap:wrap}
+.cardfoot a{padding:8px 2px;min-height:40px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+.more{text-align:center;margin-top:30px}.more a{text-decoration:underline;text-underline-offset:4px;padding:10px}
+/* terminal */
+.term{background:#1d1f1a;color:#d8e6c3;font-family:"JetBrains Mono",monospace;font-size:15px;padding:0;overflow:hidden;transform:rotate(-.4deg)}
+.termbar{display:flex;gap:8px;align-items:center;padding:12px 16px;border-bottom:2px solid #000;background:#2a2d26;color:#cfd4c2}
+.termbar i{width:13px;height:13px;border-radius:50%;border:2px solid #000;display:block}
+.termbody{padding:18px 20px 8px;min-height:190px;white-space:pre-wrap;word-break:break-word}
+.termbody .p{color:#ffe93c}.termbody .dim{color:#9aa78c}
+.termform{display:flex;gap:8px;align-items:center;padding:6px 20px 18px}
+.termform span{color:#ffe93c}
+.termform input{flex:1;background:transparent;border:0;outline:0;color:#fff;font:inherit;min-height:44px;min-width:0}
+.quick{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.quick button{font-family:"Patrick Hand";font-size:17px;min-height:44px;padding:8px 16px;background:var(--card);border:2.5px solid var(--ink);border-radius:14px 4px 14px 4px/4px 14px 4px 14px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+/* what i do */
+.sticky{position:relative;padding:30px 26px 24px;background:var(--yellow)}
+.sticky.grey{background:var(--grey)}
+.sticky:before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-1.5deg);width:96px;height:26px;background:var(--tape)}
+.sticky:nth-child(odd){transform:rotate(-.8deg)}.sticky:nth-child(even){transform:rotate(.7deg)}
+.ico{width:48px;height:48px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:24px;border:2px solid rgba(0,0,0,.06)}
+.sticky h3{font-size:29px;margin:14px 0 8px}
+.sticky p{margin:0;color:#35322b}
+/* about */
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:start}
+.aboutcard{background:var(--card);padding:32px}
+.aboutcard p:first-child::first-letter{font-family:"Kalam";font-size:52px;color:var(--red);line-height:.8;padding-right:4px}
+.stack{position:relative;background:var(--grey);padding:28px;transform:rotate(1deg)}
+.stack:before{content:"";position:absolute;top:-13px;right:36px;transform:rotate(3deg);width:96px;height:26px;background:var(--tape)}
+.stack h3{font-size:30px;margin-bottom:16px}
+.chips{display:flex;gap:9px;flex-wrap:wrap}
+.chip{background:#fff;padding:4px 12px;font-size:17px;transform:rotate(-1deg)}
+.chip:nth-child(even){transform:rotate(1deg)}
+.chip.learning{background:var(--sticky)}
+.note{text-align:center;color:var(--muted);margin-top:16px}
+/* timeline */
+.tl{max-width:820px;margin:0 auto;position:relative;padding-left:34px}
+.tl:before{content:"";position:absolute;left:11px;top:8px;bottom:8px;border-left:3px dashed #b9b3a2}
+.tlitem{position:relative;background:var(--card);padding:26px 28px;margin-bottom:30px}
+.tlitem:before{content:attr(data-i);position:absolute;left:-34px;top:22px;width:26px;height:26px;border-radius:50%;background:var(--yellow);border:2.5px solid var(--ink);display:grid;place-items:center;font-family:"Kalam";font-size:14px;transform:translateX(-1px)}
+.tlitem .where{color:var(--muted)}
+.tlitem h3{font-size:31px;margin:4px 0}
+.tlitem ul{margin:10px 0 0;padding-left:20px}
+.tlitem li::marker{color:var(--red)}
+/* notes */
+.notecard h3{padding-right:0;text-decoration:underline;text-underline-offset:5px}
+.when{color:var(--muted);text-decoration:underline;text-underline-offset:4px;font-size:16px}
+.readmore{color:var(--red);font-family:"Kalam";font-weight:700}
+/* contact */
+.contact{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:start}
+form.card{transform:rotate(-.4deg)}
+label{display:block;font-family:"Kalam";font-weight:700;margin:18px 0 6px}
+label:first-child{margin-top:0}
+input[type=text],input[type=email],textarea{width:100%;font-family:"Patrick Hand";font-size:19px;padding:13px 16px;min-height:52px;background:#fff;border:2.5px solid var(--ink);border-radius:14px 4px 14px 4px/4px 14px 4px 14px;color:var(--ink)}
+textarea{min-height:140px;resize:vertical}
+button.btn{cursor:pointer;margin-top:22px}
+.elsewhere{background:var(--yellow);padding:28px;transform:rotate(.8deg)}
+.elsewhere h3{font-size:31px;margin-bottom:12px}
+.elsewhere a{display:flex;align-items:center;min-height:48px;padding:8px 2px;text-decoration:underline;text-underline-offset:4px;font-size:21px}
+.ps{color:var(--muted);text-align:center;margin-top:20px}.ps b{color:var(--red)}
+/* faq */
+.faq{max-width:760px;margin:0 auto;background:var(--card);overflow:hidden}
+.faq details{border-bottom:2px solid var(--ink)}
+.faq details:last-child{border-bottom:0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 24px;min-height:56px;font-family:"Kalam";font-weight:700;font-size:24px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{flex:none;width:36px;height:36px;display:grid;place-items:center;background:var(--yellow);font-size:24px;transition:transform .2s}
+.faq details[open] .plus{transform:rotate(45deg)}
+.faq .ans{padding:0 24px 22px;color:#3d3a33}
+footer{margin-top:80px;border-top:2.5px solid var(--ink);padding:28px 0 44px;color:var(--muted);text-align:center}
+footer a{padding:10px;display:inline-flex;min-height:44px;align-items:center;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:860px){
+ .hero,.about,.contact{grid-template-columns:1fr}
+ .grid3{grid-template-columns:1fr}
+ .hero{padding-top:38px;gap:30px}
+ nav .links{order:3;width:100%}
+ .doodle{max-width:420px}
+ section{padding-top:52px}
+ .tl{padding-left:28px}.tlitem:before{left:-28px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#top"><small>&gt;_</small>saurabh</a>
+<div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#notes">Notes</a><a href="#contact">Contact</a></div>
+<a class="ghbtn" href="https://github.com/sourabhbeni" target="_blank" rel="noopener">github ↗</a>
+</nav></div></header>
 
-<nav class="nav" aria-label="Primary">
-  <span class="brand">Saurabh <span>/ security</span></span>
-  <a class="nl keep" href="#focus">Focus</a>
-  <a class="nl" href="#lab">Lab</a>
-  <a class="nl" href="#work">Work</a>
-  <a class="nl" href="proof.html">Proof</a>
-  <a class="nl" href="writeups.html">Write-ups</a>
-  <a class="nl" href="#method">Method</a>
-  <a class="nl" href="#field-note">Notes</a>
-  <a class="nl" href="#hosted">Hosted</a>
-  <span class="clock"><b></b><span id="live-clock">--:--:--</span></span>
-</nav>
-
-<header class="hero">
-  <p class="eyebrow reveal"><span class="dot"></span> Saurabh — Cybersecurity Student</p>
-  <h1 class="hero-title reveal" data-d="1">Learn. <span class="grad">Test.</span> Defend.</h1>
-  <p class="hero-sub reveal" data-d="2">Master's student in cybersecurity at Westcliff University, Irvine — turning theory into practice, in the open.</p>
-  <div class="hero-ctas reveal" data-d="3">
-    <a class="btn btn-blue" href="#work">Explore my work</a>
-    <a class="btn btn-glass" href="#lab">Enter the lab</a>
+<main class="wrap" id="top">
+<!-- HERO -->
+<div class="hero">
+ <div>
+  <p class="hi"><span class="dot">●</span> hi, i'm</p>
+  <h1>Saurabh<span class="bang">!</span></h1>
+  <p class="lede">a cybersecurity master's student who <span class="r">probes</span> web apps, builds security tools, and <span class="b">writes a daily cyber brief.</span></p>
+  <p class="sub">Most days I'm poking at web apps with Burp, shipping little Python tools, or sending fixes upstream to open-source projects I use. I care about proof over polish — if I claim it, there's a repo, a PR, or a write-up behind it.</p>
+  <div class="cta"><a class="btn red" href="#work">see my work →</a><a class="btn" href="#contact">say hi</a></div>
+  <p class="scrollhint">↓ scroll, there's more</p>
+ </div>
+ <div>
+  <div class="doodle wob" role="img" aria-label="Hand-drawn doodle of a shield with a terminal prompt inside it">
+   <span class="pin"></span>
+   <svg viewBox="0 0 300 300" width="100%" aria-hidden="true">
+    <path d="M150 28 L238 58 V140 C238 205 200 248 150 272 C100 248 62 205 62 140 V58 Z" fill="none" stroke="#26241f" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M150 48 L218 71 V140 C218 192 188 228 150 248 C112 228 82 192 82 140 V71 Z" fill="#fdf3a7" stroke="#26241f" stroke-width="3"/>
+    <path d="M112 118 L142 140 L112 162" fill="none" stroke="#f04438" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M156 168 H196" stroke="#26241f" stroke-width="9" stroke-linecap="round"/>
+    <path d="M52 66 v22 M41 77 h22" stroke="#f04438" stroke-width="5" stroke-linecap="round"/>
+    <path d="M252 92 v22 M241 103 h22" stroke="#f04438" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="150" cy="96" r="5" fill="#2f5fb3"/>
+   </svg>
   </div>
-  <span class="scroll-hint">Scroll</span>
-</header>
+  <p class="caption"><span class="dot">^</span> that's me, allegedly</p>
+ </div>
+</div>
+<div class="stats">
+ <div class="stat wob"><b>MS IT · Cybersecurity</b> — Westcliff, Irvine</div>
+ <div class="stat wob"><b>GPA 3.76</b> · Summer 2026 term: 4.00</div>
+ <div class="stat wob"><b>Class of Jun 2027</b> · open to internships</div>
+</div>
 
-<section class="block on-dark" id="overview">
-  <div class="wrap">
-    <p class="kicker reveal">Overview</p>
-    <h2 class="stitle reveal" data-d="1">Security is a practice,<br />not a credential.</h2>
-    <p class="lede reveal" data-d="2">I'm building depth across the layers that matter — networks, systems, applications, and cloud — through labs, careful testing, and honest documentation.</p>
-    <div class="stats">
-      <div class="stat glass reveal" data-d="1"><b><span class="live-dot"></span><span id="stat-repos">–</span></b><span>Shipped repositories · live from GitHub</span></div>
-      <div class="stat glass reveal" data-d="2"><b>04</b><span>Focus areas in active practice</span></div>
-      <div class="stat glass reveal" data-d="3"><b id="stat-uptime">–</b><span>On this page · session time</span></div>
+<!-- WORK -->
+<section id="work" aria-labelledby="work-h">
+ <h2 id="work-h">Selected Work</h2>
+ <svg class="squig" viewBox="0 0 180 12" aria-hidden="true"><path d="M2 8 Q 24 2 46 8 T 90 8 T 134 8 T 178 8" fill="none" stroke="#f04438" stroke-width="3.5" stroke-linecap="round"/></svg>
+ <p class="kicker">Things I built, broke (politely), or fixed — with receipts.</p>
+ <div class="grid3">
+  <article class="card wob"><span class="pin"></span><span class="year">2026</span><h3>Aegis Lens</h3>
+   <p>My browser extension that probes pages for SQLi, XSS, SSTI and sketchy headers, and fingerprints known CVEs. Now at v1.2.10 and still shipping.</p>
+   <div class="tags"><span class="tag">#browser-extension</span><span class="tag">#web-security</span><span class="tag">#cve</span></div>
+   <div class="cardfoot"><a href="https://github.com/sourabhbeni" target="_blank" rel="noopener">⌁ source</a></div></article>
+  <article class="card wob"><span class="pin"></span><span class="year">2026</span><h3>4 Python Security Tools</h3>
+   <p>Four small, sharp Python tools for the recon and checking work I kept doing by hand. Automate the boring part, spend the saved time actually reading results.</p>
+   <div class="tags"><span class="tag">#python</span><span class="tag">#automation</span><span class="tag">#recon</span></div>
+   <div class="cardfoot"><a href="https://github.com/sourabhbeni" target="_blank" rel="noopener">⌁ source</a></div></article>
+  <article class="card wob"><span class="pin"></span><span class="year">2026</span><h3>5 Merged Upstream PRs</h3>
+   <p>Bug-fix pull requests merged into open-source projects other people actually use. Found the bug, wrote the fix, survived code review — five times and counting.</p>
+   <div class="tags"><span class="tag">#open-source</span><span class="tag">#bug-fixes</span></div>
+   <div class="cardfoot"><a href="https://github.com/sourabhbeni" target="_blank" rel="noopener">⌁ github</a></div></article>
+  <article class="card wob"><span class="pin"></span><span class="year">2026</span><h3>Ford VDP Recon</h3>
+   <p>Passive recon on Ford's vulnerability disclosure program scope: 4,382 subdomains mapped, 184 live hosts. Nothing reportable yet — and I'd rather say that than overclaim.</p>
+   <div class="tags"><span class="tag">#bug-bounty</span><span class="tag">#recon</span><span class="tag">#passive-only</span></div>
+   <div class="cardfoot"><a href="#contact">ask me about it</a></div></article>
+  <article class="card wob"><span class="pin"></span><span class="year">daily</span><h3>Daily Cyber Brief</h3>
+   <p>A cyber-news brief that publishes itself every day on beniwal.me. I built the pipeline; it does the early-morning reading so I don't have to.</p>
+   <div class="tags"><span class="tag">#news</span><span class="tag">#cloudflare</span><span class="tag">#automation</span></div>
+   <div class="cardfoot"><a href="https://beniwal.me/" target="_blank" rel="noopener">↗ read it</a></div></article>
+  <article class="card wob"><span class="pin"></span><span class="year">2026</span><h3>A+ Study App</h3>
+   <p>The CompTIA A+ prep app I study from myself — 23 chapters, 138 questions, 6 labs, and head-to-head profiles so studying feels a little like a game.</p>
+   <div class="tags"><span class="tag">#comptia-a+</span><span class="tag">#studying</span></div>
+   <div class="cardfoot"><a href="https://study.beniwal.me/" target="_blank" rel="noopener">↗ try it</a></div></article>
+ </div>
+ <p class="more">more on <a href="https://github.com/sourabhbeni" target="_blank" rel="noopener">github</a> ~</p>
+</section>
+
+<!-- TERMINAL -->
+<section aria-labelledby="term-h">
+ <h2 id="term-h">Poke the terminal</h2>
+ <svg class="squig" viewBox="0 0 180 12" aria-hidden="true"><path d="M2 8 Q 24 2 46 8 T 90 8 T 134 8 T 178 8" fill="none" stroke="#f04438" stroke-width="3.5" stroke-linecap="round"/></svg>
+ <p class="kicker">Old habits. Type <b>help</b> — or just tap a command.</p>
+ <div class="term wob">
+  <div class="termbar"><i style="background:#f04438"></i><i style="background:#ffe93c"></i><i style="background:#7bc47f"></i><span>saurabh@beniwal.me: ~</span></div>
+  <div class="termbody" id="termOut" aria-live="polite"></div>
+  <form class="termform" id="termForm"><span>$</span><input id="termIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command input" placeholder="try: whoami"></form>
+ </div>
+ <div class="quick">
+  <button type="button" data-cmd="whoami">whoami</button>
+  <button type="button" data-cmd="skills">skills</button>
+  <button type="button" data-cmd="status">status</button>
+  <button type="button" data-cmd="contact">contact</button>
+  <button type="button" data-cmd="clear">clear</button>
+ </div>
+</section>
+
+<!-- WHAT I DO -->
+<section aria-labelledby="do-h">
+ <h2 id="do-h">What I Do</h2>
+ <svg class="squig" viewBox="0 0 180 12" aria-hidden="true"><path d="M2 8 Q 24 2 46 8 T 90 8 T 134 8 T 178 8" fill="none" stroke="#f04438" stroke-width="3.5" stroke-linecap="round"/></svg>
+ <p class="kicker">A few ways I can help — pick whichever sounds like your problem.</p>
+ <div class="grid3">
+  <div class="sticky wob"><div class="ico" aria-hidden="true">🛡</div><h3>Web security testing</h3><p>Probing web apps for injection, XSS, template bugs and missing headers — methodically, with Burp, and only where I'm allowed.</p></div>
+  <div class="sticky grey wob"><div class="ico" aria-hidden="true">◎</div><h3>Recon &amp; automation</h3><p>Mapping attack surface at scale — subdomains, live hosts, fingerprints — then scripting the repeatable parts in Python.</p></div>
+  <div class="sticky wob"><div class="ico" aria-hidden="true">⌖</div><h3>Bug bounty</h3><p>Patient, passive-first recon on public programs. I'd rather report one real thing than ten maybes.</p></div>
+  <div class="sticky grey wob"><div class="ico" aria-hidden="true">⑂</div><h3>Open-source fixes</h3><p>Reading other people's code, finding the bug, and landing the fix upstream. Five merged PRs so far.</p></div>
+  <div class="sticky wob"><div class="ico" aria-hidden="true">⚙</div><h3>Security tooling</h3><p>Small tools that do one job well — a browser extension here, a Python checker there. Shipped, versioned, used daily.</p></div>
+  <div class="sticky grey wob"><div class="ico" aria-hidden="true">✆</div><h3>IT &amp; help-desk support</h3><p>Hardware, networking and “it just stopped working” problems. Studying CompTIA A+ to back up the hands-on side properly.</p></div>
+ </div>
+ <p class="more">not sure which one fits? <a href="#contact">just ask</a> ~</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="about-h">
+ <h2 id="about-h">About</h2>
+ <svg class="squig" viewBox="0 0 180 12" aria-hidden="true"><path d="M2 8 Q 24 2 46 8 T 90 8 T 134 8 T 178 8" fill="none" stroke="#f04438" stroke-width="3.5" stroke-linecap="round"/></svg>
+ <div class="about">
+  <div class="aboutcard wob">
+   <p>Hey! I'm Saurabh — a cybersecurity master's student at Westcliff University in Irvine, finishing June 2027 with a 3.76 GPA (and a 4.00 term I'm still a little proud of).</p>
+   <p>Lately I live in two worlds: coursework by day, and by night the fun stuff — probing web apps, building Aegis Lens, mapping bug-bounty scope, and fixing bugs in open-source projects. The boring parts matter to me: clean notes, honest claims, tools that still work next month.</p>
+   <p>Before the master's I did a BCA at CRM JAT College in Hisar, India. Open source has taught me a lot; I try to send PRs back whenever I can.</p>
+  </div>
+  <div>
+   <div class="stack wob">
+    <h3>Things I work with</h3>
+    <div class="chips">
+     <span class="chip">Python</span><span class="chip">Burp Suite</span><span class="chip">Linux</span>
+     <span class="chip">Networking</span><span class="chip">Cloudflare</span><span class="chip">Docker</span>
+     <span class="chip">GitHub</span><span class="chip">GitLab</span><span class="chip">Web security</span>
+     <span class="chip">Recon</span><span class="chip">IT support</span>
+     <span class="chip learning">studying: A+ Core 1 · 220-1201</span>
+     <span class="chip learning">next: Core 2 → Network+ → Security+</span>
     </div>
+   </div>
+   <p class="note">(studying for the certs — not certified yet, no pretending)</p>
   </div>
+ </div>
 </section>
 
-<section class="block light" id="focus">
-  <div class="wrap-wide">
-    <p class="kicker reveal">Focus</p>
-    <h2 class="stitle reveal" data-d="1">Skills in progress,<br />not boxes checked.</h2>
-    <p class="lede reveal" data-d="2">Four layers, one mindset: understand the system before reaching for the tool.</p>
-    <div class="cards">
-      <article class="card glass glass-light reveal" data-d="1">
-        <div class="icon">◈</div>
-        <h3>Network Security</h3>
-        <p>Learning how traffic moves, where trust breaks down, and how segmentation, visibility, and careful configuration reduce risk.</p>
-        <div class="tags"><i>TCP/IP</i><i>DNS</i><i>Packet analysis</i><i>Firewalls</i></div>
-      </article>
-      <article class="card glass glass-light reveal" data-d="2">
-        <div class="icon">▣</div>
-        <h3>Linux &amp; Scripting</h3>
-        <p>Getting fluent at the command line, automating repeatable tasks, and understanding the permissions and processes behind a secure system.</p>
-        <div class="tags"><i>Shell</i><i>Python</i><i>Permissions</i><i>Automation</i></div>
-      </article>
-      <article class="card glass glass-light reveal" data-d="3">
-        <div class="icon">⬢</div>
-        <h3>Web Security</h3>
-        <p>Studying how browsers, servers, sessions, and user input interact — and how secure design prevents common application weaknesses.</p>
-        <div class="tags"><i>HTTP</i><i>Auth</i><i>Input handling</i><i>OWASP</i></div>
-      </article>
-      <article class="card glass glass-light reveal" data-d="4">
-        <div class="icon">⬣</div>
-        <h3>Cloud Foundations</h3>
-        <p>Understanding shared responsibility, identity, networking, and configuration so cloud environments start from strong assumptions.</p>
-        <div class="tags"><i>IAM</i><i>Networking</i><i>Logging</i><i>Least privilege</i></div>
-      </article>
-    </div>
-  </div>
+<!-- TIMELINE -->
+<section aria-labelledby="tl-h">
+ <h2 id="tl-h">Where I've been</h2>
+ <svg class="squig" viewBox="0 0 180 12" aria-hidden="true"><path d="M2 8 Q 24 2 46 8 T 90 8 T 134 8 T 178 8" fill="none" stroke="#f04438" stroke-width="3.5" stroke-linecap="round"/></svg>
+ <p class="kicker">School, open source, and the road so far — no invented employers.</p>
+ <div class="tl">
+  <article class="tlitem wob" data-i="W">
+   <p class="where">Westcliff University · Irvine, California</p>
+   <h3>MS Information Technology — Cybersecurity</h3>
+   <p class="where">Oct 2024 – Jun 2027 · GPA 3.76 · Summer 2026 term 4.00</p>
+   <ul>
+    <li>Graduate cybersecurity track while building security tools and a recon practice on the side.</li>
+    <li>Open to internships on CPT — 20 hrs/week in term, full-time in breaks; OPT from June 2027.</li>
+   </ul>
+  </article>
+  <article class="tlitem wob" data-i="⑂">
+   <p class="where">Open source · GitHub @sourabhbeni</p>
+   <h3>Contributor &amp; tool builder</h3>
+   <p class="where">Ongoing</p>
+   <ul>
+    <li>5 bug-fix PRs merged upstream into projects other people use.</li>
+    <li>Aegis Lens browser extension (v1.2.10) and 4 Python security tools, shipped in public.</li>
+    <li>Daily cyber brief pipeline publishing on beniwal.me.</li>
+   </ul>
+  </article>
+  <article class="tlitem wob" data-i="B">
+   <p class="where">CRM JAT College · Hisar, India</p>
+   <h3>BCA — Bachelor of Computer Applications</h3>
+   <p class="where">2019 – 2023</p>
+   <ul><li>Where the programming foundation came from, before the move to Irvine for the master's.</li></ul>
+  </article>
+ </div>
 </section>
 
-<section class="block on-dark" id="lab">
-  <div class="wrap">
-    <p class="kicker reveal">The Lab</p>
-    <h2 class="stitle reveal" data-d="1">A terminal that<br />talks back.</h2>
-    <p class="lede reveal" data-d="2">This isn't a screenshot. Type below — the page is listening.</p>
-    <div class="term-shell glass reveal" data-d="3">
-      <div class="term-bar"><i></i><i></i><i></i><span>saurabh@beniwal — zsh</span></div>
-      <div class="term-body" id="term-body">
-        <div><span class="p">$</span> <span class="c">whoami --profile</span></div>
-        <div class="o"><b>Saurabh</b><br />Master's cybersecurity student<br />Westcliff University · Irvine, CA</div>
-        <div><span class="p">$</span> <span class="c">cat current-focus.txt</span></div>
-        <div class="o">network fundamentals<br />Linux &amp; scripting<br />web security concepts<br />cloud foundations</div>
-        <div><span class="p">$</span> <span class="c">echo $MINDSET</span></div>
-        <div class="o"><b>Always learning. Always testing.</b></div>
-        <div id="term-dynamic"></div>
-        <div class="term-input-row"><span class="p">$</span><input class="term-input" id="term-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="try: help" aria-label="Terminal input" /><span class="cursor"></span></div>
-        <div class="term-hint">Try <b>help</b> · <b>whoami</b> · <b>skills</b> · <b>projects</b> · <b>contact</b> · <b>clear</b></div>
-      </div>
-    </div>
-  </div>
+<!-- NOTES -->
+<section id="notes" aria-labelledby="notes-h">
+ <h2 id="notes-h">Recent Notes</h2>
+ <svg class="squig" viewBox="0 0 180 12" aria-hidden="true"><path d="M2 8 Q 24 2 46 8 T 90 8 T 134 8 T 178 8" fill="none" stroke="#f04438" stroke-width="3.5" stroke-linecap="round"/></svg>
+ <p class="kicker">Things I publish in public, so future-me can't pretend he knew it all along.</p>
+ <div class="grid3">
+  <article class="card notecard wob"><p class="when">every morning</p><h3>The Daily Cyber Brief</h3>
+   <p>Security headlines, gathered and published automatically on beniwal.me. The pipeline runs; I read it with chai.</p>
+   <div class="tags"><span class="tag">#cyber-news</span><span class="tag">#daily</span></div>
+   <div class="cardfoot"><a class="readmore" href="https://beniwal.me/" target="_blank" rel="noopener">read more →</a></div></article>
+  <article class="card notecard wob"><p class="when">while studying</p><h3>A+ Notes, As an App</h3>
+   <p>Instead of a notebook I'd lose, my CompTIA A+ prep became an app — chapters, questions and labs I actually open.</p>
+   <div class="tags"><span class="tag">#comptia-a+</span><span class="tag">#learning-in-public</span></div>
+   <div class="cardfoot"><a class="readmore" href="https://study.beniwal.me/" target="_blank" rel="noopener">read more →</a></div></article>
+  <article class="card notecard wob"><p class="when">ongoing</p><h3>Recon Notes &amp; Fixes</h3>
+   <p>What I find, what I fix, and what I ship — in repos and merged PRs, where anyone can check my work.</p>
+   <div class="tags"><span class="tag">#recon</span><span class="tag">#open-source</span></div>
+   <div class="cardfoot"><a class="readmore" href="https://github.com/sourabhbeni" target="_blank" rel="noopener">read more →</a></div></article>
+ </div>
 </section>
 
-<section class="block light" id="work">
-  <div class="wrap-wide">
-    <p class="kicker reveal">Work</p>
-    <h2 class="stitle reveal" data-d="1">Shipped work,<br />live from GitHub.</h2>
-    <p class="lede reveal" data-d="2">Real repositories, pulled from the GitHub API every visit. No hard-coded stats — this section updates itself.</p>
-    <div class="work-grid" id="projects-grid">
-      <article class="work glass glass-light reveal"><span class="lang">LOADING</span><h3>Connecting…</h3><p>Fetching live repository data.</p></article>
-    </div>
-    <p class="work-status" id="projects-status">◌ syncing with api.github.com …</p>
+<!-- CONTACT -->
+<section id="contact" aria-labelledby="contact-h">
+ <h2 id="contact-h">Say Hello</h2>
+ <svg class="squig" viewBox="0 0 180 12" aria-hidden="true"><path d="M2 8 Q 24 2 46 8 T 90 8 T 134 8 T 178 8" fill="none" stroke="#f04438" stroke-width="3.5" stroke-linecap="round"/></svg>
+ <p class="kicker">Internship, junior role, bug-bounty chat, or a weird security question — drop a line:</p>
+ <div class="contact">
+  <form class="card wob" id="helloForm">
+   <label for="fName">Your name*</label>
+   <input id="fName" type="text" required placeholder="what should I call you?" autocomplete="name">
+   <label for="fEmail">Email*</label>
+   <input id="fEmail" type="email" required placeholder="so I can write back" autocomplete="email">
+   <label for="fMsg">What's on your mind?*</label>
+   <textarea id="fMsg" required placeholder="the longer the better, no pressure"></textarea>
+   <button class="btn red" type="submit">send it ✈</button>
+   <p class="where" style="color:var(--muted)">or just email me at <a href="mailto:saurabhs52031@gmail.com">saurabhs52031@gmail.com</a></p>
+  </form>
+  <div>
+   <div class="elsewhere wob">
+    <h3>find me elsewhere</h3>
+    <a href="https://github.com/sourabhbeni" target="_blank" rel="noopener">→ github · sourabhbeni</a>
+    <a href="https://www.linkedin.com/in/saurabhbeniwal1" target="_blank" rel="noopener">→ linkedin · saurabhbeniwal1</a>
+    <a href="https://beniwal.me/" target="_blank" rel="noopener">→ beniwal.me · daily brief</a>
+    <a href="https://study.beniwal.me/" target="_blank" rel="noopener">→ study.beniwal.me · A+ app</a>
+   </div>
+   <p class="ps"><b>p.s.</b> I read every message. especially the ones with a job in them.</p>
   </div>
+ </div>
 </section>
 
-<section class="block on-dark" id="method">
-  <div class="wrap-wide">
-    <p class="kicker reveal">Method</p>
-    <h2 class="stitle reveal" data-d="1">A loop for turning<br />curiosity into skill.</h2>
-    <p class="lede reveal" data-d="2">Security rewards careful thinking. The process stays grounded, repeatable, and honest about what the evidence shows.</p>
-    <div class="steps">
-      <div class="step glass reveal" data-d="1"><div class="n">01</div><h3>Understand</h3><p>Start with the system, protocol, or code — not the tool.</p></div>
-      <div class="step glass reveal" data-d="2"><div class="n">02</div><h3>Test safely</h3><p>Use controlled labs to ask precise questions and inspect behavior.</p></div>
-      <div class="step glass reveal" data-d="3"><div class="n">03</div><h3>Document</h3><p>Capture commands, evidence, mistakes, and the reasoning behind a fix.</p></div>
-      <div class="step glass reveal" data-d="4"><div class="n">04</div><h3>Rebuild</h3><p>Apply the lesson again until the workflow becomes repeatable.</p></div>
-    </div>
-  </div>
+<!-- FAQ -->
+<section aria-labelledby="faq-h">
+ <h2 id="faq-h" style="text-align:center">Common questions</h2>
+ <svg class="squig" style="margin:6px auto 10px" viewBox="0 0 180 12" aria-hidden="true"><path d="M2 8 Q 24 2 46 8 T 90 8 T 134 8 T 178 8" fill="none" stroke="#f04438" stroke-width="3.5" stroke-linecap="round"/></svg>
+ <p class="kicker" style="text-align:center">Tap a question to expand the answer.</p>
+ <div class="faq wob">
+  <details open><summary>Is Saurabh open to internships or junior roles?<span class="plus">+</span></summary>
+   <p class="ans">Yes — cybersecurity, IT support / help desk, and related internships or junior roles. I'm an F-1 student on CPT: up to 20 hours per week during term, full-time during breaks, with OPT from June 2027.</p></details>
+  <details><summary>Where is Saurabh based?<span class="plus">+</span></summary>
+   <p class="ans">Irvine, California — and willing to relocate for the right role. Remote roles in the US work too.</p></details>
+  <details><summary>What is Saurabh studying?<span class="plus">+</span></summary>
+   <p class="ans">An MS in Information Technology, Cybersecurity track, at Westcliff University in Irvine (Oct 2024 – Jun 2027), GPA 3.76. Also studying for CompTIA A+ Core 1 (220-1201), then Core 2, Network+ and Security+ — not certified yet.</p></details>
+  <details><summary>How can I contact Saurabh?<span class="plus">+</span></summary>
+   <p class="ans">Email <a href="mailto:saurabhs52031@gmail.com">saurabhs52031@gmail.com</a>, or find me on GitHub as sourabhbeni and LinkedIn as saurabhbeniwal1.</p></details>
+ </div>
 </section>
+</main>
 
+<footer><div class="wrap">
+ <p>Saurabh Saurabh · Irvine, CA · beniwal.me</p>
+ <p><a href="https://github.com/sourabhbeni" target="_blank" rel="noopener">github</a>·<a href="https://www.linkedin.com/in/saurabhbeniwal1" target="_blank" rel="noopener">linkedin</a>·<a href="mailto:saurabhs52031@gmail.com">email</a></p>
+ <p style="font-size:16px">Preview build — production deploy adds robots.txt, sitemap.xml and an og:image (see page source notes).</p>
+</div></footer>
 
-<section class="block light" id="field-note">
-  <div class="wrap-wide">
-    <p class="kicker reveal">Daily field note</p>
-    <h2 class="stitle reveal" data-d="1">Today's cyber brief.</h2>
-    <p class="lede reveal" data-d="2">Fresh cybersecurity headlines, refreshed every morning &mdash; what broke, what patched, what to watch.</p>
-    <div class="fnote glass-light reveal" data-d="3">
-      <div class="fnote-meta"><strong>CYBER_BRIEF</strong><span id="fnote-date">LOADING</span></div>
-      <div id="fnote-news"><p class="fnote-loading">Fetching today's headlines&hellip;</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="block on-dark" id="explore">
-  <div class="wrap-wide">
-    <p class="kicker reveal">Go deeper</p>
-    <h2 class="stitle reveal" data-d="1">The work,<br />up close.</h2>
-    <p class="lede reveal" data-d="2">Two pages with the receipts &mdash; every fix linked, every bug explained.</p>
-    <div class="cards">
-      <a class="card glass reveal" data-d="1" href="proof.html">
-        <div class="icon">&#9670;</div>
-        <h3>Proof</h3>
-        <p>Pull requests to open-source projects people actually use &mdash; merged contributions and open ones under review, synced live from GitHub.</p>
-        <span class="x-go">View contributions &#8250;</span>
-      </a>
-      <a class="card glass reveal" data-d="2" href="writeups.html">
-        <div class="icon">&#9672;</div>
-        <h3>Write-ups</h3>
-        <p>Short technical notes on real bugs I&apos;ve found and fixed &mdash; what broke, why, and what the patch looked like.</p>
-        <span class="x-go">Read write-ups &#8250;</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="block light" id="hosted">
-  <div class="wrap-wide">
-    <p class="kicker reveal">Hosted</p>
-    <h2 class="stitle reveal" data-d="1">Live projects,<br />on my subdomains.</h2>
-    <p class="lede reveal" data-d="2">Everything below runs on its own beniwal.me subdomain &mdash; open one to use it.</p>
-    <div class="cards">
-      <a class="card glass-light reveal" data-d="1" href="https://takeoverlens.beniwal.me" target="_blank" rel="noopener">
-        <div class="icon">&#9673;</div>
-        <h3>TakeoverLens</h3>
-        <p>Subdomain-takeover verification plus quick SQLi/XSS probes and crawl mode &mdash; the live bug-bounty workbench.</p>
-        <span class="x-go">Open app &#8250;</span>
-      </a>
-      <a class="card glass-light reveal" data-d="2" href="https://epic.beniwal.me" target="_blank" rel="noopener">
-        <div class="icon">&#9654;</div>
-        <h3>Epic Claw</h3>
-        <p>Weekly Epic Games freebie auto-claimer &mdash; status page, claim history, and game library.</p>
-        <span class="x-go">Open app &#8250;</span>
-      </a>
-      <a class="card glass-light reveal" data-d="3" href="https://app.beniwal.me" target="_blank" rel="noopener">
-        <div class="icon">&#9635;</div>
-        <h3>Crystal Clear</h3>
-        <p>Receipt and work-order tools for Crystal Clear Installations LLC.</p>
-        <span class="x-go">Open app &#8250;</span>
-      </a>
-      <a class="card glass-light reveal" data-d="4" href="https://recon.beniwal.me" target="_blank" rel="noopener">
-        <div class="icon">&#9678;</div>
-        <h3>ReconPipe</h3>
-        <p>Passive recon pipeline &mdash; subdomain enum, live probing, JS secret scan, Wayback harvest.</p>
-        <span class="x-go">Open app &#8250;</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="cta" id="contact">
-  <div class="orb o1" aria-hidden="true"></div>
-  <div class="orb o2" aria-hidden="true"></div>
-  <p class="kicker reveal" style="text-align:center">Contact</p>
-  <h2 class="reveal" data-d="1">Let&apos;s talk <span class="grad">security.</span></h2>
-  <p class="reveal" data-d="2">Open to internships, junior security roles, and interesting problems. The fastest way to reach me is below &mdash; I read everything.</p>
-  <div class="hero-ctas reveal" data-d="3">
-    <a class="btn btn-blue" href="https://github.com/sourabhbeni" target="_blank" rel="noopener">GitHub — sourabhbeni</a>
-    <a class="btn btn-glass" href="#overview">Back to top ↑</a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap-wide">
-    <span>© <span id="dyn-year">2026</span> Saurabh · Irvine, California</span>
-    <span class="visits">◌ <img src="https://hits.sh/sourabhbeni.github.io.svg" alt="Total site visits" /></span>
-    <span>Learn → Test → Defend · Built with curiosity</span>
-  </div>
-</footer>
 <script>
-(function () {
-  "use strict";
-
-  /* ---- Liquid Glass: specular highlight follows pointer ---- */
-  document.addEventListener("pointermove", function (e) {
-    var el = e.target.closest && e.target.closest(".glass");
-    if (!el) return;
-    var r = el.getBoundingClientRect();
-    el.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
-    el.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
-  }, { passive: true });
-
-  /* ---- Live clock ---- */
-  var clock = document.getElementById("live-clock");
-  function tick() {
-    if (!clock) return;
-    var d = new Date(), p = function (n) { return String(n).padStart(2, "0"); };
-    clock.textContent = p(d.getHours()) + ":" + p(d.getMinutes()) + ":" + p(d.getSeconds());
-  }
-  tick(); setInterval(tick, 1000);
-
-  /* ---- Session timer ---- */
-  var t0 = Date.now(), upEl = document.getElementById("stat-uptime");
-  setInterval(function () {
-    if (!upEl) return;
-    var s = Math.floor((Date.now() - t0) / 1000);
-    upEl.textContent = Math.floor(s / 60) + "m " + (s % 60) + "s";
-  }, 1000);
-
-  /* ---- Dynamic year ---- */
-  var y = document.getElementById("dyn-year");
-  if (y) y.textContent = new Date().getFullYear();
-
-  /* ---- Scroll narrative: staged reveals ---- */
-  var els = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
-    els.forEach(function (el) { io.observe(el); });
-  } else { els.forEach(function (el) { el.classList.add("visible"); }); }
-
-  /* ---- Interactive terminal ---- */
-  var input = document.getElementById("term-input");
-  var dyn = document.getElementById("term-dynamic");
-  var body = document.getElementById("term-body");
-  function esc(s) { return s.replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
-  function print(cmd, outHtml) {
-    var row = document.createElement("div");
-    row.innerHTML = '<div><span class="p">$</span> <span class="c">' + esc(cmd) + '</span></div><div class="o">' + outHtml + "</div>";
-    dyn.appendChild(row);
-    body.scrollTop = body.scrollHeight;
-  }
-  var cmds = {
-    help: "available — <b>whoami</b> · <b>skills</b> · <b>projects</b> · <b>contact</b> · <b>date</b> · <b>clear</b>",
-    whoami: "<b>Saurabh</b><br />Master's cybersecurity student<br />Westcliff University · Irvine, CA",
-    skills: "network fundamentals<br />Linux &amp; scripting<br />web security concepts<br />cloud foundations",
-    projects: "scroll to <b>#work</b> — pulled live from GitHub ↑",
-    contact: "GitHub — <b>sourabhbeni</b><br />web — <b>beniwal.me</b>",
-    date: esc(new Date().toString()),
-    sudo: "nice try. this terminal respects <b>least privilege</b>."
-  };
-  if (input) input.addEventListener("keydown", function (ev) {
-    if (ev.key !== "Enter") return;
-    var raw = input.value.trim();
-    if (!raw) return;
-    var cmd = raw.toLowerCase();
-    if (cmd === "clear") { dyn.innerHTML = ""; input.value = ""; return; }
-    print(raw, cmds[cmd] || ("command not found: " + esc(cmd) + " — try <b>help</b>"));
-    input.value = "";
-    if (cmd === "projects") document.getElementById("work").scrollIntoView({ behavior: "smooth" });
-  });
-
-  /* ---- Live GitHub: projects + repo count ---- */
-  var grid = document.getElementById("projects-grid");
-  var status = document.getElementById("projects-status");
-  var statRepos = document.getElementById("stat-repos");
-  var fallback = [
-    { name: "lantern", language: "Python", description: "Attack-surface mapper — subdomains, open ports, security headers, TLS posture. Zero dependencies.", stargazers_count: 0, updated_at: null, html_url: "https://github.com/sourabhbeni/lantern" },
-    { name: "stratus", language: "Python", description: "AWS misconfiguration scanner — S3 exposure, open security groups, IAM hygiene, CloudTrail.", stargazers_count: 0, updated_at: null, html_url: "https://github.com/sourabhbeni/stratus" },
-    { name: "WZML", language: "Python", description: "Telegram mirror/leech bot — synced 184 upstream commits, repaired startup for the wzgram 3.x era.", stargazers_count: 0, updated_at: null, html_url: "https://github.com/sourabhbeni/WZML" }
-  ];
-  function card(r, i) {
-    var upd = r.updated_at ? new Date(r.updated_at).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "—";
-    return '<a class="work glass glass-light reveal visible" data-d="' + (i + 1) + '" href="' + r.html_url + '" target="_blank" rel="noopener">'
-      + '<span class="lang">' + esc((r.language || "code").toUpperCase()) + '</span>'
-      + "<h3>" + esc(r.name) + "</h3>"
-      + "<p>" + esc(r.description || "Shipped and maintained.") + "</p>"
-      + '<div class="meta"><span>★ ' + (r.stargazers_count || 0) + "</span><span>" + upd + "</span></div>"
-      + '<span class="go">View repository</span></a>';
-  }
-  function render(list, live, total) {
-    grid.innerHTML = list.map(card).join("");
-    status.textContent = live ? "● live — synced just now from api.github.com" : "◌ offline — showing cached snapshot";
-    if (statRepos && typeof total === "number") statRepos.textContent = String(total).padStart(2, "0");
-  }
-  fetch("https://api.github.com/users/sourabhbeni/repos?per_page=100&sort=updated")
-    .then(function (res) { if (!res.ok) throw new Error("http " + res.status); return res.json(); })
-    .then(function (all) {
-      var fresh = all.filter(function (r) { return !r.fork && !r.archived; })
-        .sort(function (a, b) { return new Date(b.updated_at) - new Date(a.updated_at); })
-        .slice(0, 3);
-      var nonForks = all.filter(function (r) { return !r.fork; }).length;
-      render(fresh.length ? fresh : fallback, fresh.length > 0, nonForks || fresh.length);
-    })
-    .catch(function () { render(fallback, false, null); });
-})();
-</script>
-<script>
-(function () {
-  var box = document.getElementById("fnote-news");
-  var dateEl = document.getElementById("fnote-date");
-  if (!box) return;
-  var FALLBACK = [{
-    title: "F5 patches critical zero-day flaw exploited in BIG-IP APM",
-    summary: "F5 disclosed a critical BIG-IP APM flaw already seeing exploitation in the wild and shipped emergency patches.",
-    source: "SC Media", url: "https://www.scworld.com/brief/f5-patches-critical-zero-day-flaw-exploited-in-big-ip-apm",
-    published: "2026-09-25", tag: "ZERO-DAY"
-  }, {
-    title: "GitLab releases critical patch fixing remote code execution flaw",
-    summary: "GitLab's latest release fixes a critical RCE vulnerability affecting self-managed instances; upgrade urged.",
-    source: "SecurityOnline", url: "https://securityonline.info/gitlab-critical-patch-release-rce/",
-    published: "2026-09-25", tag: "PATCH"
-  }];
-  function el(tag, cls, text) {
-    var n = document.createElement(tag);
-    if (cls) n.className = cls;
-    if (text != null) n.textContent = text;
-    return n;
-  }
-  function render(items) {
-    box.innerHTML = "";
-    items.slice(0, 6).forEach(function (it) {
-      var a = el("a", "news-item");
-      a.href = it.url; a.target = "_blank"; a.rel = "noopener noreferrer";
-      a.appendChild(el("h3", "news-title", it.title));
-      a.appendChild(el("p", "news-summary", it.summary));
-      var row = el("div", "news-row");
-      row.appendChild(el("span", "news-tag", it.tag || "NEWS"));
-      row.appendChild(el("span", null, (it.source || "") + "  ·  " + (it.published || "")));
-      a.appendChild(row);
-      box.appendChild(a);
-    });
-  }
-  fetch("news.json", { cache: "no-store" })
-    .then(function (res) { if (!res.ok) throw new Error("http " + res.status); return res.json(); })
-    .then(function (data) {
-      if (dateEl && data.updated) dateEl.textContent = "UPDATED " + data.updated;
-      render(data.items && data.items.length ? data.items : FALLBACK);
-    })
-    .catch(function () {
-      if (dateEl) dateEl.textContent = "OFFLINE SNAPSHOT";
-      render(FALLBACK);
-    });
+(function(){
+ var out=document.getElementById('termOut'),input=document.getElementById('termIn'),form=document.getElementById('termForm');
+ var answers={
+  help:"commands: whoami · skills · status · contact · clear",
+  whoami:"Saurabh Saurabh — MS IT (Cybersecurity), Westcliff University, Irvine. GPA 3.76, class of Jun 2027.",
+  skills:"python · burp suite · linux · networking · cloudflare · docker · recon · it support\nstudying: CompTIA A+ Core 1 (220-1201) — not certified yet",
+  status:"open to internships + junior security / IT roles\nF-1 CPT: 20h/week in term, full-time in breaks · OPT Jun 2027\nIrvine, CA — willing to relocate",
+  contact:"saurabhs52031@gmail.com\ngithub.com/sourabhbeni · linkedin.com/in/saurabhbeniwal1",
+  sudo:"nice try. this incident will be reported to... me. I am the admin here.",
+  ls:"aegis-lens/  python-tools/  daily-brief/  study-app/  merged-prs.txt"
+ };
+ function print(html){var d=document.createElement('div');d.innerHTML=html;out.appendChild(d);}
+ function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+ function run(raw){
+   var cmd=(raw||'').trim().toLowerCase();
+   print('<span class="p">$</span> '+esc(raw||''));
+   if(!cmd)return;
+   if(cmd==='clear'){out.innerHTML='';return;}
+   print(esc(answers[cmd]||("command not found: "+cmd+" — try 'help'")).replace(/\n/g,'<br>'));
+ }
+ print('<span class="dim">welcome to beniwal.me — type</span> help <span class="dim">to poke around</span>');
+ run('whoami');
+ form.addEventListener('submit',function(e){e.preventDefault();run(input.value);input.value='';});
+ document.querySelectorAll('[data-cmd]').forEach(function(b){b.addEventListener('click',function(){run(b.getAttribute('data-cmd'));});});
+ document.getElementById('helloForm').addEventListener('submit',function(e){
+   e.preventDefault();
+   var n=document.getElementById('fName').value,e2=document.getElementById('fEmail').value,m=document.getElementById('fMsg').value;
+   var subject=encodeURIComponent('Hello from '+n+' (via beniwal.me)');
+   var body=encodeURIComponent(m+'\n\n— '+n+' ('+e2+')');
+   window.location.href='mailto:saurabhs52031@gmail.com?subject='+subject+'&body='+body;
+ });
 })();
 </script>
 </body>
