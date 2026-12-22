@@ -1,0 +1,1 @@
+{"name": "Saurabh Saurabh", "short_name": "Saurabh", "icons": [{"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}], "theme_color": "#fdf6e3", "background_color": "#fdf6e3", "display": "standalone", "start_url": "/"}
